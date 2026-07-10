@@ -5,23 +5,22 @@
 	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
 	<meta name="viewport" content="width=device-width, initial-scale=1" />
 	<!--------------------------  meta情報 -------------------------->
-	<title>お米と・・・｜熊本の農家直送</title>
-	<meta name="description" content="ひと粒に、150年の家族の歴史。家族農家が心を込めて育てたお米をお届けします。">
-	<meta name="keywords" content="熊本, お米, 新米, コシヒカリ, ヒノヒカリ,餅米,農家直送, 通販, okometo_yori">
-
+	<title>お米とより｜熊本の農家直送</title>
+	<meta name="description" content="熊本県宇城市で五代・約150年続く家族農家。土づくりから丁寧に育てたコシヒカリ、にじのきらめき、ヒノヒカリ、ヒヨクモチを、できるだけ精米したてで農家直送します。お米ギフトも承っています。">
+	<meta name="keywords" content="熊本県宇城市,熊本県産米,お米,新米,コシヒカリ,にじのきらめき,ヒノヒカリ,ヒヨクモチ,もち米,農家直送,お米通販,お米ギフト,プチギフト,お米とより">
 	<!-- Favicon / App Icons -->
-	<link rel="icon" href="./images/inaho.svg" type="image/svg+xml">
-	<link rel="icon" href="./images/inaho-32.png" sizes="32x32" type="image/png">
-	<link rel="icon" href="./images/inaho-16.png" sizes="16x16" type="image/png">
-	<link rel="apple-touch-icon" href="./images/inaho-180.png">
-	<link rel="mask-icon" href="./images/inaho.svg" color="#0f172a">
+	<link rel="icon" href="./images/icon/inaho.svg" type="image/svg+xml">
+	<link rel="icon" href="./images/icon/inaho-32.png" sizes="32x32" type="image/png">
+	<link rel="icon" href="./images/icon/inaho-16.png" sizes="16x16" type="image/png">
+	<link rel="apple-touch-icon" href="./images/icon/inaho-180.png">
+	<link rel="mask-icon" href="./images/icon/inaho.svg" color="#0f172a">
 	<meta name="theme-color" content="#ffffff">
 
 	<!--------------------------  CSS -------------------------->
 	<link rel="stylesheet" href="./css/vendors/reset.css">
 	<link rel="preload" href="./css/vendors/splide.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
 	<noscript><link rel="stylesheet" href="./css/vendors/splide.min.css"></noscript>
-	<link rel="stylesheet" href="./css/style.css?v=20250913-3">
+	<link rel="stylesheet" href="./css/style.css?v=20250710-1">
 
 </head>
 
@@ -44,7 +43,7 @@
 
 	<!-------------------------- ▼ navbar // start -------------------------->
 	<div class="navbar-offset">
-		<header class="navbar" data-initial-bg="./images/top-bg.jpg">
+		<header class="navbar" data-initial-bg="./images/background/top-bg.jpg">
 			<div class="container">
 				<nav>
 					<div class="brand">
@@ -57,13 +56,13 @@
 						<span class="bar"></span>
 					</button>
 					<ul id="primary-nav" class="nav-list" data-collapsible>
-						<li><a href="#page-top">ホーム</a></li>
-						<li><a href="#stories">物語</a></li>
-						<li><a href="#charm">我が家の魅力</a></li>
+						<li><a href="#charm">品種紹介</a></li>
+						<li><a href="#stories">お米が届くまで</a></li>
+						<li><a href="#kodawari">こだわり</a></li>
 						<li><a href="#message">メッセージ</a></li>
 						<li><a href="#contact">お問い合わせ</a></li>
 						<li class="nav-cta">
-							<a href="https://okometo.base.shop/" target="_blank" rel="noopener" class="btn-cta" aria-label="ネットストアで購入（別タブで開きます)">
+							<a href="https://okometo.base.shop/" target="_blank" rel="noopener" class="btn-cta" aria-label="オンラインストアを見る（別タブで開きます）">
 								<span class="icon" aria-hidden="true">
 									<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" focusable="false">
 										<path d="M6 6h15l-1.5 8.5a2 2 0 0 1-2 1.5H9a2 2 0 0 1-2-1.5L5 3H2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -71,7 +70,7 @@
 										<circle cx="17" cy="20" r="1.5" fill="currentColor"/>
 									</svg>
 								</span>
-								<span class="label">ネットストア</span>
+								<span class="label">オンラインストア</span>
 							</a>
 						</li>
 					</ul>
@@ -92,34 +91,21 @@
 						<div class="thumb">
 						  <picture>
 						    <source type="image/avif" 
-						            srcset="./images/first-view-thumb01-800.avif 800w, ./images/first-view-thumb01-1200.avif 1200w, ./images/first-view-thumb01-1400.avif 1400w" 
-						            sizes="(max-width: 767px) 92vw, 1400px">
+						            srcset="./images/first-view/human-400.avif 400w, ./images/first-view/human-800.avif 800w" 
+						            sizes="(max-width: 699px) 92vw, 1400px">
 						    <source type="image/webp" 
-						            srcset="./images/first-view-thumb01-800.webp 800w, ./images/first-view-thumb01-1200.webp 1200w, ./images/first-view-thumb01-1400.webp 1400w" 
-						            sizes="(max-width: 767px) 92vw, 1400px">
-						    <img src="./images/first-view-thumb01.jpg" alt="田んぼの風景" width="1400" height="1000" loading="eager" fetchpriority="high" decoding="async">
+						            srcset="./first-view/human-400.webp 400w, ./images/first-view/human-800.webp 800w" 
+						            sizes="(max-width: 699px) 92vw, 1400px">
+						    <img src="./images/first-view/first-view/human.png" alt="作り手" width="1400" height="1000" loading="eager" fetchpriority="high" decoding="async">
 						  </picture>
 						</div>
 					</div><!-- end .splide__slide -->
 					<div class="splide__slide">
 						<div class="thumb">
 						  <picture>
-						    <source type="image/avif" srcset="./images/logo-800.avif 800w, ./images/logo-1000.avif 1000w" sizes="(max-width: 767px) 70vw, 1000px">
-						    <source type="image/webp" srcset="./images/logo-800.webp 800w, ./images/logo-1000.webp 1000w" sizes="(max-width: 767px) 70vw, 1000px">
-						    <img src="./images/logo.png" alt="お米と・・・ロゴ" width="1000" height="1000" loading="lazy" decoding="async">
-						  </picture>
-						</div>
-					</div><!-- end .splide__slide -->
-					<div class="splide__slide">
-						<div class="thumb">
-						  <picture>
-						    <source type="image/avif" 
-						            srcset="./images/first-view-thumb02-800.avif 800w, ./images/first-view-thumb02-1200.avif 1200w, ./images/first-view-thumb02-1400.avif 1400w" 
-						            sizes="(max-width: 767px) 92vw, 1400px">
-						    <source type="image/webp" 
-						            srcset="./images/first-view-thumb02-800.webp 800w, ./images/first-view-thumb02-1200.webp 1200w, ./images/first-view-thumb02-1400.webp 1400w" 
-						            sizes="(max-width: 767px) 92vw, 1400px">
-						    <img src="./images/first-view-thumb02.png" alt="父と母" width="1400" height="1000" loading="lazy" decoding="async">
+						    <source type="image/avif" srcset="./images/logo/logo-800.avif 800w, ./images/logo/logo-1000.avif 1000w" sizes="(max-width: 699px) 70vw, 1000px">
+						    <source type="image/webp" srcset="./images/logo/logo-800.webp 800w, ./images/logo/logo-1000.webp 1000w" sizes="(max-width: 699px) 70vw, 1000px">
+						    <img src="./images/logo/logo.png" alt="お米と・・・ロゴ" width="1000" height="1000" loading="lazy" decoding="async">
 						  </picture>
 						</div>
 					</div><!-- end .splide__slide -->
@@ -127,12 +113,25 @@
 						<div class="thumb">
 						  <picture>
 						    <source type="image/avif" 
-						            srcset="./images/first-view-thumb03-800.avif 800w, ./images/first-view-thumb03-1200.avif 1200w, ./images/first-view-thumb03-1400.avif 1400w" 
-						            sizes="(max-width: 767px) 92vw, 1400px">
+						            srcset="./images/first-view/rice-400.avif 400w, ./images/first-view/rice-800.avif 800w" 
+						            sizes="(max-width: 699px) min(90vw, 400px), 50vw">
 						    <source type="image/webp" 
-						            srcset="./images/first-view-thumb03-800.webp 800w, ./images/first-view-thumb03-1200.webp 1200w, ./images/first-view-thumb03-1400.webp 1400w" 
-						            sizes="(max-width: 767px) 92vw, 1400px">
-						    <img src="./images/first-view-thumb03.jpg" alt="祖父と祖母" width="1400" height="1000" loading="lazy" decoding="async">
+						            srcset="./images/first-view/rice-400.webp 400w, ./images/first-view/rice-800.webp 800w" 
+						            sizes="(max-width: 699px) min(90vw, 400px), 50vw">
+						    <img src="./images/first-view/rice.png" alt="我が家のお米" width="1400" height="1000" loading="lazy" decoding="async">
+						  </picture>
+						</div>
+					</div><!-- end .splide__slide -->
+					<div class="splide__slide">
+						<div class="thumb">
+						  <picture>
+						    <source type="image/avif" 
+						            srcset="./images/first-view/gift-400.avif 400w, ./images/first-view/gift-800.avif 800w" 
+						            sizes="(max-width: 699px) min(90vw, 400px), 50vw">
+						    <source type="image/webp" 
+						            srcset="./images/first-view/gift-400.webp 400w, ./images/first-view/gift-800.webp 800w" 
+						            sizes="(max-width: 699px) min(90vw, 400px), 50vw">
+						    <img src="./images/first-view/gift.png" alt="ギフト" width="1400" height="1000" loading="lazy" decoding="async">
 						  </picture>
 						</div>
 					</div><!-- end .splide__slide -->
@@ -142,22 +141,22 @@
 				<div class="text">
 					<h2>
 						<div class="catch">
-							<span>ひと粒に、<br>家族の<br>愛がぎゅっと。</span>
+						  <span>家族でつなぐ<br>毎日の<br>ごはん。</span>
+						</div>
 					</h2>
 					<h1>
 						<div class="catch">
-							<span>150年磨かれた技と心が紡ぐ、至福のごはん</span>
+							<span>いつもの食卓にも、誰かを想う贈り物にも。</span>
 						</div>
 					</h1>
-					<ul>
-						<li>五代（150年）続く家族農家の真心</li>
-						<li>手間ひまかけた栽培で育つお米</li>
-						<li>私たちが届けるお米は、家族が毎日食べているお米です</li>
-					</ul>
-					<div class="sentence">
-						<p>私たちの家族が毎日食べている、安心・安全なお米。冷めてもふっくらとした食感と、甘みと粘りの絶妙なバランスが特徴です。<br></p>
-						<p>農家直送だからこそ、新鮮な状態でお届けできます。<br></p>
-						<p>家族を想って育てたお米だからこそ、誰かの大切な人への贈り物にもぴったり。心と一緒に届く、美味しさをぜひお楽しみください。</p>
+					<div class="intro-lead">
+						<p>熊本県宇城市で、五代・約150年続く家族農家です。</p>
+						<p>土づくりから丁寧に育て、できるだけ精米したてでお届けしています。</p>
+						<p>令和8年産は、コシヒカリ・にじのきらめき・ヒノヒカリ・ヒヨクモチの4品種を育てています。</p>
+					</div>
+					<div class="hero-cta">
+						<a href="https://okometo.base.shop/" target="_blank" rel="noopener" class="btn-shop">現在販売中のお米を見る</a>
+						<a href="https://lin.ee/zY9FGjl" target="_blank" rel="noopener" class="btn-line">LINEで注文・相談する</a>
 					</div>
 				</div><!-- end .text -->
 			</div><!-- end .first-view -->
@@ -165,6 +164,175 @@
 	</section><!-- end .top -->
 	<!-------------------------- ▲ top // end -------------------------->
 
+	<!-------------------------- ▼ sales-notice // start -------------------------->
+	<section class="sales-notice" aria-label="販売状況のお知らせ">
+		<div class="notice-inner">
+			<p class="notice-lead">令和８年産新米予約開始しました。</p>
+			<div class="notice-body">
+				<p>令和7年産ヒノヒカリは完売しました。ありがとうございました。</p>
+			</div>
+		</div>
+	</section>
+	<!-------------------------- ▲ sales-notice // end -------------------------->
+
+	<!-------------------------- ▼ charm // start -------------------------->
+	<section id="charm" class="navbar-offset charm">
+		<div class="container">
+			<div class="title">
+				<div class="text">
+					<h3>
+						<div class="catch">品種紹介</div><!-- end .catch -->
+					</h3>
+					<h2>
+						<div class="catch">令和8年産<br>4品種を栽培</div><!-- end .catch -->
+					</h2>
+				</div><!-- end .text -->
+				<div class="thumb">
+					<picture>
+  						<source type="image/avif" srcset="./images/charm/charm-title-thumb-800.avif 800w, ./images/charm/charm-title-thumb-1200.avif 1200w" sizes="(max-width: 699px) 92vw, 1200px">
+  						<source type="image/webp" srcset="./images/charm/charm-title-thumb-800.webp 800w, ./images/charm/charm-title-thumb-1200.webp 1200w" sizes="(max-width: 699px) 92vw, 1200px">
+  						<img src="./images/charm/charm-title-thumb.jpg" alt="品種紹介のイメージ" loading="lazy" decoding="async" fetchpriority="low">
+					</picture>
+				</div><!-- end .thumb -->
+			</div><!-- end .title -->
+			<div class="box-wrapper anchor-section">
+				<!-- 1. コシヒカリ -->
+				<div class="box" id="variety-koshihikari">
+					<div class="box-top">
+						<div class="thumb">
+							<div class="rice-type"><p>早期米</p></div>
+							<picture>
+  								<source type="image/avif" srcset="./images/charm/kosihikari-400.avif 400w, ./images/charm/kosihikari-800.avif 800w" sizes="(max-width: 699px) 92vw, 480px">
+  								<source type="image/webp" srcset="./images/charm/kosihikari-400.webp 400w, ./images/charm/kosihikari-800.webp 800w" sizes="(max-width: 699px) 92vw, 480px">
+  								<img src="./images/charm/kosihikari.png" alt="コシヒカリのイメージ" loading="lazy" decoding="async" fetchpriority="low">
+							</picture>
+						</div>
+						<div class="text">
+							<div class="en"><p>コシヒカリ</p></div>
+							<h3><div class="catch">甘みと香りを楽しむ、<br>王道のお米</div></h3>
+							<ul class="variety-tags">
+								<li>甘みともっちりとした粘り</li>
+								<li>ツヤと香り</li>
+								<li>愛され続ける代表ブランド米</li>
+							</ul>
+							<!-- 状態変更: status-growing → status-reservation（予約受付中）/ status-onsale（販売中）/ status-soldout（完売） -->
+							<div class="variety-status">
+								<span class="status-badge status-onsale">令和7年産・販売中</span>
+								<span class="status-badge status-growing">令和8年産・栽培中</span>
+							</div>
+							<div class="geometory"><img src="./images/charm/kosihikari-character.png" alt="" loading="lazy" decoding="async"></div>
+						</div>
+					</div>
+					<div class="bottom">
+						<div class="sentence">
+							<p>甘み・香り・粘りのバランスがよく、炊きたてのおいしさを楽しめます。早い時期に収穫する品種で、ひと足早く新米を楽しんでいただけます。</p>
+						</div>
+					</div>
+				</div>
+				<!-- 2. にじのきらめき -->
+				<div class="box" id="variety-nijinokirameki">
+					<div class="box-top">
+						<div class="thumb">
+							<div class="rice-type"><p>早期米</p></div>
+							<picture>
+  								<source type="image/avif" srcset="./images/charm/nijinokirameki-400.avif 800w, ./images/charm/nijinokirameki-800.avif 1200w" sizes="(max-width: 699px) 92vw, 480px">
+  								<source type="image/webp" srcset="./images/charm/nijinokirameki-400.webp 800w, ./images/charm/nijinokirameki-800.webp 1200w" sizes="(max-width: 699px) 92vw, 480px">
+  								<img src="./images/charm/nijinokirameki.png" alt="にじのきらめきのイメージ" loading="lazy" decoding="async" fetchpriority="low">
+							</picture>
+						</div>
+						<div class="text">
+							<div class="en"><p>にじのきらめき</p></div>
+							<h3><div class="catch">大粒で粒立ちがきれいな、<br>新しい品種</div></h3>
+							<p class="variety-note">今年からの新しい挑戦</p>
+							<ul class="variety-tags">
+								<li>大粒</li>
+								<li>粒立ち</li>
+								<li>食べ応え</li>
+							</ul>
+							<div class="variety-status">
+								<span class="status-badge status-growing">令和8年産・栽培中</span>
+							</div>
+							<div class="geometory"><img src="./images/charm/nijinokirameki-character.png" alt="" loading="lazy" decoding="async"></div>
+						</div>
+					</div>
+					<div class="bottom">
+						<div class="sentence">
+							<p>令和8年産から、新しく栽培している品種です。一粒一粒が大きく、炊き上がりの粒立ちがきれいなのが特徴です。ほどよい粘りと食べ応えがあり、毎日のごはんや丼ものにもよく合います。</p>
+						</div>
+					</div>
+				</div>
+				<!-- 3. ヒノヒカリ -->
+				<div class="box" id="variety-hinohikari">
+					<div class="box-top">
+						<div class="thumb">
+							<div class="rice-type"><p>普通米</p></div>
+							<picture>
+  								<source type="image/avif" srcset="./images/charm/hinohikari-400.avif 400w, ./images/charm/hinohikari-800.avif 800w" sizes="(max-width: 699px) 92vw, 480px">
+  								<source type="image/webp" srcset="./images/charm/hinohikari-400.webp 400w, ./images/charm/hinohikari-800.webp 800w" sizes="(max-width: 699px) 92vw, 480px">
+  								<img src="./images/charm/hinohikari.png" alt="ヒノヒカリのイメージ" loading="lazy" decoding="async" fetchpriority="low">
+							</picture>
+						</div>
+						<div class="text">
+							<div class="en"><p>ヒノヒカリ</p></div>
+							<h3><div class="catch">おかずに寄り添う、<br>毎日の万能米</div></h3>
+							<ul class="variety-tags">
+								<li>バランス型</li>
+								<li>毎日のごはん</li>
+								<li>お弁当におすすめ</li>
+							</ul>
+							<div class="variety-status">
+								<span class="status-badge status-soldout">令和7年産・完売</span>
+								<span class="status-badge status-growing">令和8年産・栽培中</span>
+							</div>
+							<div class="geometory"><img src="./images/charm/hinohikari-character.png" alt="" loading="lazy" decoding="async"></div>
+						</div>
+					</div>
+					<div class="bottom">
+						<div class="sentence">
+							<p>ほど良い甘味と、あっさりした食べやすさ、どんなおかずにも合わせやすい品種です。冷めても食感が残りやすく、お弁当やおにぎりにもおすすめです。令和7年産は完売しました。令和8年産も現在栽培しています。</p>
+						</div>
+					</div>
+				</div>
+				<!-- 4. ヒヨクモチ -->
+				<div class="box" id="variety-hiyokumochi">
+					<div class="box-top">
+						<div class="thumb">
+							<div class="rice-type"><p>餅米</p></div>
+							<picture>
+  								<source type="image/avif" srcset="./images/charm/hiyokumochi-400.avif 400w, ./images/charm/hiyokumochi-800.avif 800w" sizes="(max-width: 699px) 92vw, 480px">
+  								<source type="image/webp" srcset="./images/charm/hiyokumochi-400.webp 400w, ./images/charm/hiyokumochi-800.webp 800w" sizes="(max-width: 699px) 92vw, 480px">
+  								<img src="./images/charm/hiyokumochi.png" alt="ヒヨクモチのイメージ" loading="lazy" decoding="async" fetchpriority="low">
+							</picture>
+						</div>
+						<div class="text">
+							<div class="en"><p>ヒヨクモチ</p></div>
+							<h3><div class="catch">赤飯・おこわ・お餅に<br>もち米として</div></h3>
+							<ul class="variety-tags">
+								<li>強い粘り</li>
+								<li>もちもち</li>
+								<li>赤飯・お餅向け</li>
+							</ul>
+							<div class="variety-status">
+								<span class="status-badge status-onsale">令和7年産・販売中</span>
+								<span class="status-badge status-growing">令和8年産・栽培中</span>
+							</div>
+							<div class="geometory"><img src="./images/charm/hiyokumochi-character.png" alt="" loading="lazy" decoding="async"></div>
+						</div>
+					</div>
+					<div class="bottom">
+						<div class="sentence">
+							<p>もち米として、赤飯、おこわ、お餅などに使われる品種です。粘りが強く、もちもちとした食感を楽しめます。</p>
+						</div>
+					</div>
+				</div>
+			</div><!-- end .box-wrapper -->
+			<div class="hero-cta">
+				<a href="https://okometo.base.shop" target="_blank" rel="noopener" class="btn-shop">オンラインストアで<br>購入する</a>
+				<a href="https://lin.ee/zY9FGjl" target="_blank" rel="noopener" class="btn-line">LINEで在庫を<br>確認する</a>
+			</div>
+		</div><!-- end .container -->
+	</section><!-- end .charm -->
+	<!-------------------------- ▲ charm // end -------------------------->
 
 	<!-------------------------- ▼ stories // start -------------------------->
 	<section id="stories" class="navbar-offset stories">
@@ -184,123 +352,123 @@
 							<li class="splide__slide">
 								<div class="thumb">
 									<picture>
-  										<source type="image/avif" srcset="./images/stories01-tanemaki-400.avif 400w, ./images/stories01-tanemaki-800.avif 800w" sizes="(max-width: 767px) 70vw, 400px">
-  										<source type="image/webp" srcset="./images/stories01-tanemaki-400.webp 400w, ./images/stories01-tanemaki-800.webp 800w" sizes="(max-width: 767px) 70vw, 400px">
-  										<img src="./images/stories01-tanemaki.png" alt="種まきと苗づくりの様子" loading="lazy" decoding="async" fetchpriority="low">
+  										<source type="image/avif" srcset="./images/stories/tsuchizukuri-400.avif 400w, ./images/stories/tsuchizukuri-800.avif 800w" sizes="(max-width: 699px) 70vw, 400px">
+  										<source type="image/webp" srcset="./images/stories/tsuchizukuri-400.webp 400w, ./images/stories/tsuchizukuri-800.webp 800w" sizes="(max-width: 699px) 70vw, 400px">
+  										<img src="./images/stories/tsuchizukuri.png" alt="土壌づくりの風景" loading="lazy" decoding="async" fetchpriority="low">
 									</picture>
 								</div>
 								<!-- end .stories-thumb -->
 								<div class="text">
 									<div class="category">
-										<p>種まきと苗づくり（春）</p>
-									</div><!-- end .category -->
-									<h3>
-										<div class="catch">小さな種もみから、命が芽吹く。</div><!-- end .catch -->
-									</h3>
-									<h4>
-										<div class="catch">温かく見守りながら、ていねいに苗を育てます。</div><!-- end .catch -->
-									</h4>
-								</div><!-- end .text -->
-							</li>
-							<li class="splide__slide">
-								<div class="thumb">
-									<picture>
-  										<source type="image/avif" srcset="./images/stories02-dojyouzukuri-400.avif 400w, ./images/stories02-dojyouzukuri-800.avif 800w" sizes="(max-width: 767px) 70vw, 400px">
-  										<source type="image/webp" srcset="./images/stories02-dojyouzukuri-400.webp 400w, ./images/stories02-dojyouzukuri-800.webp 800w" sizes="(max-width: 767px) 70vw, 400px">
-  										<img src="./images/stories02-dojyouzukuri.png" alt="土壌づくりの風景" loading="lazy" decoding="async" fetchpriority="low">
-									</picture>
-								</div>
-								<!-- end .stories-thumb -->
-								<div class="text">
-									<div class="category">
-										<p>土壌づくり（春）</p>
+										<p>土壌づくり</p>
 									</div><!-- end .category -->
 									<h3>
 										<div class="catch">土と向き合い、自然の力を活かす。</div><!-- end .catch -->
 									</h3>
 									<h4>
-										<div class="catch">堆肥選定にこだわり、化学薬品をできるだけ使わない取り組みで、田んぼの土壌を豊かに育てます。</div><!-- end .catch -->
+										<div class="catch">収穫後から堆肥を入れ、有機質肥料を中心に土を整えます。生育に合わせて、光合成細菌を利用した土壌改良材も取り入れながら、稲が育ちやすい田んぼの環境をつくります。</div><!-- end .catch -->
 									</h4>
 								</div><!-- end .text -->
 							</li>
 							<li class="splide__slide">
 								<div class="thumb">
 									<picture>
-  										<source type="image/avif" srcset="./images/stories03-taue-400.avif 400w, ./images/stories03-taue-800.avif 800w" sizes="(max-width: 767px) 70vw, 400px">
-  										<source type="image/webp" srcset="./images/stories03-taue-400.webp 400w, ./images/stories03-taue-800.webp 800w" sizes="(max-width: 767px) 70vw, 400px">
-  										<img src="./images/stories03-taue.png" alt="田植えの様子" loading="lazy" decoding="async" fetchpriority="low">
+										<source type="image/avif" srcset="./images/stories/tanemaki-400.avif 400w, ./images/stories/tanemaki-800.avif 800w" sizes="(max-width: 699px) 70vw, 400px">
+										<source type="image/webp" srcset="./images/stories/tanemaki-400.webp 400w, ./images/stories/tanemaki-800.webp 800w" sizes="(max-width: 699px) 70vw, 400px">
+										<img src="./images/stories/tanemaki.png alt="種まきと苗づくりの様子" loading="lazy" decoding="async" fetchpriority="low">
 									</picture>
 								</div>
 								<!-- end .stories-thumb -->
 								<div class="text">
 									<div class="category">
-										<p>田植え（初夏）</p>
+										<p>種まきと苗づくり</p>
 									</div><!-- end .category -->
 									<h3>
-										<div class="catch">家族総出で一本ずつ心をこめて植えます。</div><!-- end .catch -->
+										<div class="catch">小さな種もみから、命が芽吹く。</div><!-- end .catch -->
 									</h3>
 									<h4>
-										<div class="catch">温かく見守りながら、ていねいに苗を育てます。</div><!-- end .catch -->
+										<div class="catch">品種ごとに種をまき、芽が出るまで温度や水分を丁寧に管理します。田植えの日まで、丈夫な苗に育つよう見守ります。</div><!-- end .catch -->
 									</h4>
 								</div><!-- end .text -->
 							</li>
 							<li class="splide__slide">
 								<div class="thumb">
 									<picture>
-  										<source type="image/avif" srcset="./images/stories04-nouyakusanpu-400.avif 400w, ./images/stories04-nouyakusanpu-800.avif 800w" sizes="(max-width: 767px) 70vw, 400px">
-  										<source type="image/webp" srcset="./images/stories04-nouyakusanpu-400.webp 400w, ./images/stories04-nouyakusanpu-800.webp 800w" sizes="(max-width: 767px) 70vw, 400px">
-  										<img src="./images/stories04-nouyakusanpu.png" alt="育成と手入れの作業" loading="lazy" decoding="async" fetchpriority="low">
-									</picture></div>
+  										<source type="image/avif" srcset="./images/stories/taue-400.avif 400w, ./images/stories/taue-800.avif 800w" sizes="(max-width: 699px) 70vw, 400px">
+  										<source type="image/webp" srcset="./images/stories/taue-400.webp 400w, ./images/stories/taue-800.webp 800w" sizes="(max-width: 699px) 70vw, 400px">
+  										<img src="./images/stories/taue.png" alt="田植えの様子" loading="lazy" decoding="async" fetchpriority="low">
+									</picture>
+								</div>
 								<!-- end .stories-thumb -->
 								<div class="text">
 									<div class="category">
-										<p>育成と手入れ（夏）</p>
+										<p>代かきと田植え</p>
 									</div><!-- end .category -->
 									<h3>
-										<div class="catch">太陽の光、雨の恵み、そして人の手。</div><!-- end .catch -->
+										<div class="catch">田んぼを整え、育てた苗を植える</div><!-- end .catch -->
 									</h3>
 									<h4>
-										<div class="catch">雑草をとり、病害虫を見守りながら、稲はすくすく成長します。</div><!-- end .catch -->
+										<div class="catch">田んぼに水を入れて土をならし、苗が根づきやすい状態に整えます。その後、育てた苗を田植え機で一枚ずつ丁寧に植えていきます。</div><!-- end .catch -->
 									</h4>
 								</div><!-- end .text -->
 							</li>
 							<li class="splide__slide">
 								<div class="thumb">
 									<picture>
- 	 									<source type="image/avif" srcset="./images/stories05-inekari-400.avif 400w, ./images/stories05-inekari-800.avif 800w" sizes="(max-width: 767px) 70vw, 400px">
-  										<source type="image/webp" srcset="./images/stories05-inekari-400.webp 400w, ./images/stories05-inekari-800.webp 800w" sizes="(max-width: 767px) 70vw, 400px">
-  										<img src="./images/stories05-inekari.png" alt="稲刈りの収穫風景" loading="lazy" decoding="async" fetchpriority="low">
+										<source type="image/avif" srcset="./images/stories/kanri-400.avif 400w, ./images/stories/kanri-800.avif 800w" sizes="(max-width: 699px) 70vw, 400px">
+										<source type="image/webp" srcset="./images/stories/kanri-400.webp 400w, ./images/stories/kanri-800.webp 800w" sizes="(max-width: 699px) 70vw, 400px">
+										<img src="./images/stories/kanri.png" alt="育成と手入れの作業" loading="lazy" decoding="async" fetchpriority="low">
 									</picture></div>
 								<!-- end .stories-thumb -->
 								<div class="text">
 									<div class="category">
-										<p> 収穫（秋）</p>
+										<p>育成と手入れ</p>
 									</div><!-- end .category -->
 									<h3>
-										<div class="catch">黄金色に染まる田んぼ。</div><!-- end .catch -->
+										<div class="catch">毎日の見守りが、実りにつながる。</div><!-- end .catch -->
 									</h3>
 									<h4>
-										<div class="catch">実りの重さを感じながら、感謝の気持ちで稲を刈り取ります。</span></div><!-- end .catch -->
+										<div class="catch">稲の成長や田んぼの水を確認しながら、日々の管理を続けます。生育に合わせて必要な手入れを行い、健やかな稲を育てます。</div><!-- end .catch -->
 									</h4>
 								</div><!-- end .text -->
 							</li>
 							<li class="splide__slide">
 								<div class="thumb">
 									<picture>
-  										<source type="image/avif" srcset="./images/stories06-konnpou-400.avif 400w, ./images/stories06-konnpou-800.avif 800w" sizes="(max-width: 767px) 70vw, 400px">
-  										<source type="image/webp" srcset="./images/stories06-konnpou-400.webp 400w, ./images/stories06-konnpou-800.webp 800w" sizes="(max-width: 767px) 70vw, 400px">
-  										<img src="./images/stories06-konnpou.png" alt="精米と発送の様子" loading="lazy" decoding="async" fetchpriority="low">
+										<source type="image/avif" srcset="./images/stories/inekari-400.avif 400w, ./images/stories/inekari-800.avif 800w" sizes="(max-width: 699px) 70vw, 400px">
+										<source type="image/webp" srcset="./images/stories/inekari-400.webp 400w, ./images/stories/inekari-800.webp 800w" sizes="(max-width: 699px) 70vw, 400px">
+										<img src="./images/stories/inekari.png" alt="稲刈りの収穫風景" loading="lazy" decoding="async" fetchpriority="low">
 									</picture></div>
 								<!-- end .stories-thumb -->
 								<div class="text">
 									<div class="category">
-										<p> 精米と発送（新米の季節）</p>
+										<p> 収穫</p>
 									</div><!-- end .category -->
 									<h3>
-										<div class="catch">注文ごとに精米し、できたてをそのままお届け。</div><!-- end .catch -->
+										<div class="catch">黄金色の稲穂を、実りの時に</div><!-- end .catch -->
 									</h3>
 									<h4>
-										<div class="catch">ごはんの炊き上がる香りまで届けたいと思っています。</span></div><!-- end .catch -->
+										<div class="catch">稲穂の色や実り具合、天候を見極めながら収穫します。大切に育ててきた時間をかみしめ、一年の実りを刈り取ります。</span></div><!-- end .catch -->
+									</h4>
+								</div><!-- end .text -->
+							</li>
+							<li class="splide__slide">
+								<div class="thumb">
+									<picture>
+										<source type="image/avif" srcset="./images/stories/sikisaisennbetu-400.avif 400w, ./images/stories/sikisaisennbetu-800.avif 800w" sizes="(max-width: 699px) 70vw, 400px">
+										<source type="image/webp" srcset="./images/stories/sikisaisennbetu-400.webp 400w, ./images/stories/sikisaisennbetu-800.webp 800w" sizes="(max-width: 699px) 70vw, 400px">
+										<img src="./images/stories/sikisaisennbetu.png" alt="色彩選別の様子" loading="lazy" decoding="async" fetchpriority="low">
+									</picture></div>
+								<!-- end .stories-thumb -->
+								<div class="text">
+									<div class="category">
+										<p>精米・選別・発送</p>
+									</div><!-- end .category -->
+									<h3>
+										<div class="catch">最後まで丁寧に、食卓へ。</div><!-- end .catch -->
+									</h3>
+									<h4>
+										<div class="catch">ごお米の状態を確認し、色彩選別機で着色米や異物などを取り除きます。できるだけ精米したてで味わっていただけるよう、販売時期に合わせて精米し、お届けします。</span></div><!-- end .catch -->
 									</h4>
 								</div><!-- end .text -->
 							</li>
@@ -316,142 +484,59 @@
 	</section><!-- end .stories -->
 	<!-------------------------- ▲ stories // end -------------------------->
 
-	<!-------------------------- ▼ charm // start -------------------------->
-	<section id="charm" class="navbar-offset charm">
-		<div class="container">
-			<div class="title">
-				<div class="text">
-					<h3>
-						<div class="catch">我が家の魅力</div><!-- end .catch -->
-					</h3>
-					<h2>
-						<div class="catch">季節・土地にあった<br>品種を栽培</div><!-- end .catch -->
-					</h2>
-				</div><!-- end .text -->
-				<div class="thumb">
-					<picture>
-  						<source type="image/avif" srcset="./images/charm-title-thumb-800.avif 800w, ./images/charm-title-thumb-1200.avif 1200w" sizes="(max-width: 767px) 92vw, 1200px">
-  						<source type="image/webp" srcset="./images/charm-title-thumb-800.webp 800w, ./images/charm-title-thumb-1200.webp 1200w" sizes="(max-width: 767px) 92vw, 1200px">
-  						<img src="./images/charm-title-thumb.jpg" alt="我が家の魅力セクションのイメージ" loading="lazy" decoding="async" fetchpriority="low">
-					</picture>
-				</div><!-- end .thumb -->
-			</div><!-- end .title -->
-			<div class="box-wrapper anchor-section">
-				<div class="box">
-					<div class="box-top">
-						<div class="thumb">
-							<div class="rice-type">
-								<p>早期米</p>
-							</div><!-- end .rice-type -->
-							<picture>
-  								<source type="image/avif" srcset="./images/charm-box-thumb01-400.avif 400w, ./images/charm-box-thumb01-800.avif 800w" sizes="(max-width: 767px) 92vw, 480px">
-  								<source type="image/webp" srcset="./images/charm-box-thumb01-400.webp 400w, ./images/charm-box-thumb01-800.webp 800w" sizes="(max-width: 767px) 92vw, 480px">
-  								<img src="./images/charm-box-thumb01.jpg" alt="早期米コシヒカリのイメージ" loading="lazy" decoding="async" fetchpriority="low">
-							</picture>
-						</div><!-- end .thumb -->
-						<div class="text">
-							<div class="en">
-								<p>コシヒカリ</p>
-							</div><!-- end p -->
-							<h3>
-								<div class="catch">季節をひと足早く味わう、<br>特別な早期コシヒカリ</div><!-- end .catch -->
-							</h3>
-							<ul>
-								<li>ひと足早く届く、季節の味わい</li>
-								<li>炊きたての香りと粘りが際立つ</li>
-								<li>贈り物にも選ばれる、定番のコシヒカリ</li>
-							</ul>
-							<div class="geometory"><img src="./images/charm-box-geometory01.png" alt="*" loading="lazy" decoding="async"></div>
-							<!-- end .geometory -->
-						</div><!-- end .text-->
-					</div><!-- end .top -->
-					<div class="bottom">
-						<div class="sentence">
-							<p>早めに収穫される希少なコシヒカリ。<br>コシヒカリらしいもっちり食感と、鼻をくすぐるやさしい香り。粒立ちのよさと美しいツヤを、ぜひお楽しみください。
-							</p>
-						</div><!-- end .sentence -->
-					</div><!-- end .bottom -->
-				</div><!-- end .box -->
-				<div class="box">
-					<div class="box-top">
-						<div class="thumb">
-							<div class="rice-type">
-								<p>普通米</p>
-							</div><!-- end .rice-type -->
-							<picture>
-  								<source type="image/avif" srcset="./images/charm-box-thumb02-400.avif 400w, ./images/charm-box-thumb02-800.avif 800w" sizes="(max-width: 767px) 92vw, 480px">
-  								<source type="image/webp" srcset="./images/charm-box-thumb02-400.webp 400w, ./images/charm-box-thumb02-800.webp 800w" sizes="(max-width: 767px) 92vw, 480px">
-  								<img src="./images/charm-box-thumb02.jpg" alt="ヒノヒカリのイメージ" loading="lazy" decoding="async" fetchpriority="low">
-							</picture>
-						</div><!-- end .thumb -->
-						<div class="text">
-							<div class="en">
-								<p>ヒノヒカリ</p>
-							</div><!-- end p -->
-							<h3>
-								<div class="catch">毎日食べたい、<br>ちょうどいいおいしさ。<br>万能米・ヒノヒカリ</div><!-- end .catch -->
-							</h3>
-							<ul>
-								<li>甘みと旨みのバランスがちょうどいい</li>
-								<li>炊き上がりはふっくらツヤツヤ</li>
-								<li>冷めても味が落ちず、お弁当にも最適</li>
-							</ul>
-							<div class="geometory"><img src="./images/charm-box-geometory01.png" alt="*" loading="lazy" decoding="async"></div>
-							<!-- end .geometory -->
-						</div><!-- end .text-->
-					</div><!-- end .top -->
-					<div class="bottom">
-						<div class="sentence">
-							<p>どんなおかずにもよく合い、毎日のごはんにぴったり。見た目も食感もよく、家族みんなに喜ばれる味と香りをお楽しみください。<br>翌日もおいしさが続くから、作り置きやおにぎりにも最適です。</p>
-						</div><!-- end .sentence -->
-					</div><!-- end .bottom -->
-				</div><!-- end .box -->
-				<div class="box">
-					<div class="box-top">
-						<div class="thumb">
-							<div class="rice-type">
-								<p>餅米</p>
-							</div><!-- end .rice-type -->
-							<picture>
-  								<source type="image/avif" srcset="./images/charm-box-thumb03-400.avif 400w, ./images/charm-box-thumb03-800.avif 800w" sizes="(max-width: 767px) 92vw, 480px">
-  								<source type="image/webp" srcset="./images/charm-box-thumb03-400.webp 400w, ./images/charm-box-thumb03-800.webp 800w" sizes="(max-width: 767px) 92vw, 480px">
-  								<img src="./images/charm-box-thumb03.png" alt="ヒヨクモチのイメージ" loading="lazy" decoding="async" fetchpriority="low">
-							</picture>
-						</div><!-- end .thumb -->
-						<div class="text">
-							<div class="en">
-								<p>ヒヨクモチ</p>
-							</div><!-- end p -->
-							<h3>
-								<div class="catch">もち米100%の豊かな旨み<br>粘りが自慢 ヒヨクモチ<br></div><!-- end .catch -->
-							</h3>
-							<ul>
-								<li>コシのあるもちもち食感とのびの良い粘り</li>
-								<li>お赤飯や山菜おこわで際立つ、もち米100%の旨み</li>
-								<li>冷めてもやわらか。おはぎ・雑煮・餅菓子づくりにも最適</li>
-							</ul>
-							<div class="geometory"><img src="./images/charm-box-geometory01.png" alt="*" loading="lazy" decoding="async"></div>
-							<!-- end .geometory -->
-						</div><!-- end .text-->
-					</div><!-- end .box-top -->
-					<div class="bottom">
-						<div class="sentence">
-							<p>ヒヨクモチは、しっかりした粘りと伸びの良さが自慢のもち米。お赤飯や山菜おこわ、磯辺焼きまで、もち米100%ならではの濃い旨みが引き立ちます。<br> 時間が経ってもかたくなりにくく、冷めてもおいしいので、お祝いごとや季節の行事にもぴったりです。<br></p>
-						</div><!-- end .sentence -->
-					</div><!-- end .bottom -->
-				</div><!-- end .box -->
-			</div><!-- end .box-wrapper -->
-		</div><!-- end .container -->
-	</section><!-- end .charm -->
-	<!-------------------------- ▲ charm // end -------------------------->
+	<!-------------------------- ▼ kodawari // start -------------------------->
+	<section id="kodawari" class="navbar-offset kodawari">
+		<div class="kodawari-title">
+			<h3><div class="catch">こだわり</div></h3>
+			<h2><div class="catch">お米づくりの3つのこと</div></h2>
+		</div>
+		<div class="kodawari-list">
+			<article class="kodawari-item">
+				<h4>半年前から始まる土づくり</h4>
+				<p>米づくりは、田植えの時期だけに始まるものではありません。収穫後から冬、春にかけて堆肥を入れ、有機質肥料を中心に、次の米づくりに向けて田んぼの土を整えています。</p>
+			</article>
+			<article class="kodawari-item">
+				<h4>家族が食べるお米</h4>
+				<p>販売しているのは、私たち家族が日々食べているお米と同じものです。家族が食べるものだからこそ、栽培から選別、精米まで、一つひとつ丁寧に行っています。</p>
+			</article>
+			<article class="kodawari-item">
+				<h4>色彩選別と精米</h4>
+				<p>収穫したお米は、色彩選別機を使い、着色した米や異物などを取り除きます。できるだけ精米したての状態でお届けできるよう、注文や販売時期に合わせて精米しています。</p>
+			</article>
+		</div>
+	</section>
+	<!-------------------------- ▲ kodawari // end -------------------------->
+
+	<!-------------------------- ▼ gift // start -------------------------->
+	<section id="gift" class="navbar-offset gift">
+		<div class="gift-title">
+			<h3><div class="catch">お米を、気持ちが伝わる贈り物に。</div></h3>
+		</div>
+		<p class="gift-body">退職、異動、結婚、出産、内祝いなどに使える、一合サイズのお米ギフトやオリジナルデザインを制作しています。季節や用途、ご予算に合わせたご相談も承っています。</p>
+		<ul class="gift-items">
+			<li>一合プチギフト</li>
+			<li>米ことば</li>
+			<li>オリジナルデザイン</li>
+			<li>季節限定ギフト</li>
+		</ul>
+		<div class="gift-gallery">
+			<img src="./lp/images/Gift.webp" alt="お米ギフトのパッケージ" loading="lazy" decoding="async" width="400" height="300">
+			<img src="./lp/images/Original.webp" alt="オリジナルデザインのお米ギフト" loading="lazy" decoding="async" width="400" height="300">
+		</div>
+		<div class="hero-cta">
+			<a href="https://okometo.base.shop/p/00002" target="_blank" rel="noopener" class="btn-shop">ギフト商品を見る</a>
+			<a href="https://lin.ee/zY9FGjl" target="_blank" rel="noopener" class="btn-line">お米ギフトについて相談する</a>
+		</div>
+	</section>
+	<!-------------------------- ▲ gift // end -------------------------->
 
 	<!-------------------------- ▼ message // start -------------------------->
 	<section id="message" class="navbar-offset message">
 		<div class="bg-image">
 			<picture>
-  				<source type="image/avif" srcset="./images/message-bg-800.avif 800w, ./images/message-bg-1200.avif 1200w, ./images/message-bg-1600.avif 1600w" sizes="(max-width: 767px) 100vw, 1600px">
-  				<source type="image/webp" srcset="./images/message-bg-800.webp 800w, ./images/message-bg-1200.webp 1200w, ./images/message-bg-1600.webp 1600w" sizes="(max-width: 767px) 100vw, 1600px">
-  				<img src="./images/message-bg.jpg" alt="メッセージ背景" width="1600" height="1200" loading="lazy" decoding="async" fetchpriority="low">
+  				<source type="image/avif" srcset="./images/background/message-bg-800.avif 800w, ./images/background/message-bg-1200.avif 1200w, ./images/background/message-bg-1600.avif 1600w" sizes="(max-width: 699px) 100vw, 1600px">
+  				<source type="image/webp" srcset="./images/background/message-bg-800.webp 800w, ./images/background/message-bg-1200.webp 1200w, ./images/background/message-bg-1600.webp 1600w" sizes="(max-width: 699px) 100vw, 1600px">
+  				<img src="./images/background/message-bg.jpg" alt="メッセージ背景" width="1600" height="1200" loading="lazy" decoding="async" fetchpriority="low">
 			</picture>
 		</div>
 		<!-- end .bg -->
@@ -488,15 +573,69 @@
 					<div class="catch">毎日の食卓に<br>安心と美味しさを<br>お届けします</div><!-- end .catch -->
 				</h2>
 				<div class="sentence">
-					<p>私たちは家族経営の小さな農家として、一粒一粒のお米に愛情を込めて栽培しています。冷めてもふっくらとした食感、甘みと粘りの絶妙なバランス、そして農家直送だからこそ実現できる新鮮さが特徴です。<br></p>
-					<p>五代続く、約150年の歩み。受け継いだ知恵と手仕事で、一粒一粒をていねいに育てています。<br></p>
-					<p>私たち家族が毎日食べているお米だからこそ、安心・安全にこだわり、手間ひまを惜しまず丁寧に育てています。贈り物としても喜ばれる、高品質なお米を、ぜひご家族の食卓でお楽しみください。<br></p>
-					<p>収穫量が限られているため、数量限定となります。</p>
+					<p>私たちは家族経営の小さな農家として、一粒一粒のお米に愛情を込めて栽培しています。五代続く、約150年の歩み。受け継いだ知恵と手仕事で、一粒一粒をていねいに育てています。</p>
+					<p>私たち家族が毎日食べているお米を、贈り物としてもお届けしています。収穫量が限られているため、数量限定となります。</p>
 				</div><!-- end .sentence -->
 			</div><!-- end .text -->
 		</div><!-- end .container -->
 	</section><!-- end .message -->
 	<!-------------------------- ▲ message // end -------------------------->
+
+	<!-------------------------- ▼ reviews // start -------------------------->
+	<section id="reviews" class="navbar-offset reviews">
+		<div class="reviews-title">
+			<h3><div class="catch">食べていただいた方から届いた声</div></h3>
+		</div>
+
+		<ul class="review-list">
+			<li class="review-item">
+				<blockquote>炊いたときの香りが、いつものお米と全然違いました。とてもおいしかったです。</blockquote>
+				<p class="review-meta">コシヒカリ ／ ご家庭用</p>
+			</li>
+			<li class="review-item">
+				<blockquote>おいしかったので、次回もお願いしたいです。</blockquote>
+				<p class="review-meta">ヒノヒカリ ／ ご家庭用</p>
+			</li>
+			<li class="review-item">
+				<blockquote>プレゼントした相手にも喜んでもらえました。</blockquote>
+				<p class="review-meta">一合プチギフト ／ 贈答用</p>
+			</li>
+		</ul>
+
+	</section>
+	<!-------------------------- ▲ reviews // end -------------------------->
+
+	<!-------------------------- ▼ faq // start -------------------------->
+	<section id="faq" class="navbar-offset faq">
+		<div class="faq-title">
+			<h3><div class="catch">よくある質問</div></h3>
+			<h2><div class="catch">購入前によくいただくご質問</div></h2>
+		</div>
+		<div class="faq-list">
+			<details class="faq-item">
+				<summary>令和8年度産の新米はいつ頃出荷開始予定ですか？</summary>
+				<div class="faq-answer">コシヒカリは8月上旬、にじのきらめきは8月中旬、ヒノヒカリは10月下旬、ヒヨクモチは11月中旬を目安としております。※天候などの影響で前後する可能性があります。</div>
+			</details>
+			<details class="faq-item">
+				<summary>配達はできますか？</summary>
+				<div class="faq-answer">熊本市・宇城市・八代市周辺の方は、場所・時期・購入kg数に応じて配達相談可能です。お気軽にLINEからご相談ください。</div>
+			</details>
+			<details class="faq-item">
+				<summary>無洗米・玄米はありますか？</summary>
+				<div class="faq-answer">無洗米・玄米も対応可能です。オンラインストアには記載がないため、LINEからお問い合わせください。</div>
+			</details>
+			<details class="faq-item">
+				<summary>大口注文はできますか？</summary>
+				<div class="faq-answer">はい。30kg,60kgなどの大口注文もご相談可能です。在庫状況によって変わるため、まずはLINEからお問い合わせください。</div>
+			</details>
+			<details class="faq-item">
+				<summary>どこで購入できますか？</summary>
+				<div class="faq-answer">オンラインストアのほか、マルシェ・直販でもご購入いただけます。直販ご希望の方は、LINEからお問い合わせください。</div>
+			</details>
+		</div>
+	</section>
+	<!-------------------------- ▲ faq // end -------------------------->
+
 	<!-------------------------- ▼ contact // start -------------------------->
 	<section id="contact" class="navbar-offset contact">
 		<!-- 背景動画 -->
@@ -512,30 +651,30 @@
 		  </iframe>
 			<picture>
 				<!-- フォールバック画像 -->
-				<source srcset="./images/contact-fallback-mobile.webp" media="(max-width: 767px)" type="image/webp">
-				<img src="./images/contact-fallback.webp" alt="お問い合わせ背景" width="1600" height="1200" loading="lazy" decoding="async">
+				<source srcset="./images/contact-fallback/contact-fallback-mobile.webp" media="(max-width: 699px)" type="image/webp">
+				<img src="./images/contact-fallback/contact-fallback.webp" alt="お問い合わせ背景" width="1600" height="1200" loading="lazy" decoding="async">
 			</picture>
 		</div>
 		<div class="container">
 			<aside class="contact-actions" role="complementary" aria-label="連絡手段">
 				<h3 class="panel-title">お問い合わせ</h3>
 				<a href="https://okometo.base.shop/" target="_blank" rel="noopener" class="netShop">
-					<div class="icon"><img src="./images/NetShop.png" alt="ネットストア" loading="lazy" decoding="async"></div>
-					<div class="catch"><p>ネットストアで購入</p></div>
+					<div class="icon"><img src="./images/icon/NetShop.png" alt="オンラインストア" loading="lazy" decoding="async"></div>
+					<div class="catch"><p>オンラインストアで購入する</p></div>
 				  </a>
 
-				<a href="https://www.instagram.com/okometo_yori/" target="_blank" rel="noopener" class="instagram">
-				  <div class="icon"><img src="./images/Instagram.png" alt="Instagram" loading="lazy" decoding="async"></div>
+				<a href="https://www.icon/Instagram.com/okometo_yori/" target="_blank" rel="noopener" class="icon/Instagram">
+				  <div class="icon"><img src="./images/icon/Instagram.png" alt="icon/Instagram" loading="lazy" decoding="async"></div>
 				  <div class="catch"><p>Instagramで情報発信中</p></div>
 				</a>
 
 				<a href="https://lin.ee/zY9FGjl" target="_blank" rel="noopener" class="line">
-					<div class="icon"><img src="./images/LINE.png" alt="LINE" loading="lazy" decoding="async"></div>
-					<div class="catch"><p>LINEでのお問い合わせ</p></div>
+					<div class="icon"><img src="./images/icon/LINE.png" alt="LINE" loading="lazy" decoding="async"></div>
+					<div class="catch"><p>LINEで注文・相談する</p></div>
 				</a>
 
 			<a href="https://thebase.com/inquiry/okometo-base-shop" target="_blank" rel="noopener" class="email" aria-label="メールでのお問い合わせ">
-				<div class="icon"><img src="./images/Mail.png" alt="メール" loading="lazy" decoding="async"></div>
+				<div class="icon"><img src="./images/icon/Mail.png" alt="メール" loading="lazy" decoding="async"></div>
 				<div class="catch"><p>メールでのお問い合わせ</p></div>
 			</a>
 			</aside>
@@ -543,24 +682,23 @@
 	</section>
 	<!-------------------------- ▲ contact // end -------------------------->
 
-
 	<!-------------------------- ▼ footer // start -------------------------->
 	<footer class="footer">
 		<div class="container">
 			<div class="footer-top">
 				<div class="logo">
 					<picture>
-					  <source type="image/avif" srcset="./images/logo-400.avif 400w, ./images/logo-800.avif 800w" sizes="(max-width: 767px) 40vw, 300px">
-					  <source type="image/webp" srcset="./images/logo-400.webp 400w, ./images/logo-800.webp 800w" sizes="(max-width: 767px) 40vw, 300px">
-					  <img src="./images/logo.png" alt="お米と・・・" class="plane" loading="lazy" decoding="async">
+					  <source type="image/avif" srcset="./images/logo/logo-400.avif 400w, ./images/logo/logo-800.avif 800w" sizes="(max-width: 699px) 40vw, 300px">
+					  <source type="image/webp" srcset="./images/logo/logo-400.webp 400w, ./images/logo/logo-800.webp 800w" sizes="(max-width: 699px) 40vw, 300px">
+					  <img src="./images/logo/logo.png" alt="お米と・・・" class="plane" loading="lazy" decoding="async">
 					</picture>
 				</div>
 			</div>
 			<div class="copyright">
 				<small>
-					<span class="copyright-text-pc">家族で営む小さな農家が、手間ひまかけて育てた安心・安全なお米をお届けします。<br></span>
-					<span class="copyright-text-sp">家族で営む小さな農家が、<br>手間ひまかけて育てた安心・安全なお米をお届けします。<br></span>
-					 <span class="sp-disblock">© お米と・・・ | Rice & Field Works.</span>
+					<span class="copyright-text-pc">家族で営む小さな農家が、土づくりから丁寧に育てたお米をお届けします。<br></span>
+					<span class="copyright-text-sp">家族で営む小さな農家が、<br>土づくりから丁寧に育てたお米をお届けします。<br></span>
+					 <span class="sp-disblock">© お米とより | Rice & Field Works.</span>
 				 </small>
 			</div>
 		</div>

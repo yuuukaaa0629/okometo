@@ -12,7 +12,7 @@
     padding-top: var(--navbar-height, 80px); // navbarの高さ分だけ内側に余白
     overflow: visible;
     
-    background: url("../../images/top-bg.jpg") no-repeat center center;
+    background: url("../../images/background/top-bg.jpg") no-repeat center center;
     background-size: cover;
     
     // 背景がnavbarの後ろまで表示されるように
@@ -91,7 +91,7 @@
                 ul {
                     margin: 30px 0 0 0;  
                     li {
-                        background: url(../images/verify.svg) no-repeat 0 center;
+                        background: url(../images/icon/verify.svg) no-repeat 0 center;
                         background-size: 20px auto;
                         font-size: 20px;
                         padding: 5px 20px 5px 30px;
@@ -146,15 +146,24 @@
         }
     }
 }
-
+// --- ファーストビュー補足 ---
+.intro-lead {
+    margin-top: 20px;
+    p {
+        line-height: 2;
+        font-size: 17px;
+        color: #343434;
+        + p { margin-top: 8px; }
+    }
+}
 /**********************************************************************************
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □  
 
-◆	Stylesheet: 1024px～1280px(iPad縦からiPad横)までのモニタで適用	◆
+◆	Stylesheet: 1025px～1280px(iPad縦からiPad横)までのモニタで適用	◆
 
 start----------------------------------------------------------------------------*/
 
-@media screen and (min-width: 1024px) and (max-width: 1280px) {
+@media screen and (min-width: 1025px) and (max-width: 1280px) {
     .header {
         .container {
             max-width: 1920px;
@@ -254,16 +263,16 @@ start---------------------------------------------------------------------------
             }
         }
     }
-}/* 1024px～1280px responsive-close */
+}/* 1025px～1280px responsive-close */
 
 /**********************************************************************************
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □  
 
-◆	Stylesheet: 768px～1023px(iPad縦からiPad横)までのモニタで適用	◆
+◆	Stylesheet: 700px～1024px(iPad縦からiPad横)までのモニタで適用	◆
 
 start----------------------------------------------------------------------------*/
 
-@media screen and (min-width: 768px) and (max-width: 1023px) {
+@media screen and (min-width: 700px) and (max-width: 1024px) {
     .top {
         .container {
             max-width: 1920px;
@@ -274,113 +283,92 @@ start---------------------------------------------------------------------------
                 padding-left: 0 !important;
                 margin-top: 0 !important;
                 display: grid;
-                grid-template-columns: 54% 44%; /* 54% + 44% + 2% gap = 100% で見切れ防止 */
-                grid-auto-rows: auto;
+                grid-template-columns: minmax(0, 54%) minmax(0, 44%);
                 align-items: start;
-                column-gap: 2%; /* 合計100%+gapでオーバーしないように */
-
-                justify-items: start; /* グリッド内のアイテムを左寄せ */
+                column-gap: 2%;
 
                 .text {
-                    display: contents; /* 子要素をグリッド直下に */
-                    padding: 0;
+                    grid-column: 1;
+                    grid-row: 1;
+                    display: flex;
+                    flex-direction: column;
+                    align-items: flex-start;
+                    width: 100%;
+                    min-width: 0;
+                    padding: 0 8px 24px clamp(20px, 4vw, 48px);
                     margin: 0;
-                    padding-left: 48px;
-                    
+
                     h2, h1 {
-                        padding-left: 24px; /* 少し狭めて左余白を縮小 */
+                        width: 100%;
+                        padding: 0;
+                        margin: 0;
                     }
                     h2 {
-                        
                         .catch {
                             margin-top: 0;
-                            font-size: 3.0rem;
-                            width: 100%; /* カラム幅にフィットさせて横見切れ防止 */
+                            font-size: clamp(2.2rem, 4.2vw, 3.0rem);
+                            line-height: 1.25;
+                            letter-spacing: clamp(2px, 0.5vw, 5px);
+                            width: 100%;
                             text-align: left;
                         }
                     }
                     h1 {
-                        margin: -130px 0 0 0; 
-                        font-size: 2.0rem;
+                        margin-top: clamp(12px, 2vw, 20px);
+                        .catch {
+                            font-size: clamp(1.35rem, 2.4vw, 2.0rem);
+                            line-height: 1.5;
+                            letter-spacing: 1px;
+                        }
                     }
-                }
-                
-               
-                .text ul { 
-                    grid-column: 1 / -1; 
-                    max-width: none; 
-                    width: 100%; 
-                    text-align: center; 
-                    margin: 20px 0; 
-                    margin-left: 0; /* 左右中央に配置 */
-                    display: flex;
-                    flex-direction: column;
-                    align-items: center; /* マークと文字を中央揃え */
-                    padding: 0;
-                }
-                .text ul li {
-                    display: flex;
-                    align-items: center;
-                    justify-content: center; /* マーク＋テキスト全体を中央揃え */
-                    background-position: left center;
-                    background-repeat: no-repeat;
-                    background-size: 16px auto;
-                    padding-left: 25px; /* マーク分の余白 */
-                    width: auto;
-                    margin-left: 0;
-                }
-                .text .sentence { 
-                    grid-column: 1 / -1; 
-                    max-width: 80%; 
-                    width: 80%; 
-                    margin: 18px auto 0; 
-                    text-align: center; 
-                    margin-left: auto;  
-                    margin-right: auto; 
-                    display: flex;
-                    flex-direction: column;
-                    align-items: center;
-                    justify-content: center;
-                }
-                .text .sentence p { 
-                    max-width: 90%; 
-                    text-align: center;
+                    .intro-lead {
+                        margin-top: clamp(12px, 2vw, 20px);
+                        width: 100%;
+                        p {
+                            font-size: clamp(14px, 1.7vw, 17px);
+                            line-height: 1.85;
+                            text-align: left;
+                        }
+                    }
                 }
 
                 .splide {
-                  grid-column: 2;
-                  grid-row: 1;
-                  width: 100%; /* グリッド右カラムいっぱいに */
-                  margin-top: 0; /* はみ出し・余白の原因を防ぐ */
-                  margin-left: 0; /* はみ出し防止 */
-                  .splide__track {
-                    .splide__list {
-                      .splide__slide {
-                        .thumb {
-                          right: auto;
-                          left: 0;
-                          width: 100%;
-                          height: auto;
-                          aspect-ratio: 1 / 1; /* 正円を維持しつつ横幅にフィット */
+                    grid-column: 2;
+                    grid-row: 1;
+                    width: 100%;
+                    margin: 0;
+                    align-self: start;
+                    .splide__track {
+                        .splide__list {
+                            .splide__slide {
+                                .thumb {
+                                    right: auto;
+                                    left: 0;
+                                    width: 100%;
+                                    height: auto;
+                                    aspect-ratio: 1 / 1;
+                                    img {
+                                        object-fit: cover;
+                                    }
+                                }
+                            }
                         }
-                      }
                     }
-                  }
                 }
             }
         }
     }
 }
-/* 768px～1023px responsive-closed */
+/* 700px～1024px responsive-closed */
 
 /**********************************************************************************
  □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
 
-◆	Stylesheet: 767pxまで(スマホ)のモニタで適用	◆
+◆	Stylesheet: 699pxまで(スマホ)のモニタで適用	◆
 
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
 start----------------------------------------------------------------------------*/
-@media screen and (max-width: 767px) {
+@media screen and (max-width: 699px) {
     .top {
         overflow: visible;
         background-attachment: scroll;
@@ -524,4 +512,4 @@ start---------------------------------------------------------------------------
         }
     }
 }
-/* 767px responsive-closed */
+/* 699px responsive-closed */

@@ -13,7 +13,8 @@ const headerH1 = new SplitText(".top .first-view .text h1 .catch", { type: "word
 gsap.set(loading, { autoAlpha: 1 });
 gsap.set([".loading .main", ".loading .tagline"], { autoAlpha: 0 });
 gsap.set([headerH2.words, headerH1.chars], { autoAlpha: 0, y: 100, rotationX: 5 });
-gsap.set(".top .first-view .text ul li", { autoAlpha: 0, y: 100 });
+gsap.set(".top .first-view .text .intro-lead p", { autoAlpha: 0, y: 100 });
+gsap.set(".top .first-view .text .hero-cta a", { autoAlpha: 0, y: 60 });
 // ナビバー初期状態（ロゴとメニューを非表示）
 //gsap.set([".navbar .logo", ".navbar nav ul li"], { autoAlpha: 0 });
 
@@ -55,14 +56,14 @@ function headerAnimation() {
       .to(".top .first-view .text", { autoAlpha: 1, y: 0, rotationX: 0, stagger: 0.05}, "-=0.3")
       .to(headerH2.words, { autoAlpha: 1, y: 0, rotationX: 0, stagger: 0.05,ease: "power2.out" }, "-=0.2")
       .to(headerH1.chars, { autoAlpha: 1, y: 0, rotationX: 0, stagger: 0.025,ease: "power2.out" },"-=0.1")
-      .to(".top .first-view .text ul li", { autoAlpha: 1, y: 0, stagger: 0.06 }, "-=0.2")
-      .from(".top .first-view .text .sentence", { autoAlpha: 0, y: 100 }, "-=0.2");
+      .to(".top .first-view .text .intro-lead p", { autoAlpha: 1, y: 0, stagger: 0.08, ease: "power2.out" }, "-=0.2")
+      .to(".top .first-view .text .hero-cta a", { autoAlpha: 1, y: 0, stagger: 0.1, ease: "power2.out" }, "-=0.15");
       
   }else{
     tl.to(headerH2.words, { autoAlpha: 1, y: 0, rotationX: 0, stagger: 0.05, ease: "power2.out" })
       .to(headerH1.chars, { autoAlpha: 1, y: 0, rotationX: 0, stagger: 0.025, ease: "power2.out" }, "-=0.1")
-      .to(".top .first-view .text ul li", { autoAlpha: 1, y: 0, stagger: 0.06 }, "-=0.2")
-      .from(".top .first-view .text .sentence", { autoAlpha: 0, y: 100 }, "-=0.2")
+      .to(".top .first-view .text .intro-lead p", { autoAlpha: 1, y: 0, stagger: 0.08, ease: "power2.out" }, "-=0.2")
+      .to(".top .first-view .text .hero-cta a", { autoAlpha: 1, y: 0, stagger: 0.1, ease: "power2.out" }, "-=0.15")
       .from(".top .first-view .splide", { autoAlpha: 0, y: 200, x: 200 }, "<");
   }
 

@@ -66,7 +66,7 @@ class VideoBackground {
     // 画面幅に応じて poster を差し替え
     try {
       const isMobile = window.matchMedia && window.matchMedia('(max-width: 767px)').matches;
-      video.poster = isMobile ? './images/contact-fallback-mobile.webp' : './images/contact-fallback.webp';
+      video.poster = isMobile ? './images/contact-fallback/contact-fallback-mobile.webp' : './images/contact-fallback/contact-fallback.webp';
     } catch (_) {}
   }
 

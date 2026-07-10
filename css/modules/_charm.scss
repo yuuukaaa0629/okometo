@@ -6,7 +6,6 @@
 
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
 ====================================================================================================*/
-
 .charm {
     overflow: hidden;
     padding: 80px 0 0 0;
@@ -126,7 +125,7 @@
                             z-index: 2;
                             margin: 30px 0 0 0;
                             li {
-                                background: url(../images/gems.svg) no-repeat 0 center;
+                                background: url(../images/icon/gems.svg) no-repeat 0 center;
                                 background-size: 20px auto;
                                 font-size: 20px;
                                 padding: 5px 20px 5px 30px;
@@ -181,16 +180,74 @@
             }
         }
     }
+    .hero-cta {
+        margin-bottom: 32px;
+      }
+}
+// --- 品種ステータス ---
+.variety-status {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 16px 0 0;
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    &.status-growing {
+        background: rgba(47, 93, 58, 0.12);
+        color: #2f5d3a;
+    }
+    &.status-reservation {
+        background: rgba(139, 69, 19, 0.12);
+        color: #8B4513;
+    }
+    &.status-onsale {
+        background: rgba(139, 69, 19, 0.15);
+        color: #8B4513;
+    }
+    &.status-soldout {
+        background: rgba(120, 120, 120, 0.12);
+        color: #666;
+    }
+}
+
+.variety-note {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #8B4513;
+    font-weight: 500;
+}
+
+// --- ボタン関連 ---
+.box .variety-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 20px;
+    li {
+        background: rgba(203, 203, 182, 0.35);
+        background-image: none;
+        border-radius: 16px;
+        font-size: 14px;
+        padding: 4px 14px;
+        letter-spacing: 0.5px;
+    }
 }
 
 /**********************************************************************************
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □  
 
-◆	Stylesheet: 1024px～1280px(iPad縦からiPad横)までのモニタで適用	◆
+◆	Stylesheet: 1025px～1280px(iPad縦からiPad横)までのモニタで適用	◆
 
 start----------------------------------------------------------------------------*/
 
-@media screen and (min-width: 1024px) and (max-width: 1280px) {
+@media screen and (min-width: 1025px) and (max-width: 1280px) {
     .charm {
         padding: 80px 0 0 0;
         .container {
@@ -268,7 +325,7 @@ start---------------------------------------------------------------------------
                             ul {
                                 margin: 30px 0 0 0;
                                 li {
-                                    background: url(../images/gems.svg) no-repeat 0 center;
+                                    background: url(../images/icon/gems.svg) no-repeat 0 center;
                                     background-size: 20px auto;
                                     font-size: 20px;
                                     padding: 5px 20px 5px 30px;
@@ -308,18 +365,18 @@ start---------------------------------------------------------------------------
             }
         }
     }
-} /* 1024px～1280px responsive-close */
+} /* 1025px～1280px responsive-close */
 
 
 
 /**********************************************************************************
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □  
 
-◆	Stylesheet: 768px～1023px(iPad縦からiPad横)までのモニタで適用	◆
+◆	Stylesheet: 700px～1024px(iPad縦からiPad横)までのモニタで適用	◆
 
 start----------------------------------------------------------------------------*/
 
-@media screen and (min-width: 768px) and (max-width: 1023px) {
+@media screen and (min-width: 700px) and (max-width: 1024px) {
     .charm {
         padding: 80px 0 0 0;
         .container {
@@ -398,7 +455,7 @@ start---------------------------------------------------------------------------
                             ul {
                                 margin: 30px 0 0 0;
                                 li {
-                                    background: url(../images/gems.svg) no-repeat 0 center;
+                                    background: url(../images/icon/gems.svg) no-repeat 0 center;
                                     background-size: 20px auto;
                                     font-size: 20px;
                                     padding: 5px 20px 5px 30px;
@@ -438,7 +495,7 @@ start---------------------------------------------------------------------------
             }
         }
     }
-} /* 768px～1023px responsive-closed */
+} /* 700px～1024px responsive-closed */
 
 /*end ----------------------------------------------------------------------------
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
@@ -448,11 +505,11 @@ start---------------------------------------------------------------------------
 /**********************************************************************************
  □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
 
-◆	Stylesheet: 767pxまで(スマホ)のモニタで適用	◆
+◆	Stylesheet: 699pxまで(スマホ)のモニタで適用	◆
 
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
 start----------------------------------------------------------------------------*/
-@media screen and (max-width: 767px) {
+@media screen and (max-width: 699px) {
     .charm {
         padding: 80px 0 0 0;
         .container {
@@ -531,7 +588,7 @@ start---------------------------------------------------------------------------
                             ul {
                                 margin: 30px 0 0 0;
                                 li {
-                                    background: url(../images/gems.svg) no-repeat 0 center;
+                                    background: url(../images/icon/gems.svg) no-repeat 0 center;
                                     background-size: 3.5vw auto;
                                     font-size: 4.5vw;
                                     padding: 5px 20px 5px 4.25vw;
@@ -571,7 +628,7 @@ start---------------------------------------------------------------------------
             }
         }
     }
-} /* 767px responsive-closed */
+} /* 699px responsive-closed */
 
 /*end ----------------------------------------------------------------------------
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 

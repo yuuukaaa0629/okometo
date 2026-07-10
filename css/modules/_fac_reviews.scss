@@ -1,0 +1,168 @@
+@charset "utf-8";
+/*===================================================================================================
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+
+〇 reviews/FAC〇
+
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+====================================================================================================*/
+// --- お客様の声 ---
+.reviews {
+    padding: 60px 6%;
+    background: rgba(246, 240, 228, 0.4);
+    .reviews-title {
+        text-align: center;
+        margin-bottom: 32px;
+        h3 .catch {
+            font-family: "Shippori Mincho";
+            font-weight: 500;
+            letter-spacing: 6px;
+            font-size: clamp(28px, 5vw, 48px);
+        }
+    }
+    .review-list {
+        max-width: 900px;
+        margin: 0 auto;
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+    .review-item {
+        background: #fff;
+        border-radius: 8px;
+        padding: 24px 28px;
+        box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+        blockquote {
+            font-size: 16px;
+            line-height: 1.9;
+            color: #343434;
+            margin: 0;
+            &::before {
+                content: "「";
+                color: #8B4513;
+            }
+            &::after {
+                content: "」";
+                color: #8B4513;
+            }
+        }
+        .review-meta {
+            margin-top: 10px;
+            font-size: 13px;
+            color: #888;
+        }
+    }
+    .review-placeholder {
+        text-align: center;
+        font-size: 15px;
+        color: #666;
+        line-height: 1.8;
+    }
+}
+
+// --- FAQ ---
+.faq {
+    padding: 60px 6% 40px;
+    .faq-title {
+        text-align: center;
+        margin-bottom: 32px;
+        h3 .catch {
+            font-family: "Shippori Mincho";
+            font-weight: 500;
+            letter-spacing: 8px;
+            font-size: clamp(32px, 5vw, 56px);
+        }
+        h2 {
+            margin-top: 12px;
+            .catch {
+                font-weight: 600;
+                font-size: clamp(15px, 2.5vw, 20px);
+            }
+        }
+    }
+    .faq-list {
+        max-width: 760px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .faq-item {
+        background: $grade-slight;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+        summary {
+            padding: 18px 48px 18px 20px;
+            font-weight: 600;
+            font-size: 16px;
+            cursor: pointer;
+            list-style: none;
+            position: relative;
+            &::-webkit-details-marker { display: none; }
+            &::after {
+                content: "+";
+                position: absolute;
+                right: 20px;
+                top: 50%;
+                transform: translateY(-50%);
+                font-size: 20px;
+                color: #8B4513;
+                transition: transform 0.2s;
+            }
+        }
+        &[open] summary::after {
+            content: "−";
+        }
+        .faq-answer {
+            padding: 0 20px 18px;
+            font-size: 15px;
+            line-height: 1.9;
+            color: #343434;
+        }
+    }
+}
+/**********************************************************************************
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □  
+
+◆	Stylesheet: 1025px～1280px(iPad縦からiPad横)までのモニタで適用	◆
+
+start----------------------------------------------------------------------------*/
+
+@media screen and (min-width: 1025px) and (max-width: 1280px) {
+} /* 1025px～1280px responsive-close */
+
+
+
+/**********************************************************************************
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □  
+
+◆	Stylesheet: 700px～1024px(iPad縦からiPad横)までのモニタで適用	◆
+
+start----------------------------------------------------------------------------*/
+
+@media screen and (min-width: 700px) and (max-width: 1024px) {
+} /* 700px～1024px responsive-closed */
+
+/*end ----------------------------------------------------------------------------
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+**********************************************************************************/
+
+
+/**********************************************************************************
+ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+
+◆	Stylesheet: 699pxまで(スマホ)のモニタで適用	◆
+
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+start----------------------------------------------------------------------------*/
+@media screen and (max-width: 699px) {
+} /* 699px responsive-closed */
+
+/*end ----------------------------------------------------------------------------
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+**********************************************************************************/
+
+
+

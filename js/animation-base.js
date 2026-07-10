@@ -204,10 +204,31 @@ function splitAndAnimate(selector, staggerDelay) {
   });
 })();
 
+// 共通のスクロール用デフォルト
+const scrollFadeDefaults = {
+  autoAlpha: 0,
+  filter: "blur(30px)",
+  x: -100,
+  y: 100,
+  duration: 0.75,
+};
+
 // start -----------------------------------------------------------------------------------//
 //
-//			.messageのアニメーション
+//			.sales-noticeのアニメーション
 //
+const salesNoticeAnimation = gsap.timeline({
+  scrollTrigger: {
+    trigger: ".sales-notice",
+    start: "top 70%",
+  },
+});
+
+salesNoticeAnimation
+  .from(".sales-notice .notice-inner", { autoAlpha: 0, y: 40, duration: 0.8 })
+  .from(".sales-notice .notice-lead", { autoAlpha: 0, y: 20, duration: 0.6 }, "<=0.15")
+  .from(".sales-notice .notice-body p", { autoAlpha: 0, y: 20, stagger: 0.1 }, "<=0.1");
+
 
 const messageAnimation = gsap.timeline({
 	scrollTrigger: {
@@ -248,7 +269,7 @@ storiesAnimation
 
 // start -----------------------------------------------------------------------------------//
 //
-//			.charmのアニメーション
+//      .charmのアニメーション
 //
 const charmTitleAnimation = gsap.timeline({
 	defaults: {
@@ -263,17 +284,13 @@ const charmTitleAnimation = gsap.timeline({
 		start: 'top 45%',
 	},
 });
-  
 charmTitleAnimation
 .from(".charm .container .title .text h3", { duration: 1.0 })
 .from(".charm .container .title .text h2", {}, "<=0.25")
 .from(".charm .container .title .thumb", { x: 100 }, "<=0.5")
 
-
-
 // .charm .container .box-wrapper .box 要素を配列として取得
-const charmBoxes = gsap.utils.toArray(".charm .container .box-wrapper .box");
-
+const charmBoxes = gsap.utils.toArray(".charm .container .box-wrapper .box");  
 // 各ボックスに対してアニメーションを設定
 charmBoxes.forEach((target) => {
   // 子要素の取得
@@ -281,8 +298,9 @@ charmBoxes.forEach((target) => {
   const textElements = target.querySelectorAll(".box-top .text .en, .box-top .text h3");
   const textLi = target.querySelectorAll(".box-top .text ul li");
   const geometory = target.querySelector(".box-top .text .geometory");
+  const varietyNote = target.querySelector(".box-top .text .variety-note");
+  const varietyStatus = target.querySelector(".box-top .text .variety-status");
   const sentence = target.querySelector(".bottom .sentence");
-
   // タイムラインの作成とデフォルト設定
   const charmBoxAnimation = gsap.timeline({
     defaults: {
@@ -297,15 +315,88 @@ charmBoxes.forEach((target) => {
       start: 'top 45%',
     },
   });
-
   // アニメーションの定義
   charmBoxAnimation
     .from(thumb, { duration: 1.0 })
     .from(textElements, {}, "<=0.25")
     .from(textLi, { x: 100, stagger: 0.1 }, "-=0.5")
     .from(geometory, { x: 100 }, "<")
+    .from(varietyNote, { x: 100 }, "<")
+    .from(varietyStatus, { x: 100 }, "<")
     .from(sentence, { x: 100 }, "<");
+  });
+
+
+// start -----------------------------------------------------------------------------------//
+//
+//			.kodawariのアニメーション
+//
+const kodawariAnimation = gsap.timeline({
+  defaults: scrollFadeDefaults,
+  scrollTrigger: {
+    trigger: ".kodawari",
+    start: "top 50%",
+  },
 });
+
+kodawariAnimation
+  .from(".kodawari .kodawari-title h3", { duration: 1.0 })
+  .from(".kodawari .kodawari-title h2", {}, "<=0.25")
+  .from(".kodawari .kodawari-item", { x: 80, y: 60, stagger: 0.15 }, "<=0.2");
+
+
+// start -----------------------------------------------------------------------------------//
+//
+//			.reviewsのアニメーション
+//
+const reviewsAnimation = gsap.timeline({
+  scrollTrigger: {
+    trigger: ".reviews",
+    start: "top 60%",
+  },
+});
+
+reviewsAnimation
+  .from(".reviews .reviews-title h3", { autoAlpha: 0, y: 40, duration: 0.8 })
+  .from(".reviews .review-list .review-item", { autoAlpha: 0, y: 30, stagger: 0.15 }, "<=0.15")
+  .from(".reviews .review-placeholder", { autoAlpha: 0, y: 20, duration: 0.6 }, "<=0.1");
+
+
+// start -----------------------------------------------------------------------------------//
+//
+//			.giftのアニメーション
+//
+const giftAnimation = gsap.timeline({
+  defaults: scrollFadeDefaults,
+  scrollTrigger: {
+    trigger: ".gift",
+    start: "top 55%",
+  },
+});
+
+giftAnimation
+  .from(".gift .gift-title h3", { duration: 0.9 })
+  .from(".gift .gift-body", { x: 60, y: 40 }, "<=0.15")
+  .from(".gift .gift-items li", { x: 80, stagger: 0.08 }, "<=0.1")
+  .from(".gift .gift-gallery img", { x: 60, y: 30, stagger: 0.1, filter: "blur(0px)" }, "<=0.1")
+  .from(".gift .gift-cta", { autoAlpha: 0, y: 24, filter: "blur(0px)", x: 0, duration: 0.6, ease: "power2.out" }, "<=0.05");
+
+
+// start -----------------------------------------------------------------------------------//
+//
+//			.faqのアニメーション
+//
+const faqAnimation = gsap.timeline({
+  scrollTrigger: {
+    trigger: ".faq",
+    start: "top 60%",
+  },
+});
+
+faqAnimation
+  .from(".faq .faq-title h3", { autoAlpha: 0, y: -40, duration: 0.8 })
+  .from(".faq .faq-title h2", { autoAlpha: 0, y: 30, duration: 0.7 }, "<=0.1")
+  .from(".faq .faq-item", { autoAlpha: 0, y: 30, stagger: 0.1 }, "<=0.15");
 
 
 // start -----------------------------------------------------------------------------------//

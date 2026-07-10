@@ -3,6 +3,7 @@
 /*============================================
 	― 変数設定
 =============================================*/
+@import url(/Users/yuka/works/okometo/css/vendors/reset.css);
 @font-face {
   font-family: 'Shippori Mincho';
   src: url("../webfonts/Subset-ShipporiMincho-Medium.woff2") format("woff2"), url("../webfonts/Subset-ShipporiMincho-Medium.woff") format("woff");
@@ -108,28 +109,28 @@ body {
 /**********************************************************************************
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □  
 
-◆	Stylesheet: 1024px～1280px(iPad縦からiPad横)までのモニタで適用	◆
+◆	Stylesheet: 1025px～1280px(iPad縦からiPad横)までのモニタで適用	◆
 
 start----------------------------------------------------------------------------*/
-/* 1024px～1280px responsive-close */
+/* 1025px～1280px responsive-close */
 /**********************************************************************************
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □  
 
-◆	Stylesheet: 768px～1023px(iPad縦からiPad横)までのモニタで適用	◆
+◆	Stylesheet: 700px～1024px(iPad縦からiPad横)までのモニタで適用	◆
 
 start----------------------------------------------------------------------------*/
-/* 768px～1023px responsive-closed */
+/* 700px～1024px responsive-closed */
 /*end ----------------------------------------------------------------------------
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
 **********************************************************************************/
 /**********************************************************************************
  □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
 
-◆	Stylesheet: 767pxまで(スマホ)のモニタで適用	◆
+◆	Stylesheet: 699pxまで(スマホ)のモニタで適用	◆
 
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
 start----------------------------------------------------------------------------*/
-/* 767px responsive-closed */
+/* 699px responsive-closed */
 /*end ----------------------------------------------------------------------------
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
 **********************************************************************************/
@@ -167,19 +168,10 @@ start---------------------------------------------------------------------------
   position: relative;
   width: 100%;
   height: 100%;
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-orient: vertical;
-  -webkit-box-direction: normal;
-      -ms-flex-direction: column;
-          flex-direction: column;
-  -webkit-box-pack: center;
-      -ms-flex-pack: center;
-          justify-content: center;
-  -webkit-box-align: center;
-      -ms-flex-align: center;
-          align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
 
 .loading .container .text {
@@ -195,8 +187,7 @@ start---------------------------------------------------------------------------
   letter-spacing: 0.2em;
   line-height: 1.4;
   opacity: 0;
-  -webkit-transform: translateY(20px);
-          transform: translateY(20px);
+  transform: translateY(20px);
 }
 
 .loading .container .text .tagline {
@@ -204,8 +195,7 @@ start---------------------------------------------------------------------------
   font-size: 14px;
   letter-spacing: 0.1em;
   opacity: 0;
-  -webkit-transform: translateY(20px);
-          transform: translateY(20px);
+  transform: translateY(20px);
 }
 
 .loading .container .loading-gif {
@@ -216,24 +206,22 @@ start---------------------------------------------------------------------------
   border-radius: 50%;
   overflow: hidden;
   opacity: 0;
-  -webkit-transform: scale(0.8);
-          transform: scale(0.8);
+  transform: scale(0.8);
 }
 
 .loading .container .loading-gif img {
   width: 100%;
   height: 100%;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
 }
 
 /**********************************************************************************
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □  
 
-◆	Stylesheet: 1024px～1280px(iPad縦からiPad横)までのモニタで適用	◆
+◆	Stylesheet: 1025px～1280px(iPad縦からiPad横)までのモニタで適用	◆
 
 start----------------------------------------------------------------------------*/
-@media screen and (min-width: 1024px) and (max-width: 1280px) {
+@media screen and (min-width: 1025px) and (max-width: 1280px) {
   .loading .container .text .main {
     font-size: 32px;
   }
@@ -246,14 +234,14 @@ start---------------------------------------------------------------------------
   }
 }
 
-/* 1024px～1280px responsive-close */
+/* 1025px～1280px responsive-close */
 /**********************************************************************************
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □  
 
-◆	Stylesheet: 768px～1023px(iPad縦からiPad横)までのモニタで適用	◆
+◆	Stylesheet: 700px～1024px(iPad縦からiPad横)までのモニタで適用	◆
 
 start----------------------------------------------------------------------------*/
-@media screen and (min-width: 768px) and (max-width: 1023px) {
+@media screen and (min-width: 700px) and (max-width: 1024px) {
   .loading .container .text .main {
     font-size: 28px;
   }
@@ -266,18 +254,18 @@ start---------------------------------------------------------------------------
   }
 }
 
-/* 768px～1023px responsive-closed */
+/* 700px～1024px responsive-closed */
 /*end ----------------------------------------------------------------------------
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
 **********************************************************************************/
 /**********************************************************************************
  □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
 
-◆	Stylesheet: 767pxまで(スマホ)のモニタで適用	◆
+◆	Stylesheet: 699pxまで(スマホ)のモニタで適用	◆
 
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
 start----------------------------------------------------------------------------*/
-@media screen and (max-width: 767px) {
+@media screen and (max-width: 699px) {
   .loading .container .text .main {
     font-size: 24px;
   }
@@ -290,7 +278,7 @@ start---------------------------------------------------------------------------
   }
 }
 
-/* 767px responsive-closed */
+/* 699px responsive-closed */
 /*end ----------------------------------------------------------------------------
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
 **********************************************************************************/
@@ -321,13 +309,9 @@ start---------------------------------------------------------------------------
   background-position: center;
   background-repeat: no-repeat;
   /* ぼかしを効かせたい場合は色にアルファを持たせる */
-  -webkit-backdrop-filter: var(--nav-backdrop, none);
-          backdrop-filter: var(--nav-backdrop, none);
+  backdrop-filter: var(--nav-backdrop, none);
   border-bottom: 1px solid rgba(0, 0, 0, 0.1);
-  -webkit-transition: background-color .3s ease, background-image .3s ease, -webkit-backdrop-filter .3s ease;
-  transition: background-color .3s ease, background-image .3s ease, -webkit-backdrop-filter .3s ease;
   transition: background-color .3s ease, background-image .3s ease, backdrop-filter .3s ease;
-  transition: background-color .3s ease, background-image .3s ease, backdrop-filter .3s ease, -webkit-backdrop-filter .3s ease;
 }
 
 .navbar .container {
@@ -337,34 +321,19 @@ start---------------------------------------------------------------------------
 }
 
 .navbar nav {
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-align: center;
-      -ms-flex-align: center;
-          align-items: center;
-  -webkit-box-pack: justify;
-      -ms-flex-pack: justify;
-          justify-content: space-between;
+  align-items: center;
+  justify-content: space-between;
   padding: 10px 0;
   position: relative;
 }
 
 .navbar nav .brand {
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-orient: vertical;
-  -webkit-box-direction: normal;
-      -ms-flex-direction: column;
-          flex-direction: column;
+  flex-direction: column;
   line-height: 1.1;
-  -webkit-box-align: start;
-      -ms-flex-align: start;
-          align-items: flex-start;
-  -webkit-box-pack: start;
-      -ms-flex-pack: start;
-          justify-content: flex-start;
+  align-items: flex-start;
+  justify-content: flex-start;
   margin-left: 24px;
   position: fixed;
   left: 0;
@@ -390,8 +359,6 @@ start---------------------------------------------------------------------------
 
 .navbar nav .nav-list {
   /* デスクトップは横並び */
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
   list-style: none;
   margin: 0;
@@ -407,7 +374,6 @@ start---------------------------------------------------------------------------
   font-weight: 500;
   padding: 8px 16px;
   border-radius: 20px;
-  -webkit-transition: all 0.3s ease;
   transition: all 0.3s ease;
   position: relative;
 }
@@ -425,10 +391,8 @@ start---------------------------------------------------------------------------
   width: 0;
   height: 2px;
   background: #8B4513;
-  -webkit-transition: all 0.3s ease;
   transition: all 0.3s ease;
-  -webkit-transform: translateX(-50%);
-          transform: translateX(-50%);
+  transform: translateX(-50%);
 }
 
 .navbar nav .nav-list li a:hover::after {
@@ -436,12 +400,8 @@ start---------------------------------------------------------------------------
 }
 
 .navbar nav .nav-cta .btn-cta {
-  display: -webkit-inline-box;
-  display: -ms-inline-flexbox;
   display: inline-flex;
-  -webkit-box-align: center;
-      -ms-flex-align: center;
-          align-items: center;
+  align-items: center;
   gap: 8px;
   font-weight: 700;
 }
@@ -455,8 +415,6 @@ start---------------------------------------------------------------------------
 }
 
 .navbar nav .nav-cta .btn-cta .icon {
-  display: -webkit-inline-box;
-  display: -ms-inline-flexbox;
   display: inline-flex;
   line-height: 0;
 }
@@ -484,8 +442,7 @@ start---------------------------------------------------------------------------
   position: absolute;
   left: 50%;
   top: 50%;
-  -webkit-transform: translate(-50%, -50%);
-          transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
   margin: 0;
   text-align: center;
   /* メニュー操作を邪魔しないように重なり順とポインター挙動を調整 */
@@ -502,11 +459,9 @@ start---------------------------------------------------------------------------
 }
 
 .navbar.scrolled {
-  -webkit-box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
-          box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
   background-color: rgba(255, 255, 255, 0.9);
-  -webkit-backdrop-filter: saturate(150%) blur(6px);
-          backdrop-filter: saturate(150%) blur(6px);
+  backdrop-filter: saturate(150%) blur(6px);
   background-image: none;
 }
 
@@ -538,32 +493,21 @@ start---------------------------------------------------------------------------
     min-height: 52px;
   }
   .navbar nav .nav-toggle {
-    display: -webkit-inline-box;
-    display: -ms-inline-flexbox;
     display: inline-flex;
-    -webkit-box-align: center;
-        -ms-flex-align: center;
-            align-items: center;
-    -webkit-box-pack: center;
-        -ms-flex-pack: center;
-            justify-content: center;
-    -webkit-box-orient: vertical;
-    -webkit-box-direction: normal;
-        -ms-flex-direction: column;
-            flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
     gap: 5px;
     padding: 4px 0;
     background: transparent;
     border: none;
     cursor: pointer;
-    -webkit-transform-origin: center;
-            transform-origin: center;
+    transform-origin: center;
     position: absolute;
     top: 50%;
     right: 16px;
     left: auto;
-    -webkit-transform: translateY(-50%);
-            transform: translateY(-50%);
+    transform: translateY(-50%);
     z-index: 1001;
     /* 開いた時にハンバーガー→バツ印へ */
   }
@@ -574,36 +518,27 @@ start---------------------------------------------------------------------------
     background-color: #333;
     /* 色は好みに応じて */
     border-radius: 1.5px;
-    -webkit-transition: all 0.3s ease;
     transition: all 0.3s ease;
   }
   .navbar nav .nav-toggle[aria-expanded="true"] .bar:nth-child(1) {
-    -webkit-transform: translateY(7px) rotate(45deg);
-            transform: translateY(7px) rotate(45deg);
+    transform: translateY(7px) rotate(45deg);
   }
   .navbar nav .nav-toggle[aria-expanded="true"] .bar:nth-child(2) {
     opacity: 0;
-    -webkit-transform: scaleX(0);
-            transform: scaleX(0);
+    transform: scaleX(0);
   }
   .navbar nav .nav-toggle[aria-expanded="true"] .bar:nth-child(3) {
-    -webkit-transform: translateY(-7px) rotate(-45deg);
-            transform: translateY(-7px) rotate(-45deg);
+    transform: translateY(-7px) rotate(-45deg);
   }
   .navbar nav .brand {
     position: absolute;
     left: 0;
     margin-left: 12px;
     top: 75%;
-    -webkit-transform: translateY(-50%);
-            transform: translateY(-50%);
+    transform: translateY(-50%);
     height: 52px;
-    display: -webkit-box;
-    display: -ms-flexbox;
     display: flex;
-    -webkit-box-align: center;
-        -ms-flex-align: center;
-            align-items: center;
+    align-items: center;
   }
   .navbar nav .brand .title {
     font-size: 13px;
@@ -632,41 +567,29 @@ start---------------------------------------------------------------------------
     padding: calc(var(--navbar-height, 52px) + 8px) 0.7rem 2.4rem;
     /* ヘッダー高さ分を上に確保して全画面化 */
     /* Fallback first (legacy browsers) */
-    background: url("../../images/navbar-bg-800.jpg") center center/cover no-repeat;
+    background: url("../../images/background/navbar-bg-800.jpg") center center/cover no-repeat;
     /* Default for small phones (<=480px) */
-    background-image: -webkit-image-set(url("../../images/navbar-bg-800.avif") type("image/avif"), url("../../images/navbar-bg-800.webp") type("image/webp"), url("../../images/navbar-bg-800.jpg") type("image/jpeg"));
-    background-image: image-set(url("../../images/navbar-bg-800.avif") type("image/avif"), url("../../images/navbar-bg-800.webp") type("image/webp"), url("../../images/navbar-bg-800.jpg") type("image/jpeg"));
+    background-image: image-set(url("../../images/background/navbar-bg-800.avif") type("image/avif"), url("../../images/background/navbar-bg-800.webp") type("image/webp"), url("../../images/background/navbar-bg-800.jpg") type("image/jpeg"));
     /* Larger phones & small tablets (481–960px) */
-    -webkit-box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
-    -webkit-box-orient: vertical;
-    -webkit-box-direction: normal;
-        -ms-flex-direction: column;
-            flex-direction: column;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    flex-direction: column;
     gap: 0.4rem;
     z-index: 1000;
-    -webkit-box-align: center;
-        -ms-flex-align: center;
-            align-items: center;
+    align-items: center;
     /* 中央寄せ */
-    -webkit-box-pack: center;
-        -ms-flex-pack: center;
-            justify-content: center;
+    justify-content: center;
     text-align: center;
   }
 }
 
 @media (max-width: 960px) and (min-width: 481px) and (max-width: 960px) {
   .navbar .nav-list {
-    background-image: -webkit-image-set(url("../../images/navbar-bg-1200.avif") type("image/avif"), url("../../images/navbar-bg-1200.webp") type("image/webp"), url("../../images/navbar-bg-1200.jpg") type("image/jpeg"));
-    background-image: image-set(url("../../images/navbar-bg-1200.avif") type("image/avif"), url("../../images/navbar-bg-1200.webp") type("image/webp"), url("../../images/navbar-bg-1200.jpg") type("image/jpeg"));
+    background-image: image-set(url("../../images/background/navbar-bg-1200.avif") type("image/avif"), url("../../images/background/navbar-bg-1200.webp") type("image/webp"), url("../../images/background/navbar-bg-1200.jpg") type("image/jpeg"));
   }
 }
 
 @media (max-width: 960px) {
   .navbar .nav-list[data-open] {
-    display: -webkit-box !important;
-    display: -ms-flexbox !important;
     display: flex !important;
     pointer-events: auto;
     /* ← 開いた状態ではクリック可能にする */
@@ -686,10 +609,7 @@ start---------------------------------------------------------------------------
     padding: 0.25em 0;
     border-radius: 12px;
     /* 角も少し控えめに */
-    -webkit-transition: color 0.2s, background 0.2s, font-size 0.22s cubic-bezier(0.4, 0, 0.2, 1), -webkit-filter 0.2s;
-    transition: color 0.2s, background 0.2s, font-size 0.22s cubic-bezier(0.4, 0, 0.2, 1), -webkit-filter 0.2s;
     transition: color 0.2s, background 0.2s, filter 0.2s, font-size 0.22s cubic-bezier(0.4, 0, 0.2, 1);
-    transition: color 0.2s, background 0.2s, filter 0.2s, font-size 0.22s cubic-bezier(0.4, 0, 0.2, 1), -webkit-filter 0.2s;
     display: inline-block;
     text-align: center;
     position: relative;
@@ -704,22 +624,19 @@ start---------------------------------------------------------------------------
     background: rgba(255, 255, 255, 0.5);
     opacity: 0;
     pointer-events: none;
-    -webkit-transition: opacity 0.2s;
     transition: opacity 0.2s;
     z-index: -1;
   }
   .navbar .nav-list a:hover, .navbar .nav-list a:focus {
     color: #6b4f1d !important;
-    -webkit-filter: brightness(1.1) !important;
-            filter: brightness(1.1) !important;
+    filter: brightness(1.1) !important;
   }
   .navbar .nav-list a:hover::before, .navbar .nav-list a:focus::before {
     opacity: 1;
   }
   .navbar .nav-list a:active {
     color: #a97c3a !important;
-    -webkit-filter: brightness(0.95) !important;
-            filter: brightness(0.95) !important;
+    filter: brightness(0.95) !important;
   }
   .navbar .nav-list a:active::before {
     opacity: 1;
@@ -751,7 +668,7 @@ section {
   margin-top: 0 !important;
   padding-top: var(--navbar-height, 80px);
   overflow: visible;
-  background: url("../../images/top-bg.jpg") no-repeat center center;
+  background: url("../../images/background/top-bg.jpg") no-repeat center center;
   background-size: cover;
   background-attachment: scroll;
 }
@@ -762,26 +679,16 @@ section {
 }
 
 .top .container nav {
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-align: center;
-      -ms-flex-align: center;
-          align-items: center;
-  -webkit-box-pack: justify;
-      -ms-flex-pack: justify;
-          justify-content: space-between;
+  align-items: center;
+  justify-content: space-between;
   margin-top: 0;
   padding-top: 0;
 }
 
 .top .container nav ul {
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-align: center;
-      -ms-flex-align: center;
-          align-items: center;
+  align-items: center;
 }
 
 .top .container nav ul li {
@@ -801,16 +708,9 @@ section {
 }
 
 .top .container .first-view {
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-align: start;
-      -ms-flex-align: start;
-          align-items: flex-start;
-  -webkit-box-orient: horizontal;
-  -webkit-box-direction: reverse;
-      -ms-flex-direction: row-reverse;
-          flex-direction: row-reverse;
+  align-items: flex-start;
+  flex-direction: row-reverse;
   margin: 0;
   margin-top: 0px;
   padding: 0 0 0 3%;
@@ -820,9 +720,7 @@ section {
   color: #343434;
   width: calc(100% - 50vw);
   padding: 50px 0 0 0;
-  -webkit-box-ordinal-group: 3;
-      -ms-flex-order: 2;
-          order: 2;
+  order: 2;
   text-align: left;
   /* PCではh1/h2ブロックを左寄せ */
 }
@@ -857,7 +755,7 @@ section {
 }
 
 .top .container .first-view .text ul li {
-  background: url(../images/verify.svg) no-repeat 0 center;
+  background: url(../images/icon/verify.svg) no-repeat 0 center;
   background-size: 20px auto;
   font-size: 20px;
   padding: 5px 20px 5px 30px;
@@ -875,9 +773,7 @@ section {
 
 .top .container .first-view .splide {
   width: 50vw;
-  -webkit-box-ordinal-group: 2;
-      -ms-flex-order: 1;
-          order: 1;
+  order: 1;
 }
 
 .top .container .first-view .splide .splide__track {
@@ -904,28 +800,38 @@ section {
 
 .top .container .first-view .splide .splide__track .splide__list .splide__slide .thumb img {
   border-radius: 50%;
-  -webkit-transition: 8s ease-out;
   transition: 8s ease-out;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   width: 100%;
   height: 100%;
 }
 
 .top .container .first-view .splide .splide__track .splide__list .splide__slide.is-active .thumb img {
-  -webkit-transform: scale(1.15);
-          transform: scale(1.15);
-  -webkit-transition-delay: 0s;
-          transition-delay: 0s;
+  transform: scale(1.15);
+  transition-delay: 0s;
+}
+
+.intro-lead {
+  margin-top: 20px;
+}
+
+.intro-lead p {
+  line-height: 2;
+  font-size: 17px;
+  color: #343434;
+}
+
+.intro-lead p + p {
+  margin-top: 8px;
 }
 
 /**********************************************************************************
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □  
 
-◆	Stylesheet: 1024px～1280px(iPad縦からiPad横)までのモニタで適用	◆
+◆	Stylesheet: 1025px～1280px(iPad縦からiPad横)までのモニタで適用	◆
 
 start----------------------------------------------------------------------------*/
-@media screen and (min-width: 1024px) and (max-width: 1280px) {
+@media screen and (min-width: 1025px) and (max-width: 1280px) {
   .header .container {
     max-width: 1920px;
     margin: 0 auto 0;
@@ -991,27 +897,24 @@ start---------------------------------------------------------------------------
     height: 50vw;
   }
   .header .container .first-view .splide .splide__track .splide__list .splide__slide .thumb img {
-    -o-object-fit: cover;
-       object-fit: cover;
+    object-fit: cover;
     width: 100%;
     height: 100%;
   }
   .header .container .first-view .splide .splide__track .splide__list .splide__slide.is-active .thumb img {
-    -webkit-transform: scale(1.15);
-            transform: scale(1.15);
-    -webkit-transition-delay: 0s;
-            transition-delay: 0s;
+    transform: scale(1.15);
+    transition-delay: 0s;
   }
 }
 
-/* 1024px～1280px responsive-close */
+/* 1025px～1280px responsive-close */
 /**********************************************************************************
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □  
 
-◆	Stylesheet: 768px～1023px(iPad縦からiPad横)までのモニタで適用	◆
+◆	Stylesheet: 700px～1024px(iPad縦からiPad横)までのモニタで適用	◆
 
 start----------------------------------------------------------------------------*/
-@media screen and (min-width: 768px) and (max-width: 1023px) {
+@media screen and (min-width: 700px) and (max-width: 1024px) {
   .top .container {
     max-width: 1920px;
     margin: 0 auto 0;
@@ -1022,120 +925,58 @@ start---------------------------------------------------------------------------
     padding: 0 !important;
     padding-left: 0 !important;
     margin-top: 0 !important;
-    display: -ms-grid;
     display: grid;
-    -ms-grid-columns: 54% 44%;
-        grid-template-columns: 54% 44%;
-    /* 54% + 44% + 2% gap = 100% で見切れ防止 */
-    grid-auto-rows: auto;
-    -webkit-box-align: start;
-        -ms-flex-align: start;
-            align-items: start;
-    -webkit-column-gap: 2%;
-            column-gap: 2%;
-    /* 合計100%+gapでオーバーしないように */
-    justify-items: start;
-    /* グリッド内のアイテムを左寄せ */
+    grid-template-columns: minmax(0, 54%) minmax(0, 44%);
+    align-items: start;
+    column-gap: 2%;
   }
   .top .container .first-view .text {
-    display: contents;
-    /* 子要素をグリッド直下に */
-    padding: 0;
+    grid-column: 1;
+    grid-row: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    min-width: 0;
+    padding: 0 8px 24px clamp(20px, 4vw, 48px);
     margin: 0;
-    padding-left: 48px;
   }
   .top .container .first-view .text h2, .top .container .first-view .text h1 {
-    padding-left: 24px;
-    /* 少し狭めて左余白を縮小 */
+    width: 100%;
+    padding: 0;
+    margin: 0;
   }
   .top .container .first-view .text h2 .catch {
     margin-top: 0;
-    font-size: 3.0rem;
+    font-size: clamp(2.2rem, 4.2vw, 3rem);
+    line-height: 1.25;
+    letter-spacing: clamp(2px, 0.5vw, 5px);
     width: 100%;
-    /* カラム幅にフィットさせて横見切れ防止 */
     text-align: left;
   }
   .top .container .first-view .text h1 {
-    margin: -130px 0 0 0;
-    font-size: 2.0rem;
+    margin-top: clamp(12px, 2vw, 20px);
   }
-  .top .container .first-view .text ul {
-    grid-column: 1 / -1;
-    max-width: none;
+  .top .container .first-view .text h1 .catch {
+    font-size: clamp(1.35rem, 2.4vw, 2rem);
+    line-height: 1.5;
+    letter-spacing: 1px;
+  }
+  .top .container .first-view .text .intro-lead {
+    margin-top: clamp(12px, 2vw, 20px);
     width: 100%;
-    text-align: center;
-    margin: 20px 0;
-    margin-left: 0;
-    /* 左右中央に配置 */
-    display: -webkit-box;
-    display: -ms-flexbox;
-    display: flex;
-    -webkit-box-orient: vertical;
-    -webkit-box-direction: normal;
-        -ms-flex-direction: column;
-            flex-direction: column;
-    -webkit-box-align: center;
-        -ms-flex-align: center;
-            align-items: center;
-    /* マークと文字を中央揃え */
-    padding: 0;
   }
-  .top .container .first-view .text ul li {
-    display: -webkit-box;
-    display: -ms-flexbox;
-    display: flex;
-    -webkit-box-align: center;
-        -ms-flex-align: center;
-            align-items: center;
-    -webkit-box-pack: center;
-        -ms-flex-pack: center;
-            justify-content: center;
-    /* マーク＋テキスト全体を中央揃え */
-    background-position: left center;
-    background-repeat: no-repeat;
-    background-size: 16px auto;
-    padding-left: 25px;
-    /* マーク分の余白 */
-    width: auto;
-    margin-left: 0;
-  }
-  .top .container .first-view .text .sentence {
-    grid-column: 1 / -1;
-    max-width: 80%;
-    width: 80%;
-    margin: 18px auto 0;
-    text-align: center;
-    margin-left: auto;
-    margin-right: auto;
-    display: -webkit-box;
-    display: -ms-flexbox;
-    display: flex;
-    -webkit-box-orient: vertical;
-    -webkit-box-direction: normal;
-        -ms-flex-direction: column;
-            flex-direction: column;
-    -webkit-box-align: center;
-        -ms-flex-align: center;
-            align-items: center;
-    -webkit-box-pack: center;
-        -ms-flex-pack: center;
-            justify-content: center;
-  }
-  .top .container .first-view .text .sentence p {
-    max-width: 90%;
-    text-align: center;
+  .top .container .first-view .text .intro-lead p {
+    font-size: clamp(14px, 1.7vw, 17px);
+    line-height: 1.85;
+    text-align: left;
   }
   .top .container .first-view .splide {
-    -ms-grid-column: 2;
     grid-column: 2;
-    -ms-grid-row: 1;
     grid-row: 1;
     width: 100%;
-    /* グリッド右カラムいっぱいに */
-    margin-top: 0;
-    /* はみ出し・余白の原因を防ぐ */
-    margin-left: 0;
-    /* はみ出し防止 */
+    margin: 0;
+    align-self: start;
   }
   .top .container .first-view .splide .splide__track .splide__list .splide__slide .thumb {
     right: auto;
@@ -1143,19 +984,21 @@ start---------------------------------------------------------------------------
     width: 100%;
     height: auto;
     aspect-ratio: 1 / 1;
-    /* 正円を維持しつつ横幅にフィット */
+  }
+  .top .container .first-view .splide .splide__track .splide__list .splide__slide .thumb img {
+    object-fit: cover;
   }
 }
 
-/* 768px～1023px responsive-closed */
+/* 700px～1024px responsive-closed */
 /**********************************************************************************
  □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
 
-◆	Stylesheet: 767pxまで(スマホ)のモニタで適用	◆
+◆	Stylesheet: 699pxまで(スマホ)のモニタで適用	◆
 
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
 start----------------------------------------------------------------------------*/
-@media screen and (max-width: 767px) {
+@media screen and (max-width: 699px) {
   .top {
     overflow: visible;
     background-attachment: scroll;
@@ -1172,16 +1015,9 @@ start---------------------------------------------------------------------------
     margin: 0 auto;
   }
   .top .container .first-view {
-    display: -webkit-box;
-    display: -ms-flexbox;
     display: flex;
-    -webkit-box-orient: vertical;
-    -webkit-box-direction: normal;
-        -ms-flex-direction: column;
-            flex-direction: column;
-    -webkit-box-align: center;
-        -ms-flex-align: center;
-            align-items: center;
+    flex-direction: column;
+    align-items: center;
     margin: 0;
     padding: 0 4%;
     min-height: calc(100vh - var(--navbar-height, 80px));
@@ -1189,9 +1025,7 @@ start---------------------------------------------------------------------------
   .top .container .first-view .splide {
     width: 90vw;
     max-width: 400px;
-    -webkit-box-ordinal-group: 2;
-        -ms-flex-order: 1;
-            order: 1;
+    order: 1;
     margin-bottom: 30px;
   }
   .top .container .first-view .splide .splide__track {
@@ -1217,42 +1051,28 @@ start---------------------------------------------------------------------------
   }
   .top .container .first-view .splide .splide__track .splide__list .splide__slide .thumb img {
     border-radius: 50%;
-    -webkit-transition: 8s ease-out;
     transition: 8s ease-out;
-    -o-object-fit: cover;
-       object-fit: cover;
+    object-fit: cover;
     width: 100%;
     height: 100%;
   }
   .top .container .first-view .splide .splide__track .splide__list .splide__slide.is-active .thumb img {
-    -webkit-transform: scale(1.15);
-            transform: scale(1.15);
-    -webkit-transition-delay: 0s;
-            transition-delay: 0s;
+    transform: scale(1.15);
+    transition-delay: 0s;
   }
   .top .container .first-view .text {
-    display: -webkit-box;
-    display: -ms-flexbox;
     display: flex;
-    -webkit-box-orient: vertical;
-    -webkit-box-direction: normal;
-        -ms-flex-direction: column;
-            flex-direction: column;
+    flex-direction: column;
     gap: 14px;
     width: 100%;
     padding: 0;
     text-align: center;
-    -webkit-box-ordinal-group: 3;
-        -ms-flex-order: 2;
-            order: 2;
+    order: 2;
     border-radius: 20px;
     padding: 30px 20px 40px;
     margin-bottom: 30px;
-    -webkit-box-shadow: 0 0px 30px rgba(0, 0, 0, 0.1);
-            box-shadow: 0 0px 30px rgba(0, 0, 0, 0.1);
-    -webkit-box-align: center;
-        -ms-flex-align: center;
-            align-items: center;
+    box-shadow: 0 0px 30px rgba(0, 0, 0, 0.1);
+    align-items: center;
     /* スマホ時は中央寄せ */
   }
   .top .container .first-view .text h2 {
@@ -1306,7 +1126,7 @@ start---------------------------------------------------------------------------
   }
 }
 
-/* 767px responsive-closed */
+/* 699px responsive-closed */
 /*===================================================================================================
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
 
@@ -1319,8 +1139,7 @@ start---------------------------------------------------------------------------
   position: relative;
   color: #343434;
   /* デフォルト: 1200px版 */
-  background-image: -webkit-image-set(url("../images/stories-bg-1600.avif") type("image/avif"), url("../images/stories-bg-1600.webp") type("image/webp"), url("../images/stories-bg-1600.jpg") type("image/jpeg"));
-  background-image: image-set(url("../images/stories-bg-1600.avif") type("image/avif"), url("../images/stories-bg-1600.webp") type("image/webp"), url("../images/stories-bg-1600.jpg") type("image/jpeg"));
+  background-image: image-set(url("../images/stories/stories-bg-1600.avif") type("image/avif"), url("../images/stories/stories-bg-1600.webp") type("image/webp"), url("../images/stories/stories-bg-1600.jpg") type("image/jpeg"));
   background-size: cover;
 }
 
@@ -1369,8 +1188,6 @@ start---------------------------------------------------------------------------
 }
 
 .stories .container .splide .splide__track .splide__list {
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
   gap: 32px;
 }
@@ -1378,8 +1195,7 @@ start---------------------------------------------------------------------------
 .stories .container .splide .splide__track .splide__list .splide__slide {
   position: relative;
   color: #000000;
-  -webkit-box-shadow: rgba(153, 159, 163, 0.2) 0 7px 29px 0;
-          box-shadow: rgba(153, 159, 163, 0.2) 0 7px 29px 0;
+  box-shadow: rgba(153, 159, 163, 0.2) 0 7px 29px 0;
   background: #ffffff;
   cursor: pointer;
 }
@@ -1391,8 +1207,7 @@ start---------------------------------------------------------------------------
 }
 
 .stories .container .splide .splide__track .splide__list .splide__slide .thumb img {
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   width: 100%;
   height: 100%;
 }
@@ -1405,7 +1220,6 @@ start---------------------------------------------------------------------------
   display: inline-block;
   font-family: "Shippori Mincho";
   font-weight: 600;
-  background: -webkit-gradient(linear, left top, right top, from(#cbcbb6), to(#d6d2b6));
   background: linear-gradient(90deg, #cbcbb6 0%, #d6d2b6 100%);
   background-clip: text;
   -webkit-background-clip: text;
@@ -1434,10 +1248,10 @@ start---------------------------------------------------------------------------
 /**********************************************************************************
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □  
 
-◆	Stylesheet: 1024px～1280px(iPad縦からiPad横)までのモニタで適用	◆
+◆	Stylesheet: 1025px～1280px(iPad縦からiPad横)までのモニタで適用	◆
 
 start----------------------------------------------------------------------------*/
-@media screen and (min-width: 1024px) and (max-width: 1280px) {
+@media screen and (min-width: 1025px) and (max-width: 1280px) {
   .stories .bg {
     left: 0;
     top: 0;
@@ -1464,8 +1278,6 @@ start---------------------------------------------------------------------------
     padding: 0 0 70px 0;
   }
   .stories .container .splide .splide__track .splide__list {
-    display: -webkit-box;
-    display: -ms-flexbox;
     display: flex;
     gap: 28px;
   }
@@ -1478,8 +1290,7 @@ start---------------------------------------------------------------------------
     height: 400px;
   }
   .stories .container .splide .splide__track .splide__list .splide__slide .thumb img {
-    -o-object-fit: cover;
-       object-fit: cover;
+    object-fit: cover;
     width: 100%;
     height: 100%;
   }
@@ -1504,14 +1315,14 @@ start---------------------------------------------------------------------------
   }
 }
 
-/* 1024px～1280px responsive-close */
+/* 1025px～1280px responsive-close */
 /**********************************************************************************
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □  
 
-◆	Stylesheet: 768px～1023px(iPad縦からiPad横)までのモニタで適用	◆
+◆	Stylesheet: 700px～1024px(iPad縦からiPad横)までのモニタで適用	◆
 
 start----------------------------------------------------------------------------*/
-@media screen and (min-width: 768px) and (max-width: 1023px) {
+@media screen and (min-width: 700px) and (max-width: 1024px) {
   .stories .bg {
     left: 0;
     top: 0;
@@ -1538,8 +1349,6 @@ start---------------------------------------------------------------------------
     padding: 0 0 70px 0;
   }
   .stories .container .splide .splide__track .splide__list {
-    display: -webkit-box;
-    display: -ms-flexbox;
     display: flex;
     gap: 20px;
   }
@@ -1552,8 +1361,7 @@ start---------------------------------------------------------------------------
     height: 300px;
   }
   .stories .container .splide .splide__track .splide__list .splide__slide .thumb img {
-    -o-object-fit: cover;
-       object-fit: cover;
+    object-fit: cover;
     width: 100%;
     height: 100%;
   }
@@ -1578,21 +1386,20 @@ start---------------------------------------------------------------------------
   }
 }
 
-/* 768px～1023px responsive-closed */
+/* 700px～1024px responsive-closed */
 /*end ----------------------------------------------------------------------------
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
 **********************************************************************************/
 /**********************************************************************************
  □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
 
-◆	Stylesheet: 767pxまで(スマホ)のモニタで適用	◆
+◆	Stylesheet: 699pxまで(スマホ)のモニタで適用	◆
 
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
 start----------------------------------------------------------------------------*/
-@media screen and (max-width: 767px) {
+@media screen and (max-width: 699px) {
   .stories {
-    background-image: -webkit-image-set(url("../images/stories-bg-800.avif") type("image/avif"), url("../images/stories-bg-800.webp") type("image/webp"), url("../images/stories-bg-800.jpg") type("image/jpeg"));
-    background-image: image-set(url("../images/stories-bg-800.avif") type("image/avif"), url("../images/stories-bg-800.webp") type("image/webp"), url("../images/stories-bg-800.jpg") type("image/jpeg"));
+    background-image: image-set(url("../images/stories/stories-bg-800.avif") type("image/avif"), url("../images/stories/stories-bg-800.webp") type("image/webp"), url("../images/stories/stories-bg-800.jpg") type("image/jpeg"));
   }
   .stories .bg {
     left: 0;
@@ -1620,8 +1427,6 @@ start---------------------------------------------------------------------------
     padding: 0 0 55px 0;
   }
   .stories .container .splide .splide__track .splide__list {
-    display: -webkit-box;
-    display: -ms-flexbox;
     display: flex;
     gap: 12px;
   }
@@ -1631,8 +1436,7 @@ start---------------------------------------------------------------------------
     height: 300px;
   }
   .stories .container .splide .splide__track .splide__list .splide__slide .thumb img {
-    -o-object-fit: cover;
-       object-fit: cover;
+    object-fit: cover;
     width: 100%;
     height: 100%;
   }
@@ -1659,10 +1463,7 @@ start---------------------------------------------------------------------------
     position: absolute;
     left: 50%;
     bottom: 10px;
-    -webkit-transform: translateX(-50%);
-            transform: translateX(-50%);
-    display: -webkit-box;
-    display: -ms-flexbox;
+    transform: translateX(-50%);
     display: flex;
     gap: 8px;
     z-index: 10;
@@ -1676,7 +1477,6 @@ start---------------------------------------------------------------------------
     border-radius: 50%;
     background: #ccc;
     border: none;
-    -webkit-transition: background 0.2s;
     transition: background 0.2s;
     padding: 0;
   }
@@ -1686,29 +1486,20 @@ start---------------------------------------------------------------------------
   .stories .container .splide .splide__arrow {
     position: absolute;
     top: 50%;
-    -webkit-transform: translateY(-50%);
-            transform: translateY(-50%);
+    transform: translateY(-50%);
     width: 36px;
     height: 36px;
     background: rgba(255, 255, 255, 0.8);
     border-radius: 50%;
     border: none;
-    -webkit-box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
     color: #8B4513;
     font-size: 20px;
     z-index: 11;
     cursor: pointer;
-    display: -webkit-box;
-    display: -ms-flexbox;
     display: flex;
-    -webkit-box-align: center;
-        -ms-flex-align: center;
-            align-items: center;
-    -webkit-box-pack: center;
-        -ms-flex-pack: center;
-            justify-content: center;
-    -webkit-transition: background 0.2s;
+    align-items: center;
+    justify-content: center;
     transition: background 0.2s;
   }
   .stories .container .splide .splide__arrow--prev {
@@ -1719,7 +1510,7 @@ start---------------------------------------------------------------------------
   }
 }
 
-/* 767px responsive-closed */
+/* 699px responsive-closed */
 /*end ----------------------------------------------------------------------------
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
 **********************************************************************************/
@@ -1742,15 +1533,13 @@ start---------------------------------------------------------------------------
   z-index: 1;
   left: 50%;
   top: 50%;
-  -webkit-transform: translate(-50%, -50%);
-          transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
   width: 100%;
   height: 100%;
 }
 
 .message .bg-image img {
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   width: 100%;
   height: 100%;
 }
@@ -1762,7 +1551,6 @@ start---------------------------------------------------------------------------
   opacity: 0.85;
   left: 0;
   top: 0;
-  background: -webkit-gradient(linear, left top, right top, from(#202020), to(black));
   background: linear-gradient(90deg, #202020 0%, black 100%);
   mix-blend-mode: multiply;
   width: 100%;
@@ -1788,15 +1576,9 @@ start---------------------------------------------------------------------------
 .message .container {
   position: relative;
   z-index: 4;
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-align: center;
-      -ms-flex-align: center;
-          align-items: center;
-  -webkit-box-pack: center;
-      -ms-flex-pack: center;
-          justify-content: center;
+  align-items: center;
+  justify-content: center;
   max-width: 1920px;
   margin: 0 auto 0;
 }
@@ -1806,30 +1588,18 @@ start---------------------------------------------------------------------------
 }
 
 .message .container .mark-wrapper ul {
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-align: center;
-      -ms-flex-align: center;
-          align-items: center;
-  -webkit-box-pack: center;
-      -ms-flex-pack: center;
-          justify-content: center;
+  align-items: center;
+  justify-content: center;
   margin: 20px 0 0 0;
 }
 
 .message .container .mark-wrapper ul li {
   visibility: hidden;
   position: relative;
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-align: center;
-      -ms-flex-align: center;
-          align-items: center;
-  -webkit-box-pack: center;
-      -ms-flex-pack: center;
-          justify-content: center;
+  align-items: center;
+  justify-content: center;
   width: 220px;
   height: 220px;
   margin: 0 30px 0 0;
@@ -1843,23 +1613,14 @@ start---------------------------------------------------------------------------
   border: 3px solid rgba(139, 139, 139, 0.7);
   border-top-color: #d6d6d6;
   border-radius: 50%;
-  -webkit-animation: message-mark-spin 3s ease-in-out infinite;
-          animation: message-mark-spin 3s ease-in-out infinite;
+  animation: message-mark-spin 3s ease-in-out infinite;
   width: 100%;
   height: 100%;
 }
 
-@-webkit-keyframes message-mark-spin {
-  to {
-    -webkit-transform: rotate(360deg);
-            transform: rotate(360deg);
-  }
-}
-
 @keyframes message-mark-spin {
   to {
-    -webkit-transform: rotate(360deg);
-            transform: rotate(360deg);
+    transform: rotate(360deg);
   }
 }
 
@@ -1887,18 +1648,15 @@ start---------------------------------------------------------------------------
 }
 
 .message .container .mark-wrapper ul:nth-child(1) li:nth-child(2)::after {
-  -webkit-animation-delay: 0.4s;
-          animation-delay: 0.4s;
+  animation-delay: 0.4s;
 }
 
 .message .container .mark-wrapper ul:nth-child(2) li:nth-child(1)::after {
-  -webkit-animation-delay: 0.8s;
-          animation-delay: 0.8s;
+  animation-delay: 0.8s;
 }
 
 .message .container .mark-wrapper ul:nth-child(2) li:nth-child(3)::after {
-  -webkit-animation-delay: 1.2s;
-          animation-delay: 1.2s;
+  animation-delay: 1.2s;
 }
 
 .message .container .mark-wrapper ul:nth-child(3) {
@@ -1906,8 +1664,7 @@ start---------------------------------------------------------------------------
 }
 
 .message .container .mark-wrapper ul:nth-child(3) li:nth-child(1)::after {
-  -webkit-animation-delay: 1.6s;
-          animation-delay: 1.6s;
+  animation-delay: 1.6s;
 }
 
 .message .container .text {
@@ -1935,17 +1692,16 @@ start---------------------------------------------------------------------------
 /**********************************************************************************
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □  
 
-◆	Stylesheet: 1024px～1280px(iPad縦からiPad横)までのモニタで適用	◆
+◆	Stylesheet: 1025px～1280px(iPad縦からiPad横)までのモニタで適用	◆
 
 start----------------------------------------------------------------------------*/
-@media screen and (min-width: 1024px) and (max-width: 1280px) {
+@media screen and (min-width: 1025px) and (max-width: 1280px) {
   .message {
     margin: 30px 0 0 0;
     padding: 40px 0 40px 0;
   }
   .message .bg-image img {
-    -o-object-fit: cover;
-       object-fit: cover;
+    object-fit: cover;
     width: 100%;
     height: 100%;
   }
@@ -2013,21 +1769,20 @@ start---------------------------------------------------------------------------
   }
 }
 
-/* 1024px～1280px responsive-close */
+/* 1025px～1280px responsive-close */
 /**********************************************************************************
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □  
 
-◆	Stylesheet: 768px～1023px(iPad縦からiPad横)までのモニタで適用	◆
+◆	Stylesheet: 700px～1024px(iPad縦からiPad横)までのモニタで適用	◆
 
 start----------------------------------------------------------------------------*/
-@media screen and (min-width: 768px) and (max-width: 1023px) {
+@media screen and (min-width: 700px) and (max-width: 1024px) {
   .message {
     margin: 30px 0 0 0;
     padding: 40px 0 40px 0;
   }
   .message .bg-image img {
-    -o-object-fit: cover;
-       object-fit: cover;
+    object-fit: cover;
     width: 100%;
     height: 100%;
   }
@@ -2098,25 +1853,24 @@ start---------------------------------------------------------------------------
   }
 }
 
-/* 768px～1023px responsive-closed */
+/* 700px～1024px responsive-closed */
 /*end ----------------------------------------------------------------------------
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
 **********************************************************************************/
 /**********************************************************************************
  □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
 
-◆	Stylesheet: 767pxまで(スマホ)のモニタで適用	◆
+◆	Stylesheet: 699pxまで(スマホ)のモニタで適用	◆
 
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
 start----------------------------------------------------------------------------*/
-@media screen and (max-width: 767px) {
+@media screen and (max-width: 699px) {
   .message {
     margin: 30px 0 0 0;
     padding: 20px 0 40px 0;
   }
   .message .bg-image img {
-    -o-object-fit: cover;
-       object-fit: cover;
+    object-fit: cover;
     width: 100%;
     height: 100%;
   }
@@ -2191,7 +1945,7 @@ start---------------------------------------------------------------------------
   }
 }
 
-/* 767px responsive-closed */
+/* 699px responsive-closed */
 /*end ----------------------------------------------------------------------------
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
 **********************************************************************************/
@@ -2213,15 +1967,9 @@ start---------------------------------------------------------------------------
 
 .charm .container .title {
   position: relative;
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-align: center;
-      -ms-flex-align: center;
-          align-items: center;
-  -webkit-box-pack: start;
-      -ms-flex-pack: start;
-          justify-content: flex-start;
+  align-items: center;
+  justify-content: flex-start;
   max-width: 1920px;
   height: 300px;
   margin: 0 auto 0;
@@ -2260,8 +2008,7 @@ start---------------------------------------------------------------------------
 }
 
 .charm .container .title .thumb img {
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   width: 100%;
   height: 100%;
 }
@@ -2274,22 +2021,15 @@ start---------------------------------------------------------------------------
 
 .charm .container .box-wrapper .box {
   position: relative;
-  -ms-flex-wrap: wrap;
-      flex-wrap: wrap;
+  flex-wrap: wrap;
   margin: 60px 0 0 0;
 }
 
 .charm .container .box-wrapper .box .box-top {
   position: relative;
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-align: center;
-      -ms-flex-align: center;
-          align-items: center;
-  -webkit-box-pack: center;
-      -ms-flex-pack: center;
-          justify-content: center;
+  align-items: center;
+  justify-content: center;
 }
 
 .charm .container .box-wrapper .box .box-top .thumb {
@@ -2300,8 +2040,7 @@ start---------------------------------------------------------------------------
 }
 
 .charm .container .box-wrapper .box .box-top .thumb img {
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   width: 100%;
   height: 100%;
 }
@@ -2318,7 +2057,6 @@ start---------------------------------------------------------------------------
   font-weight: 600;
   line-height: 1.0;
   opacity: 0.7;
-  background: -webkit-gradient(linear, left top, right top, from(#cbcbb6), to(#d6d2b6));
   background: linear-gradient(90deg, #cbcbb6 0%, #d6d2b6 100%);
   background-clip: text;
   -webkit-background-clip: text;
@@ -2364,7 +2102,7 @@ start---------------------------------------------------------------------------
 }
 
 .charm .container .box-wrapper .box .box-top .text ul li {
-  background: url(../images/gems.svg) no-repeat 0 center;
+  background: url(../images/icon/gems.svg) no-repeat 0 center;
   background-size: 20px auto;
   font-size: 20px;
   padding: 5px 20px 5px 30px;
@@ -2380,31 +2118,16 @@ start---------------------------------------------------------------------------
 }
 
 .charm .container .box-wrapper .box .box-top .text .geometory img {
-  -webkit-animation: 6s fuwafuwa infinite;
-          animation: 6s fuwafuwa infinite;
-}
-
-@-webkit-keyframes fuwafuwa {
-  0%,
-  100% {
-    -webkit-transform: translateY(0);
-            transform: translateY(0);
-  }
-  50% {
-    -webkit-transform: translateY(-40px);
-            transform: translateY(-40px);
-  }
+  animation: 6s fuwafuwa infinite;
 }
 
 @keyframes fuwafuwa {
   0%,
   100% {
-    -webkit-transform: translateY(0);
-            transform: translateY(0);
+    transform: translateY(0);
   }
   50% {
-    -webkit-transform: translateY(-40px);
-            transform: translateY(-40px);
+    transform: translateY(-40px);
   }
 }
 
@@ -2425,10 +2148,7 @@ start---------------------------------------------------------------------------
 }
 
 .charm .container .box-wrapper .box:nth-child(2n) .box-top {
-  -webkit-box-orient: horizontal;
-  -webkit-box-direction: reverse;
-      -ms-flex-direction: row-reverse;
-          flex-direction: row-reverse;
+  flex-direction: row-reverse;
 }
 
 .charm .container .box-wrapper .box:nth-child(2n) .box-top .text {
@@ -2439,13 +2159,76 @@ start---------------------------------------------------------------------------
   right: 70px;
 }
 
+.charm .hero-cta {
+  margin-bottom: 32px;
+}
+
+.variety-status {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 16px 0 0;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.status-badge.status-growing {
+  background: rgba(47, 93, 58, 0.12);
+  color: #2f5d3a;
+}
+
+.status-badge.status-reservation {
+  background: rgba(139, 69, 19, 0.12);
+  color: #8B4513;
+}
+
+.status-badge.status-onsale {
+  background: rgba(139, 69, 19, 0.15);
+  color: #8B4513;
+}
+
+.status-badge.status-soldout {
+  background: rgba(120, 120, 120, 0.12);
+  color: #666;
+}
+
+.variety-note {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #8B4513;
+  font-weight: 500;
+}
+
+.box .variety-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.box .variety-tags li {
+  background: rgba(203, 203, 182, 0.35);
+  background-image: none;
+  border-radius: 16px;
+  font-size: 14px;
+  padding: 4px 14px;
+  letter-spacing: 0.5px;
+}
+
 /**********************************************************************************
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □  
 
-◆	Stylesheet: 1024px～1280px(iPad縦からiPad横)までのモニタで適用	◆
+◆	Stylesheet: 1025px～1280px(iPad縦からiPad横)までのモニタで適用	◆
 
 start----------------------------------------------------------------------------*/
-@media screen and (min-width: 1024px) and (max-width: 1280px) {
+@media screen and (min-width: 1025px) and (max-width: 1280px) {
   .charm {
     padding: 80px 0 0 0;
   }
@@ -2474,8 +2257,7 @@ start---------------------------------------------------------------------------
     height: 450px;
   }
   .charm .container .title .thumb img {
-    -o-object-fit: cover;
-       object-fit: cover;
+    object-fit: cover;
     width: 100%;
     height: 100%;
   }
@@ -2525,7 +2307,7 @@ start---------------------------------------------------------------------------
     margin: 30px 0 0 0;
   }
   .charm .container .box-wrapper .box .box-top .text ul li {
-    background: url(../images/gems.svg) no-repeat 0 center;
+    background: url(../images/icon/gems.svg) no-repeat 0 center;
     background-size: 20px auto;
     font-size: 20px;
     padding: 5px 20px 5px 30px;
@@ -2556,14 +2338,14 @@ start---------------------------------------------------------------------------
   }
 }
 
-/* 1024px～1280px responsive-close */
+/* 1025px～1280px responsive-close */
 /**********************************************************************************
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □  
 
-◆	Stylesheet: 768px～1023px(iPad縦からiPad横)までのモニタで適用	◆
+◆	Stylesheet: 700px～1024px(iPad縦からiPad横)までのモニタで適用	◆
 
 start----------------------------------------------------------------------------*/
-@media screen and (min-width: 768px) and (max-width: 1023px) {
+@media screen and (min-width: 700px) and (max-width: 1024px) {
   .charm {
     padding: 80px 0 0 0;
   }
@@ -2592,8 +2374,7 @@ start---------------------------------------------------------------------------
     height: 450px;
   }
   .charm .container .title .thumb img {
-    -o-object-fit: cover;
-       object-fit: cover;
+    object-fit: cover;
     width: 100%;
     height: 100%;
   }
@@ -2646,7 +2427,7 @@ start---------------------------------------------------------------------------
     margin: 30px 0 0 0;
   }
   .charm .container .box-wrapper .box .box-top .text ul li {
-    background: url(../images/gems.svg) no-repeat 0 center;
+    background: url(../images/icon/gems.svg) no-repeat 0 center;
     background-size: 20px auto;
     font-size: 20px;
     padding: 5px 20px 5px 30px;
@@ -2677,18 +2458,18 @@ start---------------------------------------------------------------------------
   }
 }
 
-/* 768px～1023px responsive-closed */
+/* 700px～1024px responsive-closed */
 /*end ----------------------------------------------------------------------------
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
 **********************************************************************************/
 /**********************************************************************************
  □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
 
-◆	Stylesheet: 767pxまで(スマホ)のモニタで適用	◆
+◆	Stylesheet: 699pxまで(スマホ)のモニタで適用	◆
 
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
 start----------------------------------------------------------------------------*/
-@media screen and (max-width: 767px) {
+@media screen and (max-width: 699px) {
   .charm {
     padding: 80px 0 0 0;
   }
@@ -2717,8 +2498,7 @@ start---------------------------------------------------------------------------
     height: 400px;
   }
   .charm .container .title .thumb img {
-    -o-object-fit: cover;
-       object-fit: cover;
+    object-fit: cover;
     width: 100%;
     height: 100%;
   }
@@ -2771,7 +2551,7 @@ start---------------------------------------------------------------------------
     margin: 30px 0 0 0;
   }
   .charm .container .box-wrapper .box .box-top .text ul li {
-    background: url(../images/gems.svg) no-repeat 0 center;
+    background: url(../images/icon/gems.svg) no-repeat 0 center;
     background-size: 3.5vw auto;
     font-size: 4.5vw;
     padding: 5px 20px 5px 4.25vw;
@@ -2802,7 +2582,7 @@ start---------------------------------------------------------------------------
   }
 }
 
-/* 767px responsive-closed */
+/* 699px responsive-closed */
 /*end ----------------------------------------------------------------------------
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
 **********************************************************************************/
@@ -2811,15 +2591,9 @@ start---------------------------------------------------------------------------
   min-height: 100vh;
   padding: 0;
   background-color: #F5F5F5;
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-align: center;
-      -ms-flex-align: center;
-          align-items: center;
-  -webkit-box-pack: center;
-      -ms-flex-pack: center;
-          justify-content: center;
+  align-items: center;
+  justify-content: center;
   overflow-x: hidden;
   overflow-y: visible;
   /* 背景メディア部分はそのまま */
@@ -2836,19 +2610,16 @@ start---------------------------------------------------------------------------
   position: absolute;
   top: 0;
   left: 50%;
-  -webkit-transform: translateX(-50%);
-          transform: translateX(-50%);
+  transform: translateX(-50%);
   height: 100% !important;
   /* 縦にフィット */
   width: auto;
   /* 横は比率維持で自動拡張 */
   aspect-ratio: 16 / 9;
   /* Vimeoの標準比率 */
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   /* 念のため */
-  -o-object-position: center;
-     object-position: center;
+  object-position: center;
   border: 0;
   max-width: none;
   max-height: none;
@@ -2868,8 +2639,7 @@ start---------------------------------------------------------------------------
 
 @media (prefers-reduced-motion: reduce) {
   .contact .video-background video {
-    -webkit-animation: none;
-            animation: none;
+    animation: none;
     opacity: 0 !important;
   }
   .contact .video-background img {
@@ -2889,15 +2659,9 @@ start---------------------------------------------------------------------------
   height: auto;
   min-height: 100dvh;
   /* 100vhよりモバイルで安全 */
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-align: center;
-      -ms-flex-align: center;
-          align-items: center;
-  -webkit-box-pack: end;
-      -ms-flex-pack: end;
-          justify-content: flex-end;
+  align-items: center;
+  justify-content: flex-end;
   padding-right: 8vw;
 }
 
@@ -2909,22 +2673,13 @@ start---------------------------------------------------------------------------
   border-radius: 20px;
   background: rgba(255, 255, 255, 0.08);
   border: 1.5px solid rgba(255, 255, 255, 0.25);
-  -webkit-box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.3);
-          box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.3);
   backdrop-filter: blur(15px);
   -webkit-backdrop-filter: blur(15px);
-  -webkit-animation: floatUp 4s ease-in-out infinite alternate;
-          animation: floatUp 4s ease-in-out infinite alternate;
-  display: -webkit-box;
-  display: -ms-flexbox;
+  animation: floatUp 4s ease-in-out infinite alternate;
   display: flex;
-  -webkit-box-orient: vertical;
-  -webkit-box-direction: normal;
-      -ms-flex-direction: column;
-          flex-direction: column;
-  -webkit-box-align: center;
-      -ms-flex-align: center;
-          align-items: center;
+  flex-direction: column;
+  align-items: center;
   text-align: center;
   gap: 18px;
   pointer-events: auto;
@@ -2948,7 +2703,6 @@ start---------------------------------------------------------------------------
   width: 50px;
   height: 2px;
   margin: 12px auto 0;
-  background: -webkit-gradient(linear, left top, right top, from(rgba(255, 255, 255, 0.7)), to(rgba(255, 255, 255, 0.3)));
   background: linear-gradient(90deg, rgba(255, 255, 255, 0.7) 0%, rgba(255, 255, 255, 0.3) 100%);
   border-radius: 2px;
 }
@@ -2958,30 +2712,19 @@ start---------------------------------------------------------------------------
   height: 48px !important;
   max-width: none !important;
   max-height: none !important;
-  -o-object-fit: contain;
-     object-fit: contain;
+  object-fit: contain;
   display: block;
-  -webkit-box-flex: 0;
-      -ms-flex: 0 0 auto;
-          flex: 0 0 auto;
-  -webkit-filter: brightness(1.3) contrast(1.15) saturate(1.1);
-          filter: brightness(1.3) contrast(1.15) saturate(1.1);
-  -webkit-transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  flex: 0 0 auto;
+  filter: brightness(1.3) contrast(1.15) saturate(1.1);
   transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
   position: relative;
   z-index: 3;
 }
 
 .contact .contact-actions a {
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-align: center;
-      -ms-flex-align: center;
-          align-items: center;
-  -webkit-box-pack: start;
-      -ms-flex-pack: start;
-          justify-content: flex-start;
+  align-items: center;
+  justify-content: flex-start;
   gap: 24px;
   width: 100%;
   min-height: 80px;
@@ -2992,11 +2735,9 @@ start---------------------------------------------------------------------------
   color: rgba(255, 255, 255, 0.95);
   background: rgba(255, 255, 255, 0.06);
   border: 1px solid rgba(255, 255, 255, 0.15);
-  -webkit-box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
-          box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
-  -webkit-transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   position: relative;
   overflow: hidden;
@@ -3011,9 +2752,7 @@ start---------------------------------------------------------------------------
   height: 0;
   background: radial-gradient(circle, rgba(255, 255, 255, 0.2) 0%, transparent 70%);
   border-radius: 50%;
-  -webkit-transform: translate(-50%, -50%);
-          transform: translate(-50%, -50%);
-  -webkit-transition: all 0.6s ease;
+  transform: translate(-50%, -50%);
   transition: all 0.6s ease;
   opacity: 0;
 }
@@ -3021,10 +2760,8 @@ start---------------------------------------------------------------------------
 .contact .contact-actions a:hover {
   background: rgba(255, 255, 255, 0.15);
   border-color: rgba(255, 255, 255, 0.35);
-  -webkit-transform: translateY(-3px) scale(1.02);
-          transform: translateY(-3px) scale(1.02);
-  -webkit-box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
-          box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
 }
 
 .contact .contact-actions a:hover::before {
@@ -3034,35 +2771,23 @@ start---------------------------------------------------------------------------
 }
 
 .contact .contact-actions a:active {
-  -webkit-transform: translateY(-1px) scale(1.01);
-          transform: translateY(-1px) scale(1.01);
-  -webkit-box-shadow: 0 6px 12px rgba(0, 0, 0, 0.12);
-          box-shadow: 0 6px 12px rgba(0, 0, 0, 0.12);
+  transform: translateY(-1px) scale(1.01);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.12);
 }
 
 .contact .contact-actions a .icon {
-  -webkit-box-flex: 0;
-      -ms-flex: 0 0 auto;
-          flex: 0 0 auto;
-  display: -webkit-box;
-  display: -ms-flexbox;
+  flex: 0 0 auto;
   display: flex;
-  -webkit-box-align: center;
-      -ms-flex-align: center;
-          align-items: center;
-  -webkit-box-pack: center;
-      -ms-flex-pack: center;
-          justify-content: center;
+  align-items: center;
+  justify-content: center;
   width: 48px;
   height: 48px;
   position: relative;
   z-index: 2;
-  -webkit-transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
   transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
   background: none;
   border: none;
-  -webkit-box-shadow: none;
-          box-shadow: none;
+  box-shadow: none;
 }
 
 .contact .contact-actions a .icon::before {
@@ -3072,7 +2797,6 @@ start---------------------------------------------------------------------------
   border-radius: 50%;
   background: radial-gradient(circle, rgba(255, 255, 255, 0.3) 0%, rgba(255, 255, 255, 0.1) 30%, transparent 60%);
   opacity: 0;
-  -webkit-transition: all 0.4s ease;
   transition: all 0.4s ease;
   z-index: -1;
 }
@@ -3084,21 +2808,18 @@ start---------------------------------------------------------------------------
   border-radius: 50%;
   background: conic-gradient(from 0deg, transparent 0deg, rgba(255, 255, 255, 0.4) 90deg, transparent 180deg, rgba(255, 255, 255, 0.4) 270deg, transparent 360deg);
   opacity: 0;
-  -webkit-animation: spin 3s linear infinite;
-          animation: spin 3s linear infinite;
+  animation: spin 3s linear infinite;
   z-index: -1;
 }
 
 .contact .contact-actions a .icon img {
   position: relative;
   z-index: 3;
-  -webkit-filter: brightness(1.3) contrast(1.2) saturate(1.15) drop-shadow(0 4px 8px rgba(0, 0, 0, 0.4)) drop-shadow(0 0 12px rgba(255, 255, 255, 0.3));
-          filter: brightness(1.3) contrast(1.2) saturate(1.15) drop-shadow(0 4px 8px rgba(0, 0, 0, 0.4)) drop-shadow(0 0 12px rgba(255, 255, 255, 0.3));
+  filter: brightness(1.3) contrast(1.2) saturate(1.15) drop-shadow(0 4px 8px rgba(0, 0, 0, 0.4)) drop-shadow(0 0 12px rgba(255, 255, 255, 0.3));
 }
 
 .contact .contact-actions a:hover .icon {
-  -webkit-transform: scale(1.25) rotate(8deg);
-          transform: scale(1.25) rotate(8deg);
+  transform: scale(1.25) rotate(8deg);
 }
 
 .contact .contact-actions a:hover .icon::before {
@@ -3108,19 +2829,15 @@ start---------------------------------------------------------------------------
 
 .contact .contact-actions a:hover .icon::after {
   opacity: 1;
-  -webkit-animation-duration: 1.5s;
-          animation-duration: 1.5s;
+  animation-duration: 1.5s;
 }
 
 .contact .contact-actions a:hover .icon img {
-  -webkit-filter: brightness(1.5) contrast(1.3) saturate(1.3) drop-shadow(0 6px 12px rgba(0, 0, 0, 0.5)) drop-shadow(0 0 20px rgba(255, 255, 255, 0.6));
-          filter: brightness(1.5) contrast(1.3) saturate(1.3) drop-shadow(0 6px 12px rgba(0, 0, 0, 0.5)) drop-shadow(0 0 20px rgba(255, 255, 255, 0.6));
+  filter: brightness(1.5) contrast(1.3) saturate(1.3) drop-shadow(0 6px 12px rgba(0, 0, 0, 0.5)) drop-shadow(0 0 20px rgba(255, 255, 255, 0.6));
 }
 
 .contact .contact-actions a .catch {
-  -webkit-box-flex: 1;
-      -ms-flex: 1;
-          flex: 1;
+  flex: 1;
   text-align: left;
   z-index: 2;
 }
@@ -3132,13 +2849,11 @@ start---------------------------------------------------------------------------
   letter-spacing: 0.02em;
   margin: 0;
   text-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
-  -webkit-transition: all 0.3s ease;
   transition: all 0.3s ease;
 }
 
 .contact .contact-actions a:hover .catch p {
-  -webkit-transform: translateX(6px);
-          transform: translateX(6px);
+  transform: translateX(6px);
   text-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
 }
 
@@ -3192,9 +2907,7 @@ start---------------------------------------------------------------------------
 
 @media screen and (max-width: 1024px) {
   .contact .contact-actions .container {
-    -webkit-box-pack: center;
-        -ms-flex-pack: center;
-            justify-content: center;
+    justify-content: center;
     padding-right: 0;
   }
 }
@@ -3235,82 +2948,39 @@ start---------------------------------------------------------------------------
   }
 }
 
-@-webkit-keyframes spin {
-  0% {
-    -webkit-transform: rotate(0deg);
-            transform: rotate(0deg);
-  }
-  100% {
-    -webkit-transform: rotate(360deg);
-            transform: rotate(360deg);
-  }
-}
-
 @keyframes spin {
   0% {
-    -webkit-transform: rotate(0deg);
-            transform: rotate(0deg);
+    transform: rotate(0deg);
   }
   100% {
-    -webkit-transform: rotate(360deg);
-            transform: rotate(360deg);
-  }
-}
-
-@-webkit-keyframes floatUp {
-  0% {
-    -webkit-transform: translateY(0px);
-            transform: translateY(0px);
-    opacity: 0.95;
-  }
-  100% {
-    -webkit-transform: translateY(-6px);
-            transform: translateY(-6px);
-    opacity: 1;
+    transform: rotate(360deg);
   }
 }
 
 @keyframes floatUp {
   0% {
-    -webkit-transform: translateY(0px);
-            transform: translateY(0px);
+    transform: translateY(0px);
     opacity: 0.95;
   }
   100% {
-    -webkit-transform: translateY(-6px);
-            transform: translateY(-6px);
+    transform: translateY(-6px);
     opacity: 1;
-  }
-}
-
-@-webkit-keyframes slowZoom {
-  0% {
-    -webkit-transform: scale(1);
-            transform: scale(1);
-  }
-  100% {
-    -webkit-transform: scale(1.03);
-            transform: scale(1.03);
   }
 }
 
 @keyframes slowZoom {
   0% {
-    -webkit-transform: scale(1);
-            transform: scale(1);
+    transform: scale(1);
   }
   100% {
-    -webkit-transform: scale(1.03);
-            transform: scale(1.03);
+    transform: scale(1.03);
   }
 }
 
 /* ネスト場所を修正（.contact-actionsの外に） */
 @media screen and (max-width: 1024px) {
   .contact .container {
-    -webkit-box-pack: center;
-        -ms-flex-pack: center;
-            justify-content: center;
+    justify-content: center;
     padding-right: 0;
   }
 }
@@ -3318,15 +2988,9 @@ start---------------------------------------------------------------------------
 /* ID/クラスを実DOMに合わせて統一（例：.contactに合わせる）*/
 @media (max-width: 768px) {
   .contact {
-    display: -webkit-box;
-    display: -ms-flexbox;
     display: flex;
-    -webkit-box-align: center;
-        -ms-flex-align: center;
-            align-items: center;
-    -webkit-box-pack: center;
-        -ms-flex-pack: center;
-            justify-content: center;
+    align-items: center;
+    justify-content: center;
     min-height: 100dvh;
     padding-right: 0 !important;
   }
@@ -3336,16 +3000,9 @@ start---------------------------------------------------------------------------
     max-width: 100%;
   }
   .contact .contact-links {
-    display: -webkit-box;
-    display: -ms-flexbox;
     display: flex;
-    -webkit-box-orient: vertical;
-    -webkit-box-direction: normal;
-        -ms-flex-direction: column;
-            flex-direction: column;
-    -webkit-box-align: center;
-        -ms-flex-align: center;
-            align-items: center;
+    flex-direction: column;
+    align-items: center;
     gap: 15px;
   }
 }
@@ -3371,51 +3028,31 @@ start---------------------------------------------------------------------------
   max-width: 1000px;
   margin: 0 auto;
   padding: 0 20px;
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-orient: vertical;
-  -webkit-box-direction: normal;
-      -ms-flex-direction: column;
-          flex-direction: column;
-  -webkit-box-align: center;
-      -ms-flex-align: center;
-          align-items: center;
-  -webkit-box-pack: center;
-      -ms-flex-pack: center;
-          justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
   gap: 16px;
 }
 
 .footer .footer-top {
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-orient: horizontal;
-  -webkit-box-direction: normal;
-      -ms-flex-direction: row;
-          flex-direction: row;
-  -webkit-box-pack: center;
-      -ms-flex-pack: center;
-          justify-content: center;
-  -webkit-box-align: center;
-      -ms-flex-align: center;
-          align-items: center;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
   gap: 16px;
   margin-bottom: 0px;
 }
 
 .footer .footer-top .logo {
   width: 200px;
-  -ms-flex-negative: 0;
-      flex-shrink: 0;
+  flex-shrink: 0;
 }
 
 .footer .footer-top .logo img {
   width: 100%;
   height: auto;
-  -webkit-filter: brightness(0) saturate(100%);
-          filter: brightness(0) saturate(100%);
+  filter: brightness(0) saturate(100%);
 }
 
 .footer .footer-top .logo img.white {
@@ -3424,9 +3061,7 @@ start---------------------------------------------------------------------------
 
 .footer .copyright {
   text-align: center;
-  -ms-flex-item-align: center;
-      -ms-grid-row-align: center;
-      align-self: center;
+  align-self: center;
   margin-bottom: 1em;
 }
 
@@ -3450,10 +3085,10 @@ start---------------------------------------------------------------------------
 /**********************************************************************************
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □  
 
-◆	Stylesheet: 1024px～1280px(iPad縦からiPad横)までのモニタで適用	◆
+◆	Stylesheet: 1025px～1280px(iPad縦からiPad横)までのモニタで適用	◆
 
 start----------------------------------------------------------------------------*/
-@media screen and (min-width: 1024px) and (max-width: 1280px) {
+@media screen and (min-width: 1025px) and (max-width: 1280px) {
   .footer {
     padding: 10px 0 0;
     background-color: #f5f5f5;
@@ -3469,14 +3104,14 @@ start---------------------------------------------------------------------------
   }
 }
 
-/* 1024px～1280px responsive-close */
+/* 1025px～1280px responsive-close */
 /**********************************************************************************
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □  
 
-◆	Stylesheet: 768px～1023px(iPad縦からiPad横)までのモニタで適用	◆
+◆	Stylesheet: 700px～1024px(iPad縦からiPad横)までのモニタで適用	◆
 
 start----------------------------------------------------------------------------*/
-@media screen and (min-width: 768px) and (max-width: 1023px) {
+@media screen and (min-width: 700px) and (max-width: 1024px) {
   .footer {
     padding: 10px 0 0;
     background-color: #f5f5f5;
@@ -3492,18 +3127,18 @@ start---------------------------------------------------------------------------
   }
 }
 
-/* 768px～1023px responsive-closed */
+/* 700px～1024px responsive-closed */
 /*end ----------------------------------------------------------------------------
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
 **********************************************************************************/
 /**********************************************************************************
  □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
 
-◆	Stylesheet: 767pxまで(スマホ)のモニタで適用	◆
+◆	Stylesheet: 699pxまで(スマホ)のモニタで適用	◆
 
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
 start----------------------------------------------------------------------------*/
-@media screen and (max-width: 767px) {
+@media screen and (max-width: 699px) {
   .footer {
     padding: 10px 0 0;
     background-color: #f5f5f5;
@@ -3534,7 +3169,550 @@ start---------------------------------------------------------------------------
   }
 }
 
-/* 767px responsive-closed */
+/* 699px responsive-closed */
+/*end ----------------------------------------------------------------------------
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+**********************************************************************************/
+/*===================================================================================================
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+
+〇 共通 CTA 〇
+
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+====================================================================================================*/
+/* ===============================
+    共通 CTA 
+   =============================== */
+.hero-cta,
+.section-cta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.btn-shop,
+.btn-line {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  min-width: 220px;
+  padding: 12px 28px;
+  border-radius: 28px;
+  font-weight: 600;
+  font-size: 16px;
+  letter-spacing: 1px;
+  text-decoration: none;
+  text-align: center;
+  box-sizing: border-box;
+  line-height: 1.4;
+  transition: opacity 0.25s ease, transform 0.25s ease, background-color 0.25s ease;
+}
+
+.btn-shop:hover,
+.btn-line:hover {
+  opacity: 0.92;
+  transform: translateY(-1px);
+}
+
+.btn-shop {
+  background: #4B3621;
+  color: #fff;
+  border: none;
+}
+
+.btn-line {
+  background: #6b7d62;
+  color: #fff;
+  border: none;
+  box-shadow: 0 2px 8px rgba(75, 54, 33, 0.12);
+}
+
+.btn-line:hover {
+  background: #5a6a52;
+  opacity: 1;
+}
+
+/**********************************************************************************
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □  
+
+◆	Stylesheet: 1025px～1280px(iPad縦からiPad横)までのモニタで適用	◆
+
+start----------------------------------------------------------------------------*/
+/* 1025px～1280px responsive-close */
+/**********************************************************************************
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □  
+
+◆	Stylesheet: 700px～1024px(iPad縦からiPad横)までのモニタで適用	◆
+
+start----------------------------------------------------------------------------*/
+/* 700px～1024px responsive-closed */
+/*end ----------------------------------------------------------------------------
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+**********************************************************************************/
+/**********************************************************************************
+ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+
+◆	Stylesheet: 699pxまで(スマホ)のモニタで適用	◆
+
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+start----------------------------------------------------------------------------*/
+/* 699px responsive-closed */
+/*end ----------------------------------------------------------------------------
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+**********************************************************************************/
+/*===================================================================================================
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+
+〇 sales-notice 〇
+
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+====================================================================================================*/
+.sales-notice {
+  padding: 40px 6%;
+}
+
+.sales-notice .notice-inner {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 28px 32px;
+  background: linear-gradient(135deg, rgba(255, 252, 245, 0.95) 0%, rgba(246, 240, 228, 0.95) 100%);
+  border-radius: 12px;
+  border: 1px solid rgba(139, 69, 19, 0.12);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+}
+
+.sales-notice .notice-lead {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #4B3621;
+  margin-bottom: 12px;
+}
+
+.sales-notice .notice-body {
+  font-size: 16px;
+  line-height: 1.9;
+  color: #343434;
+}
+
+.sales-notice .notice-body p + p {
+  margin-top: 8px;
+}
+
+/**********************************************************************************
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □  
+
+◆	Stylesheet: 1025px～1280px(iPad縦からiPad横)までのモニタで適用	◆
+
+start----------------------------------------------------------------------------*/
+/* 1025px～1280px responsive-close */
+/**********************************************************************************
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □  
+
+◆	Stylesheet: 700px～1024px(iPad縦からiPad横)までのモニタで適用	◆
+
+start----------------------------------------------------------------------------*/
+/* 700px～1024px responsive-closed */
+/*end ----------------------------------------------------------------------------
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+**********************************************************************************/
+/**********************************************************************************
+ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+
+◆	Stylesheet: 699pxまで(スマホ)のモニタで適用	◆
+
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+start----------------------------------------------------------------------------*/
+/* 699px responsive-closed */
+/*end ----------------------------------------------------------------------------
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+**********************************************************************************/
+/*===================================================================================================
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+
+〇 kodawari 〇
+
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+====================================================================================================*/
+.kodawari {
+  padding: 60px 6% 20px;
+}
+
+.kodawari .kodawari-title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.kodawari .kodawari-title h3 .catch {
+  font-family: "Shippori Mincho";
+  font-weight: 500;
+  letter-spacing: 8px;
+  font-size: clamp(36px, 6vw, 64px);
+}
+
+.kodawari .kodawari-title h2 {
+  margin-top: 16px;
+}
+
+.kodawari .kodawari-title h2 .catch {
+  font-weight: 600;
+  font-size: clamp(16px, 2.5vw, 22px);
+  line-height: 1.7;
+}
+
+.kodawari .kodawari-list {
+  max-width: 1080px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 24px;
+}
+
+.kodawari .kodawari-item {
+  background: linear-gradient(30deg, rgba(231, 237, 242, 0.9) 0%, rgba(244, 248, 252, 0.9) 35%, rgba(255, 255, 255, 0.9) 100%);
+  box-shadow: rgba(236, 236, 236, 0.2) 0 7px 29px 0;
+  border-radius: 8px;
+  padding: 28px 24px;
+}
+
+.kodawari .kodawari-item h4 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #4B3621;
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+.kodawari .kodawari-item p {
+  font-size: 15px;
+  line-height: 1.9;
+  color: #343434;
+}
+
+/**********************************************************************************
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □  
+
+◆	Stylesheet: 1025px～1280px(iPad縦からiPad横)までのモニタで適用	◆
+
+start----------------------------------------------------------------------------*/
+/* 1025px～1280px responsive-close */
+/**********************************************************************************
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □  
+
+◆	Stylesheet: 700px～1024px(iPad縦からiPad横)までのモニタで適用	◆
+
+start----------------------------------------------------------------------------*/
+/* 700px～1024px responsive-closed */
+/*end ----------------------------------------------------------------------------
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+**********************************************************************************/
+/**********************************************************************************
+ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+
+◆	Stylesheet: 699pxまで(スマホ)のモニタで適用	◆
+
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+start----------------------------------------------------------------------------*/
+@media screen and (max-width: 699px) {
+  .kodawari .kodawari-list {
+    grid-template-columns: 1fr;
+  }
+  .gift .gift-gallery {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+    gap: 16px;
+  }
+  .gift .gift-gallery img {
+    max-height: 220px;
+    height: auto;
+  }
+  .sales-notice {
+    padding: 32px 4%;
+  }
+  .sales-notice .notice-inner {
+    padding: 20px 18px;
+  }
+  .sales-notice .notice-lead {
+    font-size: 16px;
+  }
+  .sales-notice .notice-body {
+    font-size: 14px;
+  }
+}
+
+/* 699px responsive-closed */
+/*end ----------------------------------------------------------------------------
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+**********************************************************************************/
+/*===================================================================================================
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+
+〇 gift〇
+
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+====================================================================================================*/
+.gift {
+  padding: 60px 6%;
+}
+
+.gift .gift-title {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.gift .gift-title h3 .catch {
+  font-family: "Shippori Mincho";
+  font-weight: 500;
+  letter-spacing: 4px;
+  font-size: clamp(22px, 4.5vw, 36px);
+  line-height: 1.5;
+}
+
+.gift .gift-body {
+  max-width: 720px;
+  margin: 0 auto 28px;
+  text-align: center;
+  font-size: 16px;
+  line-height: 2;
+  color: #343434;
+}
+
+.gift .gift-items {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.gift .gift-items li {
+  background: url(../images/icon/gems.svg) no-repeat 0 center;
+  background-size: 16px auto;
+  padding: 4px 12px 4px 22px;
+  font-size: 15px;
+}
+
+.gift .gift-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  max-width: 680px;
+  margin: 0 auto 36px;
+  padding: 0 4%;
+}
+
+.gift .gift-gallery img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  max-height: 260px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(75, 54, 33, 0.1);
+}
+
+/**********************************************************************************
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □  
+
+◆	Stylesheet: 1025px～1280px(iPad縦からiPad横)までのモニタで適用	◆
+
+start----------------------------------------------------------------------------*/
+/* 1025px～1280px responsive-close */
+/**********************************************************************************
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □  
+
+◆	Stylesheet: 700px～1024px(iPad縦からiPad横)までのモニタで適用	◆
+
+start----------------------------------------------------------------------------*/
+/* 700px～1024px responsive-closed */
+/*end ----------------------------------------------------------------------------
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+**********************************************************************************/
+/**********************************************************************************
+ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+
+◆	Stylesheet: 699pxまで(スマホ)のモニタで適用	◆
+
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+start----------------------------------------------------------------------------*/
+/* 699px responsive-closed */
+/*end ----------------------------------------------------------------------------
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+**********************************************************************************/
+/*===================================================================================================
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+
+〇 reviews/FAC〇
+
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+====================================================================================================*/
+.reviews {
+  padding: 60px 6%;
+  background: rgba(246, 240, 228, 0.4);
+}
+
+.reviews .reviews-title {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.reviews .reviews-title h3 .catch {
+  font-family: "Shippori Mincho";
+  font-weight: 500;
+  letter-spacing: 6px;
+  font-size: clamp(28px, 5vw, 48px);
+}
+
+.reviews .review-list {
+  max-width: 900px;
+  margin: 0 auto;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.reviews .review-item {
+  background: #fff;
+  border-radius: 8px;
+  padding: 24px 28px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+}
+
+.reviews .review-item blockquote {
+  font-size: 16px;
+  line-height: 1.9;
+  color: #343434;
+  margin: 0;
+}
+
+.reviews .review-item blockquote::before {
+  content: "「";
+  color: #8B4513;
+}
+
+.reviews .review-item blockquote::after {
+  content: "」";
+  color: #8B4513;
+}
+
+.reviews .review-item .review-meta {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #888;
+}
+
+.reviews .review-placeholder {
+  text-align: center;
+  font-size: 15px;
+  color: #666;
+  line-height: 1.8;
+}
+
+.faq {
+  padding: 60px 6% 40px;
+}
+
+.faq .faq-title {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.faq .faq-title h3 .catch {
+  font-family: "Shippori Mincho";
+  font-weight: 500;
+  letter-spacing: 8px;
+  font-size: clamp(32px, 5vw, 56px);
+}
+
+.faq .faq-title h2 {
+  margin-top: 12px;
+}
+
+.faq .faq-title h2 .catch {
+  font-weight: 600;
+  font-size: clamp(15px, 2.5vw, 20px);
+}
+
+.faq .faq-list {
+  max-width: 760px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.faq .faq-item {
+  background: linear-gradient(30deg, rgba(231, 237, 242, 0.9) 0%, rgba(244, 248, 252, 0.9) 35%, rgba(255, 255, 255, 0.9) 100%);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.faq .faq-item summary {
+  padding: 18px 48px 18px 20px;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  list-style: none;
+  position: relative;
+}
+
+.faq .faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq .faq-item summary::after {
+  content: "+";
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 20px;
+  color: #8B4513;
+  transition: transform 0.2s;
+}
+
+.faq .faq-item[open] summary::after {
+  content: "−";
+}
+
+.faq .faq-item .faq-answer {
+  padding: 0 20px 18px;
+  font-size: 15px;
+  line-height: 1.9;
+  color: #343434;
+}
+
+/**********************************************************************************
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □  
+
+◆	Stylesheet: 1025px～1280px(iPad縦からiPad横)までのモニタで適用	◆
+
+start----------------------------------------------------------------------------*/
+/* 1025px～1280px responsive-close */
+/**********************************************************************************
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □  
+
+◆	Stylesheet: 700px～1024px(iPad縦からiPad横)までのモニタで適用	◆
+
+start----------------------------------------------------------------------------*/
+/* 700px～1024px responsive-closed */
+/*end ----------------------------------------------------------------------------
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+**********************************************************************************/
+/**********************************************************************************
+ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+
+◆	Stylesheet: 699pxまで(スマホ)のモニタで適用	◆
+
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+start----------------------------------------------------------------------------*/
+/* 699px responsive-closed */
 /*end ----------------------------------------------------------------------------
 □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
 **********************************************************************************/

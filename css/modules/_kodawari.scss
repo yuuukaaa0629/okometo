@@ -1,0 +1,119 @@
+@charset "utf-8";
+/*===================================================================================================
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+
+〇 kodawari 〇
+
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+====================================================================================================*/
+// --- お米づくりのこだわり ---
+.kodawari {
+    padding: 60px 6% 20px;
+    .kodawari-title {
+        text-align: center;
+        margin-bottom: 40px;
+        h3 .catch {
+            font-family: "Shippori Mincho";
+            font-weight: 500;
+            letter-spacing: 8px;
+            font-size: clamp(36px, 6vw, 64px);
+        }
+        h2 {
+            margin-top: 16px;
+            .catch {
+                font-weight: 600;
+                font-size: clamp(16px, 2.5vw, 22px);
+                line-height: 1.7;
+            }
+        }
+    }
+    .kodawari-list {
+        max-width: 1080px;
+        margin: 0 auto;
+        display: grid;
+        //grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 24px;
+    }
+    .kodawari-item {
+        background: $grade-slight;
+        box-shadow: $box-shadow-main;
+        border-radius: 8px;
+        padding: 28px 24px;
+        h4 {
+            font-size: 20px;
+            font-weight: 600;
+            color: #4B3621;
+            margin-bottom: 12px;
+            line-height: 1.5;
+        }
+        p {
+            font-size: 15px;
+            line-height: 1.9;
+            color: #343434;
+        }
+    }
+}
+/**********************************************************************************
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □  
+
+◆	Stylesheet: 1025px～1280px(iPad縦からiPad横)までのモニタで適用	◆
+
+start----------------------------------------------------------------------------*/
+
+@media screen and (min-width: 1025px) and (max-width: 1280px) {
+} /* 1025px～1280px responsive-close */
+
+
+
+/**********************************************************************************
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □  
+
+◆	Stylesheet: 700px～1024px(iPad縦からiPad横)までのモニタで適用	◆
+
+start----------------------------------------------------------------------------*/
+
+@media screen and (min-width: 700px) and (max-width: 1024px) {
+} /* 700px～1024px responsive-closed */
+
+/*end ----------------------------------------------------------------------------
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+**********************************************************************************/
+
+
+/**********************************************************************************
+ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+
+◆	Stylesheet: 699pxまで(スマホ)のモニタで適用	◆
+
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+start----------------------------------------------------------------------------*/
+@media screen and (max-width: 699px) {
+    .kodawari .kodawari-list {
+        grid-template-columns: 1fr;
+    }
+    .gift .gift-gallery {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+        gap: 16px;
+        img {
+            max-height: 220px;
+            height: auto;
+        }
+    }
+    .sales-notice {
+        padding: 32px 4%;
+        .notice-inner {
+            padding: 20px 18px;
+        }
+        .notice-lead { font-size: 16px; }
+        .notice-body { font-size: 14px; }
+    }
+} /* 699px responsive-closed */
+
+/*end ----------------------------------------------------------------------------
+□ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ □ 
+**********************************************************************************/
+
+
+
