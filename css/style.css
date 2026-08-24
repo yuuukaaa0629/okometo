@@ -4,6 +4,7 @@
 	― 変数設定
 =============================================*/
 @import url(/Users/yuka/works/okometo/css/vendors/reset.css);
+
 @font-face {
   font-family: 'Shippori Mincho';
   src: url("../webfonts/Subset-ShipporiMincho-Medium.woff2") format("woff2"), url("../webfonts/Subset-ShipporiMincho-Medium.woff") format("woff");
@@ -81,21 +82,27 @@
   .pc-disblock {
     display: none;
   }
+
   .pc-disline {
     display: none;
   }
+
   .pc-dislineblock {
     display: none;
   }
+
   .sp-disblock {
     display: block;
   }
+
   .sp-disline {
     display: inline;
   }
+
   .sp-dislineblock {
     display: inline-block;
   }
+
   .sp-none {
     display: none;
   }
@@ -225,9 +232,11 @@ start---------------------------------------------------------------------------
   .loading .container .text .main {
     font-size: 32px;
   }
+
   .loading .container .text .tagline {
     font-size: 13px;
   }
+
   .loading .container .loading-gif {
     width: 100px;
     height: 100px;
@@ -245,9 +254,11 @@ start---------------------------------------------------------------------------
   .loading .container .text .main {
     font-size: 28px;
   }
+
   .loading .container .text .tagline {
     font-size: 12px;
   }
+
   .loading .container .loading-gif {
     width: 90px;
     height: 90px;
@@ -269,9 +280,11 @@ start---------------------------------------------------------------------------
   .loading .container .text .main {
     font-size: 24px;
   }
+
   .loading .container .text .tagline {
     font-size: 11px;
   }
+
   .loading .container .loading-gif {
     width: 80px;
     height: 80px;
@@ -432,6 +445,7 @@ start---------------------------------------------------------------------------
     gap: 10px;
     /* 少し広めにして押しやすく */
   }
+
   .navbar nav .nav-cta .btn-cta .icon svg {
     width: 1em;
     height: 1em;
@@ -486,12 +500,14 @@ start---------------------------------------------------------------------------
     position: relative;
     min-height: 52px;
   }
+
   .navbar nav {
     /* スクロール時もnav内の要素の位置が変わらないように固定 */
     position: relative;
     padding: 4px 0 !important;
     min-height: 52px;
   }
+
   .navbar nav .nav-toggle {
     display: inline-flex;
     align-items: center;
@@ -511,6 +527,7 @@ start---------------------------------------------------------------------------
     z-index: 1001;
     /* 開いた時にハンバーガー→バツ印へ */
   }
+
   .navbar nav .nav-toggle .bar {
     display: block;
     width: 22px;
@@ -520,16 +537,20 @@ start---------------------------------------------------------------------------
     border-radius: 1.5px;
     transition: all 0.3s ease;
   }
+
   .navbar nav .nav-toggle[aria-expanded="true"] .bar:nth-child(1) {
     transform: translateY(7px) rotate(45deg);
   }
+
   .navbar nav .nav-toggle[aria-expanded="true"] .bar:nth-child(2) {
     opacity: 0;
     transform: scaleX(0);
   }
+
   .navbar nav .nav-toggle[aria-expanded="true"] .bar:nth-child(3) {
     transform: translateY(-7px) rotate(-45deg);
   }
+
   .navbar nav .brand {
     position: absolute;
     left: 0;
@@ -540,9 +561,11 @@ start---------------------------------------------------------------------------
     display: flex;
     align-items: center;
   }
+
   .navbar nav .brand .title {
     font-size: 13px;
   }
+
   .navbar nav .brand .tagline {
     display: block;
     font-size: 10px;
@@ -550,6 +573,7 @@ start---------------------------------------------------------------------------
     margin-top: 2px;
     line-height: 1.2;
   }
+
   .navbar .nav-list {
     display: none !important;
     /* 初期は必ず閉じる（JSで[data-open]時のみ開く） */
@@ -597,9 +621,11 @@ start---------------------------------------------------------------------------
     /* 念のため四辺を固定 */
     height: 100dvh;
   }
+
   .navbar .nav-list li {
     width: 100%;
   }
+
   .navbar .nav-list a {
     letter-spacing: 0.15em;
     /* 文字間隔を広めに */
@@ -615,6 +641,7 @@ start---------------------------------------------------------------------------
     position: relative;
     z-index: 1;
   }
+
   .navbar .nav-list a::before {
     content: '';
     position: absolute;
@@ -627,17 +654,23 @@ start---------------------------------------------------------------------------
     transition: opacity 0.2s;
     z-index: -1;
   }
-  .navbar .nav-list a:hover, .navbar .nav-list a:focus {
+
+  .navbar .nav-list a:hover,
+  .navbar .nav-list a:focus {
     color: #6b4f1d !important;
     filter: brightness(1.1) !important;
   }
-  .navbar .nav-list a:hover::before, .navbar .nav-list a:focus::before {
+
+  .navbar .nav-list a:hover::before,
+  .navbar .nav-list a:focus::before {
     opacity: 1;
   }
+
   .navbar .nav-list a:active {
     color: #a97c3a !important;
     filter: brightness(0.95) !important;
   }
+
   .navbar .nav-list a:active::before {
     opacity: 1;
   }
@@ -725,7 +758,8 @@ section {
   /* PCではh1/h2ブロックを左寄せ */
 }
 
-.top .container .first-view .text h2, .top .container .first-view .text h1 {
+.top .container .first-view .text h2,
+.top .container .first-view .text h1 {
   margin: 0;
   /* デバイス差異によるズレ防止 */
   padding: 0;
@@ -821,7 +855,7 @@ section {
   color: #343434;
 }
 
-.intro-lead p + p {
+.intro-lead p+p {
   margin-top: 8px;
 }
 
@@ -836,71 +870,88 @@ start---------------------------------------------------------------------------
     max-width: 1920px;
     margin: 0 auto 0;
   }
+
   .header .container nav {
     padding: 30px 2% 0 2%;
   }
+
   .header .container nav ul li {
     margin: 0 20px 0 0;
   }
+
   .header .container nav ul li a {
     letter-spacing: 2px;
     font-size: 19px;
     padding: 0 0 0 0;
   }
+
   .header .container nav ul li:last-child {
     margin: 0 0 0 0;
   }
+
   .header .container nav h1 {
     display: none;
   }
+
   .header .container .first-view {
     margin: 20px 0 0 0;
     padding: 0 0 0 3%;
   }
+
   .header .container .first-view .text {
     width: calc(100% - 50vw);
     padding: 50px 0 0 0;
   }
+
   .header .container .first-view .text h2 .catch {
     line-height: 1.25;
     letter-spacing: 5px;
     font-size: 80px;
   }
+
   .header .container .first-view .text h1 .catch {
     letter-spacing: 2px;
     font-size: 28px;
   }
+
   .header .container .first-view .text ul {
     margin: 30px 0 0 0;
   }
+
   .header .container .first-view .text ul li {
     background-size: 19px auto;
     font-size: 19px;
     padding: 5px 20px 5px 30px;
   }
+
   .header .container .first-view .text .sentence {
     margin: 10px 0 0 0;
   }
+
   .header .container .first-view .text .sentence p {
     line-height: 2.0;
     font-size: 17px;
     padding: 10px 0 10px 0;
   }
+
   .header .container .first-view .splide {
     position: relative;
     width: 50vw;
   }
+
   .header .container .first-view .splide .splide__track .splide__list .splide__slide .thumb {
     right: -5vw;
     top: 0;
     width: 50vw;
     height: 50vw;
   }
+
   .header .container .first-view .splide .splide__track .splide__list .splide__slide .thumb img {
     object-fit: cover;
     width: 100%;
     height: 100%;
   }
+
   .header .container .first-view .splide .splide__track .splide__list .splide__slide.is-active .thumb img {
     transform: scale(1.15);
     transition-delay: 0s;
@@ -921,6 +972,7 @@ start---------------------------------------------------------------------------
     padding-top: 0 !important;
     /* navbarとの余白をなくす */
   }
+
   .top .container .first-view {
     padding: 0 !important;
     padding-left: 0 !important;
@@ -930,6 +982,7 @@ start---------------------------------------------------------------------------
     align-items: start;
     column-gap: 2%;
   }
+
   .top .container .first-view .text {
     grid-column: 1;
     grid-row: 1;
@@ -941,11 +994,14 @@ start---------------------------------------------------------------------------
     padding: 0 8px 24px clamp(20px, 4vw, 48px);
     margin: 0;
   }
-  .top .container .first-view .text h2, .top .container .first-view .text h1 {
+
+  .top .container .first-view .text h2,
+  .top .container .first-view .text h1 {
     width: 100%;
     padding: 0;
     margin: 0;
   }
+
   .top .container .first-view .text h2 .catch {
     margin-top: 0;
     font-size: clamp(2.2rem, 4.2vw, 3rem);
@@ -954,23 +1010,28 @@ start---------------------------------------------------------------------------
     width: 100%;
     text-align: left;
   }
+
   .top .container .first-view .text h1 {
     margin-top: clamp(12px, 2vw, 20px);
   }
+
   .top .container .first-view .text h1 .catch {
     font-size: clamp(1.35rem, 2.4vw, 2rem);
     line-height: 1.5;
     letter-spacing: 1px;
   }
+
   .top .container .first-view .text .intro-lead {
     margin-top: clamp(12px, 2vw, 20px);
     width: 100%;
   }
+
   .top .container .first-view .text .intro-lead p {
     font-size: clamp(14px, 1.7vw, 17px);
     line-height: 1.85;
     text-align: left;
   }
+
   .top .container .first-view .splide {
     grid-column: 2;
     grid-row: 1;
@@ -978,6 +1039,7 @@ start---------------------------------------------------------------------------
     margin: 0;
     align-self: start;
   }
+
   .top .container .first-view .splide .splide__track .splide__list .splide__slide .thumb {
     right: auto;
     left: 0;
@@ -985,6 +1047,7 @@ start---------------------------------------------------------------------------
     height: auto;
     aspect-ratio: 1 / 1;
   }
+
   .top .container .first-view .splide .splide__track .splide__list .splide__slide .thumb img {
     object-fit: cover;
   }
@@ -1010,10 +1073,12 @@ start---------------------------------------------------------------------------
     /* 文字位置を少し上げるためにpadding-bottomを追加 */
     padding-bottom: 40px;
   }
+
   .top .container {
     max-width: 100%;
     margin: 0 auto;
   }
+
   .top .container .first-view {
     display: flex;
     flex-direction: column;
@@ -1022,21 +1087,26 @@ start---------------------------------------------------------------------------
     padding: 0 4%;
     min-height: calc(100vh - var(--navbar-height, 80px));
   }
+
   .top .container .first-view .splide {
     width: 90vw;
     max-width: 400px;
     order: 1;
     margin-bottom: 30px;
   }
+
   .top .container .first-view .splide .splide__track {
     width: 100%;
   }
+
   .top .container .first-view .splide .splide__track .splide__list {
     width: 100%;
   }
+
   .top .container .first-view .splide .splide__track .splide__list .splide__slide {
     width: 100%;
   }
+
   .top .container .first-view .splide .splide__track .splide__list .splide__slide .thumb {
     overflow: hidden;
     position: relative;
@@ -1049,6 +1119,7 @@ start---------------------------------------------------------------------------
     max-height: 400px;
     margin: 0 auto;
   }
+
   .top .container .first-view .splide .splide__track .splide__list .splide__slide .thumb img {
     border-radius: 50%;
     transition: 8s ease-out;
@@ -1056,10 +1127,12 @@ start---------------------------------------------------------------------------
     width: 100%;
     height: 100%;
   }
+
   .top .container .first-view .splide .splide__track .splide__list .splide__slide.is-active .thumb img {
     transform: scale(1.15);
     transition-delay: 0s;
   }
+
   .top .container .first-view .text {
     display: flex;
     flex-direction: column;
@@ -1075,11 +1148,13 @@ start---------------------------------------------------------------------------
     align-items: center;
     /* スマホ時は中央寄せ */
   }
+
   .top .container .first-view .text h2 {
     margin: 0;
     margin-bottom: 16px;
     text-align: center;
   }
+
   .top .container .first-view .text h2 .catch {
     line-height: 1.2;
     letter-spacing: 1.5px;
@@ -1089,10 +1164,12 @@ start---------------------------------------------------------------------------
     text-align: center;
     display: block;
   }
+
   .top .container .first-view .text h1 {
     margin: 0;
     text-align: center;
   }
+
   .top .container .first-view .text h1 .catch {
     letter-spacing: 1.2px;
     font-size: clamp(20px, 5vw, 28px);
@@ -1101,6 +1178,7 @@ start---------------------------------------------------------------------------
     text-align: center;
     display: block;
   }
+
   .top .container .first-view .text ul {
     margin: 25px 0;
     text-align: left;
@@ -1108,6 +1186,7 @@ start---------------------------------------------------------------------------
     margin-left: auto;
     margin-right: auto;
   }
+
   .top .container .first-view .text ul li {
     background-size: 16px auto;
     font-size: 15px;
@@ -1115,10 +1194,12 @@ start---------------------------------------------------------------------------
     line-height: 1.4;
     margin-bottom: 5px;
   }
+
   .top .container .first-view .text .sentence {
     margin: 0;
     text-align: left;
   }
+
   .top .container .first-view .text .sentence p {
     line-height: 1.8;
     font-size: 14px;
@@ -1256,60 +1337,75 @@ start---------------------------------------------------------------------------
     left: 0;
     top: 0;
   }
+
   .stories .title {
     padding: 60px 0 60px 0;
   }
+
   .stories .title h3 .catch {
     line-height: 1.25;
     letter-spacing: 5px;
     font-size: 80px;
   }
+
   .stories .title h2 {
     margin: 5px 0 0 0;
   }
+
   .stories .title h2 .catch {
     letter-spacing: 4px;
     font-size: 28px;
   }
+
   .stories .container {
     width: 96%;
     max-width: 1480px;
     margin: 40px auto 0;
     padding: 0 0 70px 0;
   }
+
   .stories .container .splide .splide__track .splide__list {
     display: flex;
     gap: 28px;
   }
+
   .stories .container .splide .splide__track .splide__list .splide__slide {
     width: 50%;
   }
+
   .stories .container .splide .splide__track .splide__list .splide__slide .thumb {
     line-height: 0;
     width: 100%;
     height: 400px;
   }
+
   .stories .container .splide .splide__track .splide__list .splide__slide .thumb img {
     object-fit: cover;
     width: 100%;
     height: 100%;
   }
+
   .stories .container .splide .splide__track .splide__list .splide__slide .text {
     padding: 30px 30px 30px 30px;
   }
+
   .stories .container .splide .splide__track .splide__list .splide__slide .text .category p {
     letter-spacing: 4px;
     font-size: 24px;
   }
+
   .stories .container .splide .splide__track .splide__list .splide__slide .text .category h3 .catch {
     font-size: 21px;
   }
+
   .stories .container .splide .splide__track .splide__list .splide__slide .text .category h4 .catch {
     font-size: 19px;
   }
+
   .stories .container .splide .splide__track .splide__list .splide__slide.is-active {
     padding: 0 0 0 0;
   }
+
   .stories .container .splide .splide__track .splide__progress__bar {
     height: 3px;
   }
@@ -1327,60 +1423,75 @@ start---------------------------------------------------------------------------
     left: 0;
     top: 0;
   }
+
   .stories .title {
     padding: 60px 0 60px 0;
   }
+
   .stories .title h3 .catch {
     line-height: 1.25;
     letter-spacing: 5px;
     font-size: 80px;
   }
+
   .stories .title h2 {
     margin: 5px 0 0 0;
   }
+
   .stories .title h2 .catch {
     letter-spacing: 4px;
     font-size: 28px;
   }
+
   .stories .container {
     width: 96%;
     max-width: 1480px;
     margin: 40px auto 0;
     padding: 0 0 70px 0;
   }
+
   .stories .container .splide .splide__track .splide__list {
     display: flex;
     gap: 20px;
   }
+
   .stories .container .splide .splide__track .splide__list .splide__slide {
     width: 50%;
   }
+
   .stories .container .splide .splide__track .splide__list .splide__slide .thumb {
     line-height: 0;
     width: 100%;
     height: 300px;
   }
+
   .stories .container .splide .splide__track .splide__list .splide__slide .thumb img {
     object-fit: cover;
     width: 100%;
     height: 100%;
   }
+
   .stories .container .splide .splide__track .splide__list .splide__slide .text {
     padding: 30px 20px 30px 20px;
   }
+
   .stories .container .splide .splide__track .splide__list .splide__slide .text .category p {
     letter-spacing: 4px;
     font-size: 22px;
   }
+
   .stories .container .splide .splide__track .splide__list .splide__slide .text .category h3 .catch {
     font-size: 19px;
   }
+
   .stories .container .splide .splide__track .splide__list .splide__slide .text .category h4 .catch {
     font-size: 17px;
   }
+
   .stories .container .splide .splide__track .splide__list .splide__slide.is-active {
     padding: 0 0 0 0;
   }
+
   .stories .container .splide .splide__track .splide__progress__bar {
     height: 3px;
   }
@@ -1401,64 +1512,80 @@ start---------------------------------------------------------------------------
   .stories {
     background-image: image-set(url("../images/stories/stories-bg-800.avif") type("image/avif"), url("../images/stories/stories-bg-800.webp") type("image/webp"), url("../images/stories/stories-bg-800.jpg") type("image/jpeg"));
   }
+
   .stories .bg {
     left: 0;
     top: 0;
   }
+
   .stories .title {
     padding: 60px 0 60px 0;
   }
+
   .stories .title h3 .catch {
     line-height: 1.25;
     letter-spacing: 2px;
     font-size: 10vw;
   }
+
   .stories .title h2 {
     margin: 5px 0 0 0;
   }
+
   .stories .title h2 .catch {
     letter-spacing: 4px;
     font-size: 6vw;
   }
+
   .stories .container {
     width: 96%;
     max-width: 1480px;
     margin: 5px auto 0;
     padding: 0 0 55px 0;
   }
+
   .stories .container .splide .splide__track .splide__list {
     display: flex;
     gap: 12px;
   }
+
   .stories .container .splide .splide__track .splide__list .splide__slide .thumb {
     line-height: 0;
     width: 100%;
     height: 300px;
   }
+
   .stories .container .splide .splide__track .splide__list .splide__slide .thumb img {
     object-fit: cover;
     width: 100%;
     height: 100%;
   }
+
   .stories .container .splide .splide__track .splide__list .splide__slide .text {
     padding: 30px 30px 30px 30px;
   }
+
   .stories .container .splide .splide__track .splide__list .splide__slide .text .category p {
     letter-spacing: 4px;
     font-size: 5vw;
   }
+
   .stories .container .splide .splide__track .splide__list .splide__slide .text h3 .catch {
     font-size: 4.5vw;
   }
+
   .stories .container .splide .splide__track .splide__list .splide__slide .text h4 .catch {
     font-size: 3.5vw;
   }
+
   .stories .container .splide .splide__track .splide__list .splide__slide.is-active {
     padding: 0 0 0 0;
   }
+
   .stories .container .splide .splide__track .splide__progress__bar {
     height: 3px;
   }
+
   .stories .container .splide .splide__pagination {
     position: absolute;
     left: 50%;
@@ -1468,9 +1595,11 @@ start---------------------------------------------------------------------------
     gap: 8px;
     z-index: 10;
   }
+
   .stories .container .splide .splide__pagination li {
     display: inline-block;
   }
+
   .stories .container .splide .splide__pagination li button {
     width: 10px;
     height: 10px;
@@ -1480,9 +1609,11 @@ start---------------------------------------------------------------------------
     transition: background 0.2s;
     padding: 0;
   }
+
   .stories .container .splide .splide__pagination li.is-active button {
     background: #8B4513;
   }
+
   .stories .container .splide .splide__arrow {
     position: absolute;
     top: 50%;
@@ -1502,9 +1633,11 @@ start---------------------------------------------------------------------------
     justify-content: center;
     transition: background 0.2s;
   }
+
   .stories .container .splide .splide__arrow--prev {
     left: 8px;
   }
+
   .stories .container .splide .splide__arrow--next {
     right: 8px;
   }
@@ -1700,67 +1833,84 @@ start---------------------------------------------------------------------------
     margin: 30px 0 0 0;
     padding: 40px 0 40px 0;
   }
+
   .message .bg-image img {
     object-fit: cover;
     width: 100%;
     height: 100%;
   }
+
   .message .bg-color {
     z-index: 2;
     opacity: 0.85;
   }
+
   .message .back p {
     line-height: 1.25;
     opacity: 0.6;
     letter-spacing: 5px;
     font-size: 70px;
   }
+
   .message .container {
     max-width: 100%;
     margin: 20px auto 0;
   }
+
   .message .container .mark-wrapper {
     width: 520px;
   }
+
   .message .container .mark-wrapper ul {
     margin: 20px 0 0 0;
   }
+
   .message .container .mark-wrapper ul li {
     width: 180px;
     height: 180px;
     margin: 0 20px 0 0;
   }
+
   .message .container .mark-wrapper ul li::after {
     left: 0;
     top: 0;
     width: 100%;
     height: 100%;
   }
+
   .message .container .mark-wrapper ul li p {
     font-size: 20px;
   }
+
   .message .container .mark-wrapper ul li.cg {
     width: 100px;
   }
+
   .message .container .mark-wrapper ul li.cg p {
     font-size: 50px;
   }
+
   .message .container .mark-wrapper ul li.cg::after {
     display: none;
   }
+
   .message .container .mark-wrapper ul li:last-child {
     margin: 0 0 0 0;
   }
+
   .message .container .text {
     width: calc(100% - 520px);
     padding: 0 25px 0 25px;
   }
+
   .message .container .text h2 .catch {
     font-size: 40px;
   }
+
   .message .container .text .sentence {
     margin: 30px 0 0 0;
   }
+
   .message .container .text .sentence p {
     line-height: 2.0;
     letter-spacing: 1px;
@@ -1781,70 +1931,87 @@ start---------------------------------------------------------------------------
     margin: 30px 0 0 0;
     padding: 40px 0 40px 0;
   }
+
   .message .bg-image img {
     object-fit: cover;
     width: 100%;
     height: 100%;
   }
+
   .message .bg-color {
     z-index: 2;
     opacity: 0.85;
   }
+
   .message .back p {
     line-height: 1.25;
     opacity: 0.6;
     letter-spacing: 5px;
     font-size: 70px;
   }
+
   .message .container {
     display: block;
     max-width: 100%;
     margin: 20px auto 0;
   }
+
   .message .container .mark-wrapper {
     width: 520px;
     margin: 0 auto 0;
   }
+
   .message .container .mark-wrapper ul {
     margin: 20px 0 0 0;
   }
+
   .message .container .mark-wrapper ul li {
     width: 180px;
     height: 180px;
     margin: 0 20px 0 0;
   }
+
   .message .container .mark-wrapper ul li::after {
     left: 0;
     top: 0;
     width: 100%;
     height: 100%;
   }
+
   .message .container .mark-wrapper ul li p {
     font-size: 20px;
   }
+
   .message .container .mark-wrapper ul li.cg {
     width: 100px;
   }
+
   .message .container .mark-wrapper ul li.cg p {
     font-size: 50px;
   }
+
   .message .container .mark-wrapper ul li.cg::after {
     display: none;
   }
+
   .message .container .mark-wrapper ul li:last-child {
     margin: 0 0 0 0;
   }
+
   .message .container .text {
     width: calc(100% - 0px);
     padding: 30px 4% 0 4%;
   }
+
   .message .container .text h2 .catch {
     text-align: center;
     font-size: 40px;
   }
+
   .message .container .text .sentence {
     margin: 20px 0 0 0;
   }
+
   .message .container .text .sentence p {
     line-height: 2.0;
     letter-spacing: 1px;
@@ -1869,74 +2036,92 @@ start---------------------------------------------------------------------------
     margin: 30px 0 0 0;
     padding: 20px 0 40px 0;
   }
+
   .message .bg-image img {
     object-fit: cover;
     width: 100%;
     height: 100%;
   }
+
   .message .bg-color {
     z-index: 2;
     opacity: 0.85;
   }
+
   .message .back p {
     line-height: 1.25;
     opacity: 0.6;
     letter-spacing: 3px;
     font-size: 9vw;
   }
+
   .message .container {
     display: block;
     max-width: 100%;
     margin: 20px auto 0;
   }
+
   .message .container .mark-wrapper {
     width: 100%;
     margin: 0 auto 0;
   }
+
   .message .container .mark-wrapper ul {
     margin: 20px 0 0 0;
   }
+
   .message .container .mark-wrapper ul li {
     position: relative;
     width: 32vw;
     height: 32vw;
     margin: 0 2vw 0 0;
   }
+
   .message .container .mark-wrapper ul li::after {
     left: 0;
     top: 0;
     width: 100%;
     height: 100%;
   }
+
   .message .container .mark-wrapper ul li p {
     font-size: 4vw;
   }
+
   .message .container .mark-wrapper ul li.cg {
     width: 20vw;
   }
+
   .message .container .mark-wrapper ul li.cg p {
     font-size: 10vw;
   }
+
   .message .container .mark-wrapper ul li.cg::after {
     display: none;
   }
+
   .message .container .mark-wrapper ul li:last-child {
     margin: 0 0 0 0;
   }
+
   .message .container .mark-wrapper ul:nth-child(3) {
     margin: -20px 0 0 0;
   }
+
   .message .container .text {
     width: calc(100% - 0px);
     padding: 30px 5% 0 5%;
   }
+
   .message .container .text h2 .catch {
     text-align: center;
     font-size: 7.25vw;
   }
+
   .message .container .text .sentence {
     margin: 15px 0 0 0;
   }
+
   .message .container .text .sentence p {
     line-height: 2.0;
     letter-spacing: 1px;
@@ -2122,10 +2307,12 @@ start---------------------------------------------------------------------------
 }
 
 @keyframes fuwafuwa {
+
   0%,
   100% {
     transform: translateY(0);
   }
+
   50% {
     transform: translateY(-40px);
   }
@@ -2232,107 +2419,133 @@ start---------------------------------------------------------------------------
   .charm {
     padding: 80px 0 0 0;
   }
+
   .charm .container {
     padding: 0 0 0 0;
   }
+
   .charm .container .title {
     max-width: 1920px;
     height: 450px;
     margin: 0 auto 0;
   }
+
   .charm .container .title .text {
     padding: 0 0 0 6%;
   }
+
   .charm .container .title .text h3 .catch {
     font-size: 70px;
   }
+
   .charm .container .title .text h2 {
     margin: 40px 0 0 0;
   }
+
   .charm .container .title .text h2 .catch {
     font-size: 22px;
   }
+
   .charm .container .title .thumb {
     width: 60%;
     height: 450px;
   }
+
   .charm .container .title .thumb img {
     object-fit: cover;
     width: 100%;
     height: 100%;
   }
+
   .charm .container .box-wrapper {
     max-width: 100%;
     padding: 60px 0 0 0;
   }
+
   .charm .container .box-wrapper .box {
     margin: 60px 0 0 0;
   }
+
   .charm .container .box-wrapper .box .box-top .thumb {
     width: 50vw;
     height: 50vw;
   }
+
   .charm .container .box-wrapper .box .box-top .thumb img {
     width: 100%;
     height: 100%;
   }
+
   .charm .container .box-wrapper .box .box-top .thumb .rice-type {
     right: 10px;
     top: -40px;
   }
+
   .charm .container .box-wrapper .box .box-top .thumb .rice-type p {
     line-height: 1.0;
     opacity: 0.7;
     letter-spacing: 4px;
     font-size: 90px;
   }
+
   .charm .container .box-wrapper .box .box-top .text {
     width: calc(100% - 50px);
     padding: 0 0 0 35px;
   }
+
   .charm .container .box-wrapper .box .box-top .text .en p {
     line-height: 1.1;
     letter-spacing: 10px;
     font-size: 72px;
   }
+
   .charm .container .box-wrapper .box .box-top .text h3 {
     margin: 30px 0 0 0;
   }
+
   .charm .container .box-wrapper .box .box-top .text h3 .catch {
     line-height: 1.8;
     letter-spacing: 3px;
     font-size: 30px;
   }
+
   .charm .container .box-wrapper .box .box-top .text ul {
     margin: 30px 0 0 0;
   }
+
   .charm .container .box-wrapper .box .box-top .text ul li {
     background: url(../images/icon/gems.svg) no-repeat 0 center;
     background-size: 20px auto;
     font-size: 20px;
     padding: 5px 20px 5px 30px;
   }
+
   .charm .container .box-wrapper .box .box-top .text .geometory {
     opacity: 0.4;
     right: 0;
     bottom: 0;
     width: 400px;
   }
+
   .charm .container .box-wrapper .box .bottom {
     margin: 30px auto 0;
   }
+
   .charm .container .box-wrapper .box .bottom .sentence {
     width: 100%;
     padding: 0 4% 0 4%;
   }
+
   .charm .container .box-wrapper .box .bottom .sentence p {
     line-height: 2.0;
     font-size: 18px;
     padding: 10px 0 10px 0;
   }
+
   .charm .container .box-wrapper .box:nth-child(2n) .box-top .text {
     padding: 0 35px 0 4%;
   }
+
   .charm .container .box-wrapper .box:nth-child(2n) .box-top .text .geometory {
     right: 70px;
   }
@@ -2349,110 +2562,137 @@ start---------------------------------------------------------------------------
   .charm {
     padding: 80px 0 0 0;
   }
+
   .charm .container {
     padding: 0 0 0 0;
   }
+
   .charm .container .title {
     max-width: 1920px;
     height: 450px;
     margin: 0 auto 0;
   }
+
   .charm .container .title .text {
     padding: 0 0 0 6%;
   }
+
   .charm .container .title .text h3 .catch {
     font-size: 65px;
   }
+
   .charm .container .title .text h2 {
     margin: 40px 0 0 0;
   }
+
   .charm .container .title .text h2 .catch {
     font-size: 21px;
   }
+
   .charm .container .title .thumb {
     width: 60%;
     height: 450px;
   }
+
   .charm .container .title .thumb img {
     object-fit: cover;
     width: 100%;
     height: 100%;
   }
+
   .charm .container .box-wrapper {
     max-width: 100%;
     padding: 60px 0 0 0;
   }
+
   .charm .container .box-wrapper .box {
     margin: 60px 0 0 0;
   }
+
   .charm .container .box-wrapper .box .box-top {
     display: block;
   }
+
   .charm .container .box-wrapper .box .box-top .thumb {
     width: 100%;
     height: 400px;
   }
+
   .charm .container .box-wrapper .box .box-top .thumb img {
     width: 100%;
     height: 100%;
   }
+
   .charm .container .box-wrapper .box .box-top .thumb .rice-type {
     right: 10px;
     top: -40px;
   }
+
   .charm .container .box-wrapper .box .box-top .thumb .rice-type p {
     line-height: 1.0;
     opacity: 0.7;
     letter-spacing: 4px;
     font-size: 90px;
   }
+
   .charm .container .box-wrapper .box .box-top .text {
     width: calc(100% - 0px);
     padding: 30px 4% 0 4%;
   }
+
   .charm .container .box-wrapper .box .box-top .text .en p {
     line-height: 1.1;
     letter-spacing: 10px;
     font-size: 72px;
   }
+
   .charm .container .box-wrapper .box .box-top .text h3 {
     margin: 30px 0 0 0;
   }
+
   .charm .container .box-wrapper .box .box-top .text h3 .catch {
     line-height: 1.8;
     letter-spacing: 3px;
     font-size: 30px;
   }
+
   .charm .container .box-wrapper .box .box-top .text ul {
     margin: 30px 0 0 0;
   }
+
   .charm .container .box-wrapper .box .box-top .text ul li {
     background: url(../images/icon/gems.svg) no-repeat 0 center;
     background-size: 20px auto;
     font-size: 20px;
     padding: 5px 20px 5px 30px;
   }
+
   .charm .container .box-wrapper .box .box-top .text .geometory {
     opacity: 0.4;
     right: 0;
     bottom: 0;
     width: 400px;
   }
+
   .charm .container .box-wrapper .box .bottom {
     margin: 30px auto 0;
   }
+
   .charm .container .box-wrapper .box .bottom .sentence {
     width: 100%;
     padding: 0 4% 0 4%;
   }
+
   .charm .container .box-wrapper .box .bottom .sentence p {
     line-height: 2.0;
     font-size: 18px;
     padding: 10px 0 10px 0;
   }
+
   .charm .container .box-wrapper .box:nth-child(2n) .box-top .text {
     padding: 30px 4% 0 4%;
   }
+
   .charm .container .box-wrapper .box:nth-child(2n) .box-top .text .geometory {
     right: 70px;
   }
@@ -2473,110 +2713,137 @@ start---------------------------------------------------------------------------
   .charm {
     padding: 80px 0 0 0;
   }
+
   .charm .container {
     padding: 0 0 0 0;
   }
+
   .charm .container .title {
     max-width: 1920px;
     height: 400px;
     margin: 0 auto 0;
   }
+
   .charm .container .title .text {
     padding: 0 0 0 5%;
   }
+
   .charm .container .title .text h3 .catch {
     font-size: 10vw;
   }
+
   .charm .container .title .text h2 {
     margin: 30px 0 0 0;
   }
+
   .charm .container .title .text h2 .catch {
     font-size: 4.5vw;
   }
+
   .charm .container .title .thumb {
     width: 80%;
     height: 400px;
   }
+
   .charm .container .title .thumb img {
     object-fit: cover;
     width: 100%;
     height: 100%;
   }
+
   .charm .container .box-wrapper {
     max-width: 100%;
     padding: 60px 0 0 0;
   }
+
   .charm .container .box-wrapper .box {
     margin: 60px 0 0 0;
   }
+
   .charm .container .box-wrapper .box .box-top {
     display: block;
   }
+
   .charm .container .box-wrapper .box .box-top .thumb {
     width: 100%;
     height: 400px;
   }
+
   .charm .container .box-wrapper .box .box-top .thumb img {
     width: 100%;
     height: 100%;
   }
+
   .charm .container .box-wrapper .box .box-top .thumb .rice-type {
     right: 10px;
     top: -5vw;
   }
+
   .charm .container .box-wrapper .box .box-top .thumb .rice-type p {
     line-height: 1.0;
     opacity: 0.7;
     letter-spacing: 4px;
     font-size: 18vw;
   }
+
   .charm .container .box-wrapper .box .box-top .text {
     width: calc(100% - 0px);
     padding: 30px 4% 0 4%;
   }
+
   .charm .container .box-wrapper .box .box-top .text .en p {
     line-height: 1.1;
     letter-spacing: 10px;
     font-size: 9vw;
   }
+
   .charm .container .box-wrapper .box .box-top .text h3 {
     margin: 30px 0 0 0;
   }
+
   .charm .container .box-wrapper .box .box-top .text h3 .catch {
     line-height: 1.8;
     letter-spacing: 2px;
     font-size: 6.5vw;
   }
+
   .charm .container .box-wrapper .box .box-top .text ul {
     margin: 30px 0 0 0;
   }
+
   .charm .container .box-wrapper .box .box-top .text ul li {
     background: url(../images/icon/gems.svg) no-repeat 0 center;
     background-size: 3.5vw auto;
     font-size: 4.5vw;
     padding: 5px 20px 5px 4.25vw;
   }
+
   .charm .container .box-wrapper .box .box-top .text .geometory {
     opacity: 0.4;
     right: 0;
     bottom: 0;
     width: 40vw;
   }
+
   .charm .container .box-wrapper .box .bottom {
     margin: 30px auto 0;
   }
+
   .charm .container .box-wrapper .box .bottom .sentence {
     width: 100%;
     padding: 0 4% 0 4%;
   }
+
   .charm .container .box-wrapper .box .bottom .sentence p {
     line-height: 2.0;
     font-size: 4vw;
     padding: 10px 0 10px 0;
   }
+
   .charm .container .box-wrapper .box:nth-child(2n) .box-top .text {
     padding: 30px 4% 0 4%;
   }
+
   .charm .container .box-wrapper .box:nth-child(2n) .box-top .text .geometory {
     right: 70px;
   }
@@ -2642,9 +2909,11 @@ start---------------------------------------------------------------------------
     animation: none;
     opacity: 0 !important;
   }
+
   .contact .video-background img {
     opacity: 1 !important;
   }
+
   .contact .video-background iframe {
     opacity: 0 !important;
     pointer-events: none;
@@ -2755,6 +3024,7 @@ start---------------------------------------------------------------------------
   transform: translate(-50%, -50%);
   transition: all 0.6s ease;
   opacity: 0;
+  pointer-events: none;
 }
 
 .contact .contact-actions a:hover {
@@ -2918,22 +3188,27 @@ start---------------------------------------------------------------------------
     max-width: 90vw;
     padding: 25px 18px;
   }
+
   .contact .contact-actions .panel-title {
     font-size: 22px;
     margin-bottom: 25px;
   }
+
   .contact .contact-actions a {
     min-height: 75px;
     padding: 16px 20px;
     gap: 20px;
   }
+
   .contact .contact-actions a .icon {
     width: 40px;
     height: 40px;
   }
+
   .contact .contact-actions a .catch p {
     font-size: 16px;
   }
+
   .contact .contact-actions img {
     width: 40px !important;
     height: 40px !important;
@@ -2952,6 +3227,7 @@ start---------------------------------------------------------------------------
   0% {
     transform: rotate(0deg);
   }
+
   100% {
     transform: rotate(360deg);
   }
@@ -2962,6 +3238,7 @@ start---------------------------------------------------------------------------
     transform: translateY(0px);
     opacity: 0.95;
   }
+
   100% {
     transform: translateY(-6px);
     opacity: 1;
@@ -2972,6 +3249,7 @@ start---------------------------------------------------------------------------
   0% {
     transform: scale(1);
   }
+
   100% {
     transform: scale(1.03);
   }
@@ -2994,11 +3272,13 @@ start---------------------------------------------------------------------------
     min-height: 100dvh;
     padding-right: 0 !important;
   }
+
   .contact .contact-container {
     margin: 0 auto;
     text-align: center;
     max-width: 100%;
   }
+
   .contact .contact-links {
     display: flex;
     flex-direction: column;
@@ -3093,11 +3373,13 @@ start---------------------------------------------------------------------------
     padding: 10px 0 0;
     background-color: #f5f5f5;
   }
+
   .footer .container {
     max-width: 100%;
     margin: 0 auto 0;
     padding: 0 4% 0 4%;
   }
+
   .footer .container .footer-top .logo {
     width: 200px;
     margin: 0 auto 0;
@@ -3116,11 +3398,13 @@ start---------------------------------------------------------------------------
     padding: 10px 0 0;
     background-color: #f5f5f5;
   }
+
   .footer .container {
     max-width: 100%;
     margin: 0 auto 0;
     padding: 0 2.5% 0 2.5%;
   }
+
   .footer .container .footer-top .logo {
     width: 200px;
     margin: 0 auto 0;
@@ -3143,27 +3427,33 @@ start---------------------------------------------------------------------------
     padding: 10px 0 0;
     background-color: #f5f5f5;
   }
+
   .footer .container {
     max-width: 100%;
     margin: 0 auto 0;
     padding: 0;
   }
+
   .footer .container .footer-top .logo {
     width: 200px;
     margin: 0 auto 0;
   }
+
   .footer .container .copyright {
     margin-bottom: 1em;
     padding: 0;
   }
+
   .footer .container .copyright small {
     line-height: 0;
     letter-spacing: 2px;
     font-size: 10px;
   }
+
   .footer .container .copyright small .copyright-text-pc {
     display: none;
   }
+
   .footer .container .copyright small .copyright-text-sp {
     display: inline;
   }
@@ -3298,7 +3588,7 @@ start---------------------------------------------------------------------------
   color: #343434;
 }
 
-.sales-notice .notice-body p + p {
+.sales-notice .notice-body p+p {
   margin-top: 8px;
 }
 
@@ -3420,24 +3710,30 @@ start---------------------------------------------------------------------------
   .kodawari .kodawari-list {
     grid-template-columns: 1fr;
   }
+
   .gift .gift-gallery {
     grid-template-columns: 1fr;
     max-width: 400px;
     gap: 16px;
   }
+
   .gift .gift-gallery img {
     max-height: 220px;
     height: auto;
   }
+
   .sales-notice {
     padding: 32px 4%;
   }
+
   .sales-notice .notice-inner {
     padding: 20px 18px;
   }
+
   .sales-notice .notice-lead {
     font-size: 16px;
   }
+
   .sales-notice .notice-body {
     font-size: 14px;
   }
