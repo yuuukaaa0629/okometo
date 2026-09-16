@@ -70,6 +70,9 @@ export function TopPage() {
             alt="あなたは、何ごはん？ 診断します。"
             width={731}
             height={869}
+            loading="eager"
+            decoding="async"
+            fetchPriority="high"
             style={{
               display: 'block',
               width: 'calc(100% + 48px)',

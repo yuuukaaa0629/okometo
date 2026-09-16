@@ -11,8 +11,7 @@
  * 絵文字は使用しない。
  */
 
-import { useState } from 'react'
-import html2canvas from 'html2canvas'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import type { GohanType } from '../../data/types'
 
 type SaveImageButtonProps = {
@@ -23,16 +22,14 @@ type SaveImageButtonProps = {
 
 export function SaveImageButton({ cardRef, gohanType, onSave }: SaveImageButtonProps) {
   const [isGenerating, setIsGenerating] = useState(false)
+  const cachedImageRef = useRef<Promise<string> | null>(null)
 
   /* iOS Safari かどうかを判定 */
   const isIos = /iPad|iPhone|iPod/.test(navigator.userAgent) && !('MSStream' in window)
 
-  const handleSave = async () => {
-    if (!cardRef.current || isGenerating) return
-    setIsGenerating(true)
-    onSave?.()
-
-    try {
+  const generateImage = useCallback(async () => {
+      if (!cardRef.current) throw new Error('結果カードが見つかりません。')
+      const { default: html2canvas } = await import('html2canvas')
       await document.fonts.ready
 
       // キャラクター画像の読み込み前にキャプチャされるのを防ぐ
@@ -52,10 +49,49 @@ export function SaveImageButton({ cardRef, gohanType, onSave }: SaveImageButtonP
         width: cardRef.current.offsetWidth,
         height: cardRef.current.offsetHeight,
       })
-      const dataUrl = canvas.toDataURL('image/png')
+      return canvas.toDataURL('image/png')
+  }, [cardRef])
+
+  const getGeneratedImage = useCallback(() => {
+    if (!cachedImageRef.current) {
+      cachedImageRef.current = generateImage().catch((error) => {
+        cachedImageRef.current = null
+        throw error
+      })
+    }
+    return cachedImageRef.current
+  }, [generateImage])
+
+  // 結果を読んでいる間に先に画像を生成し、保存時の待ち時間をなくす
+  useEffect(() => {
+    cachedImageRef.current = null
+    let cancelled = false
+    const warmUp = () => {
+      if (!cancelled) void getGeneratedImage().catch(() => undefined)
+    }
+    const idleId = window.requestIdleCallback
+      ? window.requestIdleCallback(warmUp, { timeout: 1200 })
+      : window.setTimeout(warmUp, 250)
+
+    return () => {
+      cancelled = true
+      if (window.cancelIdleCallback) window.cancelIdleCallback(idleId)
+      else window.clearTimeout(idleId)
+    }
+  }, [getGeneratedImage, gohanType.id])
+
+  const handleSave = async () => {
+    if (!cardRef.current || isGenerating) return
+    setIsGenerating(true)
+    onSave?.()
+
+    // iOSはユーザー操作中にタブを開かないとポップアップ扱いになる
+    const newTab = isIos ? window.open() : null
+
+    try {
+      const dataUrl = await getGeneratedImage()
 
       if (isIos) {
-        const newTab = window.open()
         if (newTab) {
           newTab.document.write(
             `<img src="${dataUrl}" alt="${gohanType.name}の診断結果" style="max-width:100%;display:block;margin:auto;">`
@@ -70,6 +106,7 @@ export function SaveImageButton({ cardRef, gohanType, onSave }: SaveImageButtonP
         link.click()
       }
     } catch (err) {
+      newTab?.close()
       console.error('画像生成に失敗しました:', err)
       alert('画像の生成に失敗しました。もう一度お試しください。')
     } finally {

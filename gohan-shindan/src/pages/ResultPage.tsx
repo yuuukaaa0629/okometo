@@ -18,7 +18,7 @@
  */
 
 import { useEffect, useRef } from 'react'
-import { useParams } from 'react-router-dom'
+import { useNavigate, useParams } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { useQuizStore } from '../store/quizStore'
 import { getTypeById } from '../data/types'
@@ -31,6 +31,7 @@ import { useAnalytics } from '../components/analytics/useAnalytics'
 
 export function ResultPage() {
   const { typeId } = useParams<{ typeId?: string }>()
+  const navigate = useNavigate()
   const scoringResult = useQuizStore((s) => s.scoringResult)
   const resetQuiz = useQuizStore((s) => s.resetQuiz)
   const goToInstruction = useQuizStore((s) => s.goToInstruction)
@@ -50,6 +51,11 @@ export function ResultPage() {
         { axis: 'J_P' as const, leftLabel: '段取りよく', rightLabel: '気分でアレンジ' },
       ]
     : []
+
+  const startFromSharedResult = () => {
+    goToInstruction()
+    navigate('/')
+  }
 
   useEffect(() => {
     if (gohanType) {
@@ -72,7 +78,7 @@ export function ResultPage() {
         <button
           className="btn-primary"
           style={{ maxWidth: 280 }}
-          onClick={goToInstruction}
+          onClick={startFromSharedResult}
         >
           診断してみる
         </button>
@@ -111,7 +117,7 @@ export function ResultPage() {
         >
           <span>あなたのごはんタイプも診断してみる？</span>
           <button
-            onClick={goToInstruction}
+            onClick={startFromSharedResult}
             style={{
               backgroundColor: '#fff',
               color: 'var(--accent-main)',
