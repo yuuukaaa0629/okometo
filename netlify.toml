@@ -1,0 +1,9 @@
+[build]
+  command = "npm --prefix gohan-shindan ci && npm --prefix gohan-shindan run build && node scripts/build-site.mjs"
+  publish = "_site"
+
+[[redirects]]
+  from = "/gohan-shindan/result/*"
+  to = "/gohan-shindan/index.html"
+  status = 200
+
