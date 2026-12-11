@@ -6,7 +6,6 @@ const output = resolve(root, '_site')
 const excluded = new Set([
   '.git',
   '_site',
-  'gohan-shindan',
   'node_modules',
 ])
 
@@ -19,10 +18,4 @@ for (const entry of await readdir(root, { withFileTypes: true })) {
     recursive: true,
   })
 }
-
-await cp(
-  resolve(root, 'gohan-shindan', 'dist'),
-  resolve(output, 'gohan-shindan'),
-  { recursive: true },
-)
 
